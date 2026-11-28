@@ -1,7 +1,70 @@
 {
-  "lastUpdated": "2026-11-27T17:53:36.366Z",
+  "lastUpdated": "2026-11-28T16:39:39.446Z",
   "itemCount": 500,
   "items": [
+    {
+      "id": "1ccdfef46bcda082",
+      "title": "Amazon Timestream for InfluxDB 3 now supports heterogeneous clusters",
+      "description": "Amazon Timestream for InfluxDB 3 now supports heterogeneous clusters, which let you assign a different instance size to each node role in an InfluxDB 3 Enterprise cluster. You can size the writer, reader, and compactor roles independently. You set the size for each role when you create a cluster or add nodes to an existing cluster, using the Amazon Timestream console, the AWS Command Line Interface (CLI), or the AWS SDKs. Time series workloads rarely load every part of a database the same way. Queries need memory for the query cache, writes are gated by durable flushes to object storage, and c",
+      "descriptionHtml": "&lt;p&gt;Amazon Timestream for InfluxDB 3 now supports heterogeneous clusters, which let you assign a different instance size to each node role in an InfluxDB 3 Enterprise cluster. You can size the writer, reader, and compactor roles independently. You set the size for each role when you create a cluster or add nodes to an existing cluster, using the Amazon Timestream console, the AWS Command Line Interface (CLI), or the AWS SDKs.&lt;/p&gt; \n&lt;p&gt;Time series workloads rarely load every part of a database the same way. Queries need memory for the query cache, writes are gated by durable flushes to object storage, and compaction needs vCPUs to merge files in the background. Because every node previously ran one instance size, scaling a single role meant scaling all of them and paying for headroom on nodes already sized correctly. You can now place reader nodes on a larger size for a bigger cache or more complex queries while keeping writer nodes smaller, or give the compactor more vCPUs without changing the rest of the cluster.&lt;/p&gt; \n&lt;p&gt;There is no additional charge, and you pay the standard price for each node at the size you select. Heterogeneous clusters are available for InfluxDB 3 Enterprise clusters in all AWS &lt;a href=\"https://docs.aws.amazon.com/general/latest/gr/timestream.html\"&gt;Regions&lt;/a&gt; where Amazon Timestream for InfluxDB is available. To get started, open the Amazon Timestream console. For more information, see the &lt;a href=\"https://docs.aws.amazon.com/timestream/\"&gt;Amazon Timestream for InfluxDB documentation&lt;/a&gt; and &lt;a href=\"https://aws.amazon.com/timestream/pricing/\"&gt;pricing page&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/influxdb-heterogeneous-cluster/",
+      "publishedAt": "2026-11-27T22:30:00.000Z",
+      "updatedAt": "2026-11-27T22:30:00.000Z",
+      "categories": [
+        "Databases",
+        "Amazon Timestream"
+      ],
+      "services": [
+        "Timestream"
+      ],
+      "tags": [
+        "databases",
+        "amazon timestream",
+        "timestream"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "fd75ddeffd91c10d",
+      "title": "Amazon CloudWatch announces basic OpenTelemetry enrichment at no additional cost",
+      "description": "Amazon CloudWatch now offers basic OpenTelemetry enrichment for AWS service metrics at no additional cost. Basic enrichment turns the metrics that AWS services publish to CloudWatch into OpenTelemetry data points you can query with PromQL. It covers metrics that identify a resource, such as Amazon EC2 CPUUtilization with an InstanceId dimension. Enriched metrics get resource attributes for the Amazon Resource Name, cloud provider, Region, and account ID, plus an instrumentation scope naming the source service. Your original CloudWatch dimensions become data point attributes. To query AWS resou",
+      "descriptionHtml": "&lt;p&gt;Amazon CloudWatch now offers basic OpenTelemetry enrichment for AWS service metrics at no additional cost. Basic enrichment turns the metrics that AWS services publish to CloudWatch into OpenTelemetry data points you can query with PromQL. It covers metrics that identify a resource, such as Amazon EC2 CPUUtilization with an InstanceId dimension. Enriched metrics get resource attributes for the Amazon Resource Name, cloud provider, Region, and account ID, plus an instrumentation scope naming the source service. Your original CloudWatch dimensions become data point attributes.&lt;/p&gt; \n&lt;p&gt;To query AWS resource tags as PromQL labels, choose resource tag enrichment instead. It is charged as OTel Vended Metric Enrichment, and you can switch levels at any time. Your AWS service metrics stay available through existing CloudWatch APIs.&lt;/p&gt; \n&lt;p&gt;When you set up CloudWatch Omni, basic enrichment is enabled by default, so you can query your AWS service metrics with PromQL right away. Any account can also enable it directly in the CloudWatch console, AWS Command Line Interface, or the AWS SDKs. Basic enrichment is available in all AWS Regions where CloudWatch OpenTelemetry metrics are supported. To learn more, see &lt;a title=\"AWS vended metrics in OpenTelemetry format with PromQL querying\" href=\"https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/CloudWatch-OTelEnrichment.html\"&gt;AWS vended metrics in OpenTelemetry format&lt;/a&gt;. For pricing, see &lt;a title=\"CloudWatch pricing\" href=\"https://aws.amazon.com/cloudwatch/pricing/\"&gt;Amazon CloudWatch pricin&lt;/a&gt;g.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-cloudwatch-opentelemetry-enrichment/",
+      "publishedAt": "2026-11-27T21:03:00.000Z",
+      "updatedAt": "2026-11-27T21:03:00.000Z",
+      "categories": [],
+      "services": [
+        "CloudWatch"
+      ],
+      "tags": [
+        "cloudwatch"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "9645402e6eeb7295",
+      "title": "Amazon Neptune introduces Neptune Graph Sessions, smaller graphs designed for agents that scale to zero and resume automatically",
+      "description": "Amazon Neptune now supports Neptune Graph Sessions, a compute mode designed for agents that scales memory and CPU automatically and scales to zero when idle. You can give each agent, user or task its own graph without paying for the 16 m-NCU minimum of a provisioned graph. You choose a starting size of 4 s-NCU (sessions Neptune capacity units) or 8 s-NCU of working memory when you create a graph. Applications such as GraphRAG assistants, AI agents and per-user analytics improve accuracy when using a graph. These use cases often need a separate graph for each conversation or task, and the size ",
+      "descriptionHtml": "&lt;p&gt;&lt;a href=\"https://aws.amazon.com/neptune/\"&gt;Amazon Neptune&lt;/a&gt; now supports Neptune Graph Sessions, a compute mode designed for agents that scales memory and CPU automatically and scales to zero when idle. You can give each agent, user or task its own graph without paying for the 16 m-NCU minimum of a provisioned graph. You choose a starting size of 4 s-NCU (sessions Neptune capacity units) or 8 s-NCU of working memory when you create a graph.&lt;/p&gt; \n&lt;p&gt;Applications such as GraphRAG assistants, AI agents and per-user analytics improve accuracy when using a graph. These use cases often need a separate graph for each conversation or task, and the size of that graph is hard to predict. Each Graph Sessions graph starts at the size you choose and includes memory headroom up to twice that size for the data you load and the queries you run (a 4 s-NCU graph has up to 8 s-NCU of memory, and an 8 s-NCU graph has up to 16 s-NCU), so the starting size does not have to cover your largest graph. You are billed for the memory your graph uses, so a graph that fits in the smaller size is billed at the smaller size.&lt;/p&gt; \n&lt;p&gt;When a graph is idle, Graph Sessions scales to zero automatically after 15 minutes, and the graph resumes in seconds when the next query arrives. Your graph and its data are kept, so you do not reload data for each session and pay for the running price.&lt;/p&gt; \n&lt;p&gt;You can create a Neptune Graph Sessions graph using the AWS Management Console, AWS CLI, or AWS SDKs, and query it with openCypher like any other Neptune Analytics graph. For more information, see the &lt;a href=\"https://docs.aws.amazon.com/neptune-analytics/latest/userguide/gettingStarted.html\"&gt;Neptune Analytics User Guide&lt;/a&gt; and the &lt;a href=\"https://aws.amazon.com/neptune/pricing/\"&gt;Amazon Neptune pricing page&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-neptune-graph-sessions-generally-available",
+      "publishedAt": "2026-11-27T19:00:00.000Z",
+      "updatedAt": "2026-11-27T19:00:00.000Z",
+      "categories": [
+        "Analytics",
+        "Amazon Neptune",
+        "Databases"
+      ],
+      "services": [
+        "Neptune"
+      ],
+      "tags": [
+        "analytics",
+        "amazon neptune",
+        "databases",
+        "neptune"
+      ],
+      "isNew": true
+    },
     {
       "id": "4dfca2852e3109a6",
       "title": "Amazon RDS for PostgreSQL supports minor versions 18.7, 17.12, 16.16, 15.20, and 14.25",
@@ -107,6 +170,30 @@
         "amazon ec2",
         "compute",
         "ec2"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "f6caddc5afe7f254",
+      "title": "Amazon OpenSearch Service optimised engine now publishes data to Amazon S3 Tables",
+      "description": "The optimized engine for observability in Amazon OpenSearch Service now lets customers who send observability data directly to OpenSearch publish that data to Amazon S3 Tables. These customers can search and analyze data in OpenSearch, but reusing it with other analytics and AI tools often requires a parallel ingestion or custom export pipeline. This integration provides an open-table reuse path without changing how data enters OpenSearch. Publish policies make selected indexes available as Apache Iceberg tables in your AWS account. Engineers and AI agents can query the same observability data",
+      "descriptionHtml": "&lt;p&gt;The optimized engine for observability in Amazon OpenSearch Service now lets customers who send observability data directly to OpenSearch publish that data to Amazon S3 Tables. These customers can search and analyze data in OpenSearch, but reusing it with other analytics and AI tools often requires a parallel ingestion or custom export pipeline. This integration provides an open-table reuse path without changing how data enters OpenSearch.&lt;/p&gt; \n&lt;p&gt;Publish policies make selected indexes available as Apache Iceberg tables in your AWS account. Engineers and AI agents can query the same observability data with Amazon EMR Serverless, DuckDB, and other Iceberg-compatible tools without adding query load to OpenSearch. They can reuse it for historical investigations, cross-dataset analysis, audits, and long-term trend analysis while retaining it at lower cost.&lt;/p&gt; \n&lt;p&gt;This feature is available at no additional charge on the new engine for observability with OpenSearch 3.9 in the following AWS Regions: US East (N. Virginia), US East (Ohio), US West (Oregon), Canada (Central), Asia Pacific (Mumbai), Asia Pacific (Singapore), Asia Pacific (Sydney), Asia Pacific (Tokyo), Europe (Frankfurt), Europe (Ireland), Europe (London), and Europe (Spain). Amazon S3 Tables storage and the services you use to query the data incur standard charges. To get started, add a publish policy to your &lt;a href=\"https://docs.aws.amazon.com/opensearch-service/latest/developerguide/optimized-log-analytics.html\"&gt;optimized domain&lt;/a&gt; and see Publish indexes to Amazon S3 Tables in the &lt;a href=\"https://docs.aws.amazon.com/opensearch-service/latest/developerguide/publishing-indices-s3-tables.html\"&gt;documentation&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-opensearch-service-publish-s3-tables",
+      "publishedAt": "2026-11-25T17:00:00.000Z",
+      "updatedAt": "2026-11-25T17:00:00.000Z",
+      "categories": [
+        "Analytics",
+        "Amazon Opensearch Service"
+      ],
+      "services": [
+        "S3",
+        "OpenSearch"
+      ],
+      "tags": [
+        "analytics",
+        "amazon opensearch service",
+        "s3",
+        "opensearch"
       ],
       "isNew": true
     },
@@ -261,23 +348,23 @@
     {
       "id": "09afc31cc8acb9ae",
       "title": "AWS Device Farm now supports Android emulators and iOS simulators",
-      "description": "AWS Device Farm , a service for testing mobile and web apps, now supports Android emulators and iOS simulators alongside real devices for automated and manual testing, enabling faster testing at scale early in your development pipeline. With virtual devices, you can shift testing left to stages that need high speed and volume, such as pull requests, code merges, and smoke tests, and keep real devices for later stages that need high fidelity, such as regression and release testing. Virtual devices running the latest device and OS typically start in seconds, and others start in around a minute. ",
-      "descriptionHtml": "&lt;p&gt;&lt;a href=\"https://aws.amazon.com/device-farm/\"&gt;AWS Device Farm&lt;/a&gt;, a service for testing mobile and web apps, now supports Android emulators and iOS simulators alongside real devices for automated and manual testing, enabling faster testing at scale early in your development pipeline. With virtual devices, you can shift testing left to stages that need high speed and volume, such as pull requests, code merges, and smoke tests, and keep real devices for later stages that need high fidelity, such as regression and release testing. Virtual devices running the latest device and OS typically start in seconds, and others start in around a minute.&lt;/p&gt;\n&lt;p&gt;Previously, you could build and maintain your own Android emulator and iOS simulator infrastructure, which requires separate tooling and compute such as Mac hosts for iOS, or run every stage on real devices, which is slower, limited by device availability, and costs more than early-stage testing needs. Now you can use the same fully managed Device Farm APIs, test environment, private endpoint access, and test frameworks for both virtual and real devices. To switch, you change only the device type, so your pipeline and tests stay the same and you avoid maintaining two separate orchestration layers.&lt;/p&gt;\n&lt;p&gt;Virtual devices use the existing metered &lt;a href=\"https://aws.amazon.com/device-farm/pricing/\"&gt;pricing&lt;/a&gt;. For Android, your existing unmetered slots now go further and run either a real or a virtual device at no additional charge.&lt;/p&gt;\n&lt;p&gt;Android emulators and iOS simulators are available in all &lt;a href=\"https://aws.amazon.com/about-aws/global-infrastructure/regional-product-services/\"&gt;AWS Regions&lt;/a&gt; where AWS Device Farm is offered.&lt;/p&gt;\n&lt;p&gt;To get started, see the AWS Device Farm &lt;a href=\"https://docs.aws.amazon.com/devicefarm/latest/developerguide/virtual-devices.html\" target=\"_blank\"&gt;Developer Guide&lt;/a&gt;.&lt;/p&gt;",
+      "description": "AWS Device Farm , a service for testing mobile and web apps, now supports Android emulators and iOS simulators alongside real devices for automated and manual testing, enabling faster testing at scale early in your development pipeline. With virtual devices, you can shift testing left to stages that need high speed and volume, such as pull requests, code merges, and smoke tests, and keep real devices for later stages that need high fidelity, such as regression and release testing. Virtual devices running the latest supported OS version typically start in seconds, and others start in about a mi",
+      "descriptionHtml": "&lt;p&gt;&lt;a href=\"https://aws.amazon.com/device-farm/\"&gt;AWS Device Farm&lt;/a&gt;, a service for testing mobile and web apps, now supports Android emulators and iOS simulators alongside real devices for automated and manual testing, enabling faster testing at scale early in your development pipeline. With virtual devices, you can shift testing left to stages that need high speed and volume, such as pull requests, code merges, and smoke tests, and keep real devices for later stages that need high fidelity, such as regression and release testing. Virtual devices running the latest supported OS version typically start in seconds, and others start in about a minute.&lt;/p&gt;\n&lt;p&gt;Previously, you could build and maintain your own Android emulator and iOS simulator infrastructure, which requires separate tooling and compute such as Mac hosts for iOS, or run every stage on real devices, which is slower, limited by device availability, and costs more than early-stage testing needs. Now you can use the same fully managed Device Farm APIs, test environment, private endpoint access, and test frameworks for both virtual and real devices. To switch, you change only the device type, so your pipeline and tests stay the same and you avoid maintaining two separate orchestration layers.&lt;/p&gt;\n&lt;p&gt;Virtual devices use the existing metered &lt;a href=\"https://aws.amazon.com/device-farm/pricing/\"&gt;pricing&lt;/a&gt;. For Android, your existing unmetered slots now go further and run either a real or a virtual device at no additional charge.&lt;/p&gt;\n&lt;p&gt;Android emulators and iOS simulators are available in all &lt;a href=\"https://aws.amazon.com/about-aws/global-infrastructure/regional-product-services/\"&gt;AWS Regions&lt;/a&gt; where AWS Device Farm is offered.&lt;/p&gt;\n&lt;p&gt;To get started, see the AWS Device Farm &lt;a href=\"https://docs.aws.amazon.com/devicefarm/latest/developerguide/virtual-devices.html\" target=\"_blank\"&gt;Developer Guide&lt;/a&gt;.&lt;/p&gt;",
       "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/device-farm-virtual-devices/",
       "publishedAt": "2026-11-25T08:00:00.000Z",
       "updatedAt": "2026-11-25T08:00:00.000Z",
       "categories": [
-        "Developer Tools",
-        "Front End Web Mobile",
         "Mobile",
-        "AWS Device Farm"
+        "Front End Web Mobile",
+        "AWS Device Farm",
+        "Developer Tools"
       ],
       "services": [],
       "tags": [
-        "developer tools",
-        "front end web mobile",
         "mobile",
-        "aws device farm"
+        "front end web mobile",
+        "aws device farm",
+        "developer tools"
       ],
       "isNew": true
     },
@@ -399,22 +486,22 @@
     },
     {
       "id": "78b8e42ab6c04fd6",
-      "title": "Amazon OpenSearch Service new engine now joins logs, traces, and metadata",
-      "description": "Amazon OpenSearch Service now supports distributed joins, high-cardinality aggregations, and OpenSearch query DSL on the new engine. Observability data often spans logs, traces, service metadata, deployment records, and tenant data. Engineers and their AI agents must connect these datasets to determine what failed, where it failed, and who was affected. With Piped Processing Language (PPL) or SQL, engineers and agents can query multiple petabytes of data to connect an error log to its trace, and enrich telemetry with service ownership or deployment metadata, in one query. High-cardinality aggr",
-      "descriptionHtml": "&lt;p&gt;Amazon OpenSearch Service now supports distributed joins, high-cardinality aggregations, and OpenSearch query DSL on the new engine. Observability data often spans logs, traces, service metadata, deployment records, and tenant data. Engineers and their AI agents must connect these datasets to determine what failed, where it failed, and who was affected.&lt;/p&gt; \n&lt;p&gt;With Piped Processing Language (PPL) or SQL, engineers and agents can query multiple petabytes of data to connect an error log to its trace, and enrich telemetry with service ownership or deployment metadata, in one query. High-cardinality aggregations measure incident impact across millions of distinct hosts, users, or tenants. The new engine spreads aggregations and joins across data nodes, so you don't need to copy related data into a single index first. With routing key support, you can keep related documents on the same shard, so lookups and joins on that key stay fast.&lt;/p&gt; \n&lt;p&gt;In addition to PPL and SQL, the new engine now supports OpenSearch query DSL. You get the engine's cost savings and performance improvements for supported analytics workloads without rewriting queries in PPL or SQL. Applications, alerts, and integrations that send query DSL keep working.&lt;/p&gt; \n&lt;p&gt;These features are available on OpenSearch 3.9, at no additional charge, in the following AWS Regions: US East (N. Virginia), US East (Ohio), US West (Oregon), Canada (Central), Asia Pacific (Mumbai), Asia Pacific (Singapore), Asia Pacific (Sydney), Asia Pacific (Tokyo), Europe (Frankfurt), Europe (Ireland), Europe (London), and Europe (Spain). To get started, create or upgrade a domain to OpenSearch 3.9 with the new engine. To learn more, see the &lt;a href=\"https://docs.aws.amazon.com/opensearch-service/latest/developerguide/optimized-log-analytics-queries.html\"&gt;documentation&lt;/a&gt;.&lt;/p&gt;",
+      "title": "Amazon OpenSearch Service optimized engine supports high-cardinality query and DSL",
+      "description": "Amazon OpenSearch Service now supports distributed joins, high-cardinality aggregations, and OpenSearch query DSL on the new engine. Observability data often spans logs, traces, and agent traces. Engineers and their AI agents must connect these datasets to determine what failed, where it failed, and who was affected. With Piped Processing Language (PPL) or SQL, engineers and agents can query multiple petabytes to connect an error log to its trace and enrich telemetry with service ownership or deployment metadata in one query. High-cardinality aggregations help you measure incident impact acros",
+      "descriptionHtml": "&lt;p&gt;Amazon OpenSearch Service now supports distributed joins, high-cardinality aggregations, and OpenSearch query DSL on the new engine. Observability data often spans logs, traces, and agent traces. Engineers and their AI agents must connect these datasets to determine what failed, where it failed, and who was affected.&lt;/p&gt; \n&lt;p&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;With Piped Processing Language (PPL) or SQL, engineers and agents can query multiple petabytes to connect an error log to its trace and enrich telemetry with service ownership or deployment metadata in one query. High-cardinality aggregations help you measure incident impact across millions of distinct hosts, users, or tenants. Because the new engine distributes joins and aggregations across data nodes, you don’t need to copy related data into a single index.&lt;/p&gt; \n&lt;p&gt;Routing key support keeps related documents on the same shard, so lookups and joins on that key stay fast. The new engine also supports OpenSearch query DSL, so applications, alerts, and integrations that send query DSL get its cost and performance benefits for supported analytics workloads without rewrites.&lt;/p&gt; \n&lt;p&gt;These features are available on OpenSearch 3.9, at no additional charge, in the following AWS Regions: US East (N. Virginia), US East (Ohio), US West (Oregon), Canada (Central), Asia Pacific (Mumbai), Asia Pacific (Singapore), Asia Pacific (Sydney), Asia Pacific (Tokyo), Europe (Frankfurt), Europe (Ireland), Europe (London), and Europe (Spain). To get started, create or upgrade a domain to OpenSearch 3.9 with the new engine. To learn more, see the &lt;a href=\"https://docs.aws.amazon.com/opensearch-service/latest/developerguide/optimized-log-analytics-queries.html\"&gt;documentation&lt;/a&gt;.&lt;/p&gt;",
       "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-opensearch-service-distributed-joins",
       "publishedAt": "2026-11-24T17:00:00.000Z",
       "updatedAt": "2026-11-24T17:00:00.000Z",
       "categories": [
-        "Analytics",
-        "Amazon Opensearch Service"
+        "Amazon Opensearch Service",
+        "Analytics"
       ],
       "services": [
         "OpenSearch"
       ],
       "tags": [
-        "analytics",
         "amazon opensearch service",
+        "analytics",
         "opensearch"
       ],
       "isNew": true
@@ -1334,7 +1421,7 @@
         "aws certificate manager",
         "certificate manager"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "57983d6446378554",
@@ -1356,7 +1443,7 @@
         "amazon cloudwatch",
         "cloudwatch"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "527eb11b5a1023ef",
@@ -1377,7 +1464,7 @@
         "business productivity",
         "artificial intelligence"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "a1b1363daeb6610d",
@@ -1394,7 +1481,7 @@
       "tags": [
         "cloudwatch"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "de2e443546a4c1b4",
@@ -1415,7 +1502,7 @@
         "aiml",
         "artificial intelligence"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "a1b9b18959a638ee",
@@ -1435,7 +1522,7 @@
         "amazon bedrock",
         "bedrock"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "3395d608c614c663",
@@ -1456,7 +1543,7 @@
         "aiml",
         "artificial intelligence"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "3fa0a1b8a173063f",
@@ -1476,7 +1563,7 @@
         "amazon rds for oracle",
         "rds"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "34d2fd2bb30df6bc",
@@ -1500,7 +1587,7 @@
         "lambda",
         "eventbridge"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "a39f15289b90bace",
@@ -1517,7 +1604,7 @@
       "tags": [
         "aws network firewall"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "fbccddaf2b7e6232",
@@ -1538,7 +1625,7 @@
         "business productivity",
         "aiml"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "f7f32f6519ace448",
@@ -1557,7 +1644,7 @@
         "cost management",
         "aws compute optimizer"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "a93a659ad8142a65",
@@ -1579,7 +1666,7 @@
         "amazon rds",
         "rds"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "44ebc3610de5ba5d",
@@ -1601,7 +1688,7 @@
         "security identity and compliance",
         "cognito"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "4e6b756fbe35546c",
@@ -1625,7 +1712,7 @@
         "amazon neptune",
         "neptune"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "f6fc24c2f7500285",
@@ -1642,7 +1729,7 @@
       "tags": [
         "cloudwatch"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "0d19e28e15c673d4",
@@ -1661,7 +1748,7 @@
         "aws developer tools",
         "aws govcloud us"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "9d7bb9169e6745f0",
@@ -1680,7 +1767,7 @@
         "partner network",
         "partner"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "cdf6fa319077ebd4",
@@ -1701,7 +1788,7 @@
         "artificial intelligence",
         "partner network"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "24eac1238e843580",
@@ -1720,7 +1807,7 @@
         "partner",
         "partner network"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "99b6d1cb95a1c785",
@@ -1739,7 +1826,7 @@
         "eks",
         "cloudwatch"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "3adcb75ec5e9bc70",
@@ -1760,7 +1847,7 @@
         "business productivity",
         "aiml"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "00eef82c162f59ac",
@@ -1781,7 +1868,7 @@
         "business productivity",
         "artificial intelligence"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "c115dca2f8d1b9a8",
@@ -1798,7 +1885,7 @@
       "tags": [
         "cloud financial management"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "d7cdb6407df00f2b",
@@ -1817,7 +1904,7 @@
         "eks",
         "cloudwatch"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "63b7c095594728b9",
@@ -1834,7 +1921,7 @@
       "tags": [
         "dynamodb"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "73bb6070f668f297",
@@ -1854,7 +1941,7 @@
         "amazon transcribe",
         "transcribe"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "7113873229d52c39",
@@ -1876,7 +1963,7 @@
         "security identity and compliance",
         "iam"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "d0f6f65f1d7f5782",
@@ -1895,7 +1982,7 @@
         "eks",
         "cloudwatch"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "bdd81ac4dab63d7d",
@@ -1919,7 +2006,7 @@
         "amazon sagemaker jumpstart",
         "sagemaker"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "eeeabe29176b56db",
@@ -1940,7 +2027,7 @@
         "partner network",
         "customer enablement"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "c528147c025e6a76",
@@ -1959,7 +2046,7 @@
         "aws management console",
         "cost management"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "59551d2debc11e45",
@@ -1981,7 +2068,7 @@
         "amazon s3",
         "s3"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "bc86dd009daf0a0a",
@@ -1998,7 +2085,7 @@
       "tags": [
         "lambda"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "e034245a1de34914",
@@ -2022,7 +2109,7 @@
         "sagemaker",
         "glue"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "3ccce81dab76c4da",
@@ -2043,7 +2130,7 @@
         "batch",
         "sqs"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "ca9c7a90ddc8ba5f",
@@ -2062,7 +2149,7 @@
         "cost management",
         "cloud financial management"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "2402320ad8bba4f1",
@@ -10906,102 +10993,6 @@
         "business productivity",
         "aiml",
         "artificial intelligence"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "368aa69eadc53400",
-      "title": "Amazon EKS Dashboard now provides fleet-wide visibility into certificate authority (CA) rotation",
-      "description": "Today, Amazon Elastic Kubernetes Service (Amazon EKS) announces certificate authority (CA) rotation visibility in the Amazon EKS Dashboard, giving you a consolidated view of CA rotation across your clusters. The Amazon EKS Dashboard already provides centralized visibility into your clusters across AWS Regions and accounts, and it now includes CA rotation, so you can see where action is needed without checking each cluster individually. Each Amazon EKS cluster has its own CA, and clusters created since 2018 have CAs with a 10-year validity period that are now approaching the point where rotatio",
-      "descriptionHtml": "&lt;p&gt;Today, Amazon Elastic Kubernetes Service (Amazon EKS) announces certificate authority (CA) rotation visibility in the Amazon EKS Dashboard, giving you a consolidated view of CA rotation across your clusters. The Amazon EKS Dashboard already provides centralized visibility into your clusters across AWS Regions and accounts, and it now includes CA rotation, so you can see where action is needed without checking each cluster individually.&lt;/p&gt; \n&lt;p&gt;Each Amazon EKS cluster has its own CA, and clusters created since 2018 have CAs with a 10-year validity period that are now approaching the point where rotation activities should begin. In the EKS Dashboard, you can now see your clusters and their CA rotation status, which clusters have CAs approaching expiration, and upcoming automated rotation events, so platform teams who operate many clusters can prioritize action across their fleet from one place.&lt;/p&gt; \n&lt;p&gt;The Amazon EKS Dashboard aggregates data across your accounts and Regions through AWS Organizations, so you enable trusted access for the dashboard in your organization’s management account to use this capability. You view the dashboard from the US East region (us-east-1), and it is available at no additional cost. CA rotation support extends to all commercial AWS Regions, and the dashboard brings that rotation status together in one fleet-wide view. To learn more, see the &lt;a href=\"https://docs.aws.amazon.com/eks/latest/userguide/certificate-authority-rotation.html\"&gt;Amazon EKS documentation&lt;/a&gt;.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/10/amazon-eks-dashboard-fleet-wide-visibility-certificate-authority-ca-rotation/",
-      "publishedAt": "2026-10-28T18:07:00.000Z",
-      "updatedAt": "2026-10-28T18:07:00.000Z",
-      "categories": [
-        "Security Identity And Compliance",
-        "Amazon Eks",
-        "Compute",
-        "Containers"
-      ],
-      "services": [
-        "EKS"
-      ],
-      "tags": [
-        "security identity and compliance",
-        "amazon eks",
-        "compute",
-        "containers",
-        "eks"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "44076607dd1da013",
-      "title": "Amazon ECS Managed Instances adds cross-instance and Spot consolidation",
-      "description": "Today, Amazon Elastic Container Service (Amazon ECS) Managed Instances introduces two infrastructure optimization updates: cross-instance and Spot consolidation. Cross-instance consolidation evaluates tasks running across multiple underutilized instances together, packing them onto fewer instances to raise utilization and lower costs. Spot consolidation extends this capability to Spot capacity, consolidating underutilized Spot Instances after first verifying replacement capacity is available. Amazon ECS Managed Instances provisions, configures, and operates right-sized Amazon EC2 instances for",
-      "descriptionHtml": "&lt;p&gt;Today, &lt;a href=\"https://aws.amazon.com/ecs/managed-instances/\"&gt;Amazon Elastic Container Service (Amazon ECS) Managed Instances&lt;/a&gt; introduces two infrastructure optimization updates: cross-instance and Spot consolidation. Cross-instance consolidation evaluates tasks running across multiple underutilized instances together, packing them onto fewer instances to raise utilization and lower costs. Spot consolidation extends this capability to Spot capacity, consolidating underutilized Spot Instances after first verifying replacement capacity is available.&lt;/p&gt;\n&lt;p&gt;Amazon ECS Managed Instances provisions, configures, and operates right-sized Amazon EC2 instances for your workloads, balancing availability and cost. Its infrastructure optimization continuously monitors your fleet, reclaiming idle capacity and consolidating underutilized instances with graceful start-before-stop task replacement. Until now, optimization evaluated each instance in isolation for replacement, which worked well when a capacity provider was configured with diverse instance types. However, when a capacity provider was configured with a narrow range of instance types, there were fewer opportunities to consolidate multiple underutilized instances, because no single replacement could yield savings. With cross-instance consolidation, ECS now evaluates and repacks tasks across multiple instances simultaneously. For example, in our testing with a capacity provider configured for c9g instances with a minimum size of 4xlarge, running 261 tasks (each 1 vCPU, 1.94 GiB), cross-instance consolidation reduced the fleet from 19 instances (seven 4xlarge, seven 8xlarge, four 12xlarge, and one 24xlarge) to 13 instances (eight 4xlarge and five 8xlarge), while raising CPU utilization from 42% to 91% and memory utilization from 41% to 88%. Spot consolidation applies the same approach to Spot capacity, first verifying replacement capacity is available. With these enhancements, ECS Managed Instances delivers deeper cost optimization for both your On-Demand and Spot workloads.&lt;/p&gt;\n&lt;p&gt;Cross-instance and Spot consolidation are now available at no additional cost in all AWS Regions, and apply automatically to all existing and new ECS Managed Instances capacity providers. To learn more, see our &lt;a href=\"https://docs.aws.amazon.com/AmazonECS/latest/developerguide/managed-instances-infrastructure-optimization.html\"&gt;documentation&lt;/a&gt;.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/10/ecs-managed-instances-consolidation/",
-      "publishedAt": "2026-10-28T18:00:00.000Z",
-      "updatedAt": "2026-10-28T18:00:00.000Z",
-      "categories": [
-        "Amazon Ecs",
-        "Containers"
-      ],
-      "services": [
-        "ECS"
-      ],
-      "tags": [
-        "amazon ecs",
-        "containers",
-        "ecs"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "5b2d732b6c977ea0",
-      "title": "AWS Lambda durable functions now exports live telemetry for execution insights",
-      "description": "AWS Lambda announces the Durable Execution Telemetry Exporter plugin for Lambda durable functions. This new observability plugin captures the step-by-step history of your durable executions and sends them to one or more destinations of your choice. You can use the exported data to gather operational and business insights and keep history beyond the standard retention period. We are also releasing a companion Model Context Protocol (MCP) server that lets AI agents such as Kiro query your exported telemetry data using natural language. Lambda durable functions helps you build resilient multi-ste",
-      "descriptionHtml": "&lt;p&gt;AWS Lambda announces the Durable Execution Telemetry Exporter plugin for Lambda durable functions. This new observability plugin captures the step-by-step history of your durable executions and sends them to one or more destinations of your choice. You can use the exported data to gather operational and business insights and keep history beyond the standard retention period. We are also releasing a companion Model Context Protocol (MCP) server that lets AI agents such as Kiro query your exported telemetry data using natural language.&lt;/p&gt; \n&lt;p&gt;Lambda durable functions helps you build resilient multi-step applications and AI workflows that run for up to one year. The new Telemetry Exporter sends data such as execution status, operation timing, step input and output, and errors to 13 built-in destinations. Destinations include Amazon CloudWatch Logs, Amazon S3 for Amazon Athena, Amazon DynamoDB, Amazon Aurora, and Amazon OpenSearch Service. You can redact sensitive fields before export and set a sampling rate to control data volume. With the MCP server, an on-call engineer can ask an AI agent to list recent failed executions and find the cause of a failure, and a business analyst can find all transactions for a specific customer.&lt;/p&gt; \n&lt;p&gt;The exporter is available for TypeScript, Python, Java, and Go. To get started, &lt;a href=\"https://docs.aws.amazon.com/durable-execution/sdk-reference/observability/telemetry/exporter/\"&gt;install&lt;/a&gt; the exporter, register the plugin in your function handler, then &lt;a href=\"https://docs.aws.amazon.com/durable-execution/sdk-reference/observability/telemetry/mcp/\"&gt;add&lt;/a&gt; the MCP server to your agent.&lt;/p&gt; \n&lt;p&gt;The Durable Execution Telemetry Exporter is available at no additional charge in all AWS Regions that support Lambda durable functions. To learn more, see the Durable Execution SDK &lt;a href=\"https://docs.aws.amazon.com/durable-execution/sdk-reference/observability/telemetry/\"&gt;documentation&lt;/a&gt; and the &lt;a href=\"https://aws.amazon.com/blogs/compute/observing-aws-lambda-durable-functions-with-the-durable-execution-telemetry-exporter/\"&gt;blog post&lt;/a&gt;.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/10/lambda-durable-telemetry/",
-      "publishedAt": "2026-10-28T18:00:00.000Z",
-      "updatedAt": "2026-10-28T18:00:00.000Z",
-      "categories": [
-        "AWS Lambda",
-        "Serverless"
-      ],
-      "services": [
-        "Lambda"
-      ],
-      "tags": [
-        "aws lambda",
-        "serverless",
-        "lambda"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "dfbc0bcf24879e0f",
-      "title": "Amazon EKS Auto Mode now supports Kubernetes Gateway API",
-      "description": "Amazon EKS Auto Mode now supports the Kubernetes Gateway API, giving customers a standard, portable way to define how traffic reaches their applications. Customers can configure application load balancing using Gateway and HTTPRoute resources, and EKS Auto Mode provisions and manages the underlying AWS infrastructure automatically. With this launch, EKS Auto Mode customers can adopt the next-generation Kubernetes traffic management standard without installing or configuring a separate controller. Capabilities include HTTP and gRPC routing, cross-namespace traffic routing for multi-team environ",
-      "descriptionHtml": "&lt;p&gt;Amazon EKS Auto Mode now supports the Kubernetes Gateway API, giving customers a standard, portable way to define how traffic reaches their applications. Customers can configure application load balancing using Gateway and HTTPRoute resources, and EKS Auto Mode provisions and manages the underlying AWS infrastructure automatically.&lt;/p&gt; \n&lt;p&gt;With this launch, EKS Auto Mode customers can adopt the next-generation Kubernetes traffic management standard without installing or configuring a separate controller. Capabilities include HTTP and gRPC routing, cross-namespace traffic routing for multi-team environments, weighted traffic splitting, header-based routing, and automatic TLS certificate discovery through AWS Certificate Manager. Existing workloads using Ingress resources continue to work alongside Gateway API resources.&lt;/p&gt; \n&lt;p&gt;To get started, see the &lt;a href=\"https://docs.aws.amazon.com/eks/latest/userguide/auto-configure-gateway-api.html\"&gt;Amazon EKS documentation&lt;/a&gt;. Gateway API support is included as part of EKS Auto Mode and is available in all AWS Regions where EKS Auto Mode is supported. Standard charges apply for the AWS load balancing resources provisioned.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/10/amazon-eks-auto-mode-kubernetes-gateway-api/",
-      "publishedAt": "2026-10-28T17:33:00.000Z",
-      "updatedAt": "2026-10-28T17:33:00.000Z",
-      "categories": [
-        "Amazon Eks",
-        "Compute",
-        "Networking",
-        "Containers"
-      ],
-      "services": [
-        "EKS"
-      ],
-      "tags": [
-        "amazon eks",
-        "compute",
-        "networking",
-        "containers",
-        "eks"
       ],
       "isNew": false
     }
