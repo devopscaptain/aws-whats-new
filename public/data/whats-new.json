@@ -1,7 +1,96 @@
 {
-  "lastUpdated": "2026-11-30T04:20:03.462Z",
+  "lastUpdated": "2026-11-30T20:53:24.629Z",
   "itemCount": 500,
   "items": [
+    {
+      "id": "a0104beaab15d994",
+      "title": "AWS Interconnect - last mile is now generally available with AT&amp;T",
+      "description": "Today, AWS announced the general availability of AWS Interconnect - last mile with AT&amp;T. You can now connect your data center, branch office, or colocation facility to AWS through AT&amp;T's network. AWS Interconnect - last mile gives you managed, private, resilient connections to AWS, so you don't have to order cross-connects or configure routers. Every connection is provisioned by default across two physically diverse locations with four redundant links. It is backed by a 99.99% availability SLA up to the Direct Connect port, with zero downtime maintenance. Traffic between AWS and partne",
+      "descriptionHtml": "&lt;p&gt;Today, AWS announced the general availability of AWS Interconnect - last mile with AT&amp;amp;T. You can now connect your data center, branch office, or colocation facility to AWS through AT&amp;amp;T's network.&lt;/p&gt; \n&lt;p&gt;AWS Interconnect - last mile gives you managed, private, resilient connections to AWS, so you don't have to order cross-connects or configure routers. Every connection is provisioned by default across two physically diverse locations with four redundant links. It is backed by a 99.99% availability SLA up to the Direct Connect port, with zero downtime maintenance. Traffic between AWS and partner edge devices is encrypted with MACsec by default. You can scale bandwidth from 1 Gbps to 100 Gbps on demand in the AWS Management Console.&lt;/p&gt; \n&lt;p&gt;In June, AT&amp;amp;T launched support for AWS Interconnect - last mile in gated preview and adopted the open specification that powers the service. AT&amp;amp;T now joins Lumen in general availability, with Megaport and Equinix available in preview.&lt;/p&gt; \n&lt;p&gt;Interconnect - last mile connections with AT&amp;amp;T are available through the Northern Virginia metro, with San Jose following by the end of December 2026. You can create connections from the AWS Management Console or the AT&amp;amp;T portal, or using &lt;a href=\"https://docs.aws.amazon.com/cli/latest/reference/interconnect/\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;AWS CLI&lt;/a&gt;, or &lt;a href=\"https://docs.aws.amazon.com/pdfs/interconnect/latest/api/interconnect-api.pdf\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;AWS Interconnect API&lt;/a&gt;. For pricing, see &lt;a href=\"https://aws.amazon.com/interconnect/lastmile/pricing/\"&gt;AWS Interconnect - last mile pricing&lt;/a&gt;. To learn more, see the &lt;a href=\"https://docs.aws.amazon.com/interconnect/latest/userguide/what-is-interconnect.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;AWS Interconnect - last mile documentation&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/interconnect-last-mile-ga-att/",
+      "publishedAt": "2026-11-30T19:30:00.000Z",
+      "updatedAt": "2026-11-30T19:30:00.000Z",
+      "categories": [
+        "AWS Direct Connect",
+        "Networking And Content Delivery"
+      ],
+      "services": [
+        "Connect"
+      ],
+      "tags": [
+        "aws direct connect",
+        "networking and content delivery",
+        "connect"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "1c2205cb25b0e66e",
+      "title": "AWS CloudFormation and CDK expand AWS-managed proactive controls for data protection and business continuity",
+      "description": "AWS CloudFormation and AWS CDK now support 88 new AWS-managed proactive controls for data protection and business continuity. The controls help your developers and AI agents that deploy with CloudFormation and AWS CDK prevent common deployment mistakes, such as deleting data or disrupting a running application. AWS already offers proactive controls that you can enable to check security and compliance requirements. The new controls are built from the checks AWS runs on its own infrastructure at large scale. Data protection controls that check whether a resource is still in use are enabled by de",
+      "descriptionHtml": "&lt;p&gt;AWS CloudFormation and AWS CDK now support 88 new AWS-managed proactive controls for data protection and business continuity. The controls help your developers and AI agents that deploy with CloudFormation and AWS CDK prevent common deployment mistakes, such as deleting data or disrupting a running application. AWS already offers proactive controls that you can enable to check security and compliance requirements. The new controls are built from the checks AWS runs on its own infrastructure at large scale.&lt;/p&gt; \n&lt;p&gt;Data protection controls that check whether a resource is still in use are enabled by default in Warn mode in every account. These controls read a resource's recent activity to tell whether your applications still use it. In Warn mode, a control reports a finding and the deployment continues. In Fail mode, the control stops the deployment before any resource changes. For example, if you remove an Amazon DynamoDB table that still receives traffic from your template, the change set that previews your deployment reports a finding that names the table and the issue. You see findings in the CloudFormation console, in the DescribeEvents API, and in cdk deploy output.&lt;/p&gt; \n&lt;p&gt;To review the controls, open the Hooks page in the CloudFormation console or use the AWS CLI. You can enable or disable any control, and set each control to Warn or Fail. To apply the same settings across accounts, Regions, or your entire organization, use AWS CloudFormation StackSets. The controls check stack operations that run through CloudFormation, including deployments with AWS CDK and AWS Serverless Application Model (AWS SAM). To learn more, see &amp;nbsp;&lt;a href=\"https://docs.aws.amazon.com/cloudformation-cli/latest/hooks-userguide/proactive-controls-hooks.html\"&gt;Proactive controls&amp;nbsp;&lt;/a&gt; in the AWS CloudFormation User Guide.&lt;/p&gt; \n&lt;p&gt;The new proactive controls are available at no additional charge in all AWS Regions where CloudFormation is supported, except the AWS China Regions. See the AWS Region table.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/cloudformation-cdk-proactive-controls/",
+      "publishedAt": "2026-11-30T06:00:00.000Z",
+      "updatedAt": "2026-11-30T06:00:00.000Z",
+      "categories": [],
+      "services": [
+        "CloudFormation",
+        "CDK"
+      ],
+      "tags": [
+        "cloudformation",
+        "cdk"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "d4920de58629e416",
+      "title": "AWS Quick now catches what changes in your work and follows up the way you would (Preview)",
+      "description": "Today, AWS announces that AWS Quick now proactively assists with the changes that affect your work, catching what matters and doing the follow-up the way you would without needing a prompt. Quick already answers your questions and collects your updates in Feed, and now it also keeps up with the changes that matter in meetings you missed or threads you weren't on. With Quick keeping you up to date, knowledge workers and leaders can spend less time tracking changes and more time taking action. Quick starts from what it already knows about your projects and priorities, finds the changes that matt",
+      "descriptionHtml": "&lt;p&gt;Today, AWS announces that AWS Quick now proactively assists with the changes that affect your work, catching what matters and doing the follow-up the way you would without needing a prompt. Quick already answers your questions and collects your updates in Feed, and now it also keeps up with the changes that matter in meetings you missed or threads you weren't on. With Quick keeping you up to date, knowledge workers and leaders can spend less time tracking changes and more time taking action.&lt;/p&gt; \n&lt;p&gt;Quick starts from what it already knows about your projects and priorities, finds the changes that matter across your email, meetings, chat, documents, dashboards, and news, and prepares the follow-up in your style. It also decides how urgent each update is: when new pricing is posted, it can revise the proposal you promised your team and send you a phone notification if it can't wait, while less urgent work waits in Quick or your Feed. It works from day one with no setup for users, within the permissions your company already has, and it shows its sources and sends nothing without your approval.&lt;/p&gt; \n&lt;p&gt;The preview is available in all &lt;a href=\"https://docs.aws.amazon.com/quick/latest/userguide/regions.html\"&gt;AWS Regions &lt;/a&gt;where AWS Quick is available.&lt;/p&gt; \n&lt;p&gt;To request access, administrators can &lt;a href=\"https://pages.awscloud.com/AWS-Quick-Proactive-Preview.html?trk=0ea79374-057c-4897-84f0-5fe792905a8f&amp;amp;sc_channel=ps\"&gt;register here&lt;/a&gt; or contact their AWS account team. To learn more, see the &lt;a href=\"https://aws.amazon.com/quick/\"&gt;AWS Quick product page&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-proactive-capabilities/",
+      "publishedAt": "2026-11-30T02:51:00.000Z",
+      "updatedAt": "2026-11-30T02:51:00.000Z",
+      "categories": [],
+      "services": [],
+      "tags": [],
+      "isNew": true
+    },
+    {
+      "id": "8e34320241bf98a2",
+      "title": "New features for AWS Quick include Kiro integration and a shared license",
+      "description": "Today, AWS launches a deeper integration between AWS Quick and Kiro, making it easier for every user to do their best work with the right tool for each task. Kiro is the agentic engineering system for developers who care about quality. People who know what software their team needs can plan in the Quick desktop app, then bring in Kiro to build the right software, without explaining the context again. For example, an operations lead can research a reporting gap in Quick. Quick turns that research into a task brief and starts a Kiro session on their computer. They can run several Kiro sessions a",
+      "descriptionHtml": "&lt;p&gt;Today, AWS launches a deeper integration between AWS Quick and Kiro, making it easier for every user to do their best work with the right tool for each task. Kiro is the agentic engineering system for developers who care about quality. People who know what software their team needs can plan in the Quick desktop app, then bring in Kiro to build the right software, without explaining the context again.&lt;/p&gt; \n&lt;p&gt;For example, an operations lead can research a reporting gap in Quick. Quick turns that research into a task brief and starts a Kiro session on their computer. They can run several Kiro sessions at once and steer each one from Quick. When Kiro has a question, Quick drafts an answer, and Kiro asks for approval before any action its permission settings don't allow.&lt;/p&gt; \n&lt;p&gt;The shared license extends Kiro credit pooling to Quick. Each $20-per-month Kiro seat adds 500 monthly credits to a pool shared within your AWS account and Region. Administrators set credit limits in the Kiro console, and a Quick dashboard shows usage for both.&lt;/p&gt; \n&lt;p&gt;This will be available in the following AWS Regions: US East (N. Virginia), and Europe (Frankfurt). The shared license is available to new Quick customers whose AWS accounts use IAM Identity Center, and to customers already using Kiro credit pooling.&lt;/p&gt; \n&lt;p&gt;To request access to preview, administrators can &lt;a href=\"https://pages.awscloud.com/Kiro-in-AWS-Quick-Preview.html\"&gt;register here&lt;/a&gt;. To learn more, see &lt;a href=\"https://docs.aws.amazon.com/quick/latest/userguide/coding-agents.html\"&gt;Coding agents&lt;/a&gt; in the AWS Quick User Guide.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-kiro-integration-shared-license/",
+      "publishedAt": "2026-11-30T00:58:00.000Z",
+      "updatedAt": "2026-11-30T00:58:00.000Z",
+      "categories": [],
+      "services": [],
+      "tags": [],
+      "isNew": true
+    },
+    {
+      "id": "51e7f19adbcdfa85",
+      "title": "Find, buy, and pull premium container content on Amazon ECR Public",
+      "description": "Amazon Elastic Container Registry (Amazon ECR) Public now supports premium content, so customers can find, buy, and pull paid container images in the same registry they already use. Software publishers sell these images through AWS Marketplace and distribute them from the same registry they use for free public content. Customers purchase premium products on the Amazon ECR Public Gallery , in addition to AWS Marketplace, and can pull right away. Amazon ECR Public scans premium images with Amazon Inspector and shows vulnerability findings on the gallery, so customers can review an image's securi",
+      "descriptionHtml": "&lt;p&gt;Amazon Elastic Container Registry (Amazon ECR) Public now supports premium content, so customers can find, buy, and pull paid container images in the same registry they already use. Software publishers sell these images through AWS Marketplace and distribute them from the same registry they use for free public content.&lt;/p&gt; \n&lt;p&gt;Customers purchase premium products on the &lt;a href=\"https://gallery.ecr.aws/\"&gt;Amazon ECR Public Gallery&lt;/a&gt;, in addition to AWS Marketplace, and can pull right away. Amazon ECR Public scans premium images with Amazon Inspector and shows vulnerability findings on the gallery, so customers can review an image's security posture and trends from scan results before and after they buy. Customers can use IAM policies to control which principals in their account can pull premium images, and they can use Amazon ECR pull through cache to keep premium images in sync in their private registry.&lt;/p&gt; \n&lt;p&gt;Publishers create a premium repository, push images to it, and associate it to one or more AWS Marketplace products. Amazon ECR Public verifies the customer's entitlement on every pull. Accounts can pull images only as long as they have an active subscription to a linked product. Publishers set pricing and offers, while AWS Marketplace handles the billing. Publishers can also link a premium repository to a free repository so that customers can compare the free and premium versions side by side on the Amazon ECR Public Gallery.&lt;/p&gt; \n&lt;p&gt;Launch partners include Chainguard, Docker, ScaleOps, RapidFort, and Echo, which offer premium container images on the Amazon ECR Public Gallery today.&lt;/p&gt; \n&lt;p&gt;To learn more, see &lt;a href=\"https://docs.aws.amazon.com/AmazonECR/latest/public/public-repository-types.html\"&gt;&lt;b&gt;Repository types&lt;/b&gt;&lt;/a&gt; in the Amazon ECR Public User Guide. For pricing, see &lt;a href=\"https://aws.amazon.com/ecr/pricing/\"&gt;&lt;b&gt;Amazon ECR pricing&lt;/b&gt;&lt;/a&gt;. To search and browse premium content, visit the &lt;a href=\"https://gallery.ecr.aws/\"&gt;&lt;b&gt;Amazon ECR Public Gallery&lt;/b&gt;&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ecr-public-premium-content",
+      "publishedAt": "2026-11-29T23:19:00.000Z",
+      "updatedAt": "2026-11-29T23:19:00.000Z",
+      "categories": [
+        "Containers",
+        "Amazon Ecr"
+      ],
+      "services": [
+        "ECR"
+      ],
+      "tags": [
+        "containers",
+        "amazon ecr",
+        "ecr"
+      ],
+      "isNew": true
+    },
     {
       "id": "7f591bd7aabe5e2a",
       "title": "AWS Glue Data Catalog now supports built-in lineage for data and AI assets",
@@ -125,6 +214,30 @@
       "isNew": true
     },
     {
+      "id": "01f12f4b8721c6e2",
+      "title": "Amazon SageMaker AI announces SageMaker AI optimizer, an agent-guided experience to evaluate, improve, and monitor models",
+      "description": "Amazon SageMaker AI now offers SageMaker AI optimizer, an agent-guided experience that helps ML engineers and data scientists find or build a model that meets your quality, latency, and cost criteria. It also keeps that model meeting those criteria in production. Teams moving generative AI applications to production often spend weeks building an evaluation dataset, improving models that fall short, and checking quality after launch. They often use a separate tool for each step. With SageMaker AI optimizer, an AI agent turns your use case into evaluation criteria and connects SageMaker AI data ",
+      "descriptionHtml": "&lt;p&gt;Amazon SageMaker AI now offers SageMaker AI optimizer, an agent-guided experience that helps ML engineers and data scientists find or build a model that meets your quality, latency, and cost criteria. It also keeps that model meeting those criteria in production. Teams moving generative AI applications to production often spend weeks building an evaluation dataset, improving models that fall short, and checking quality after launch. They often use a separate tool for each step.&amp;nbsp;With SageMaker AI optimizer, an AI agent turns your use case into evaluation criteria and connects SageMaker AI data preparation, evaluation, model customization, deployment, and monitoring in one workflow. You can use it in SageMaker Studio or in a coding agent such as Claude, Codex, or Kiro.&lt;/p&gt; \n&lt;p&gt;The agent evaluates candidate models, including the model you use today, and ranks them against your criteria on a leaderboard. If a model meets your criteria, you deploy it, and SageMaker AI scores a sample of its live traffic and alerts you when quality drops. If no model meets your criteria, the agent lays out optimization options and shows which is least expensive. Options include prompt optimization, hyperparameter optimization, supervised fine-tuning (SFT), reinforcement fine-tuning (RFT), and direct preference optimization (DPO). The agent runs the options you choose until a model meets your criteria and is ready to deploy.&lt;/p&gt; \n&lt;p&gt;SageMaker AI optimizer is available in the US East (N. Virginia) and US West (Oregon) AWS Regions.&lt;/p&gt; \n&lt;p&gt;To get started, see the&amp;nbsp;&lt;a href=\"https://docs.aws.amazon.com/sagemaker/latest/dg/sagemaker-ai-optimizer-walkthrough.html\"&gt;Amazon SageMaker AI optimizer documentation&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/sagemaker-ai-optimizer-agent-guided/",
+      "publishedAt": "2026-11-29T18:56:00.000Z",
+      "updatedAt": "2026-11-29T18:56:00.000Z",
+      "categories": [
+        "Amazon Sagemaker",
+        "Artificial Intelligence",
+        "Amazon Sagemaker Studio"
+      ],
+      "services": [
+        "SageMaker"
+      ],
+      "tags": [
+        "amazon sagemaker",
+        "artificial intelligence",
+        "amazon sagemaker studio",
+        "sagemaker"
+      ],
+      "isNew": true
+    },
+    {
       "id": "1783fe5be7a67abc",
       "title": "AWS Glue Data Catalog adds Snowflake and Databricks integrations for search and query",
       "description": "AWS Glue Data Catalog (GDC) now integrates with Snowflake Horizon Catalog and Databricks Unity Catalog, making the datasets in these catalogs queryable using AWS analytics engines and bringing in any metadata that describes them. You can then annotate these datasets in GDC with additional business context that you define and search them by their meaning, giving your teams and AI agents one understanding of your data, whichever catalog you use. With a few clicks in the AWS Management Console, you can instantiate your Snowflake Horizon Catalog or Databricks Unity Catalog as a new catalog in GDC.",
@@ -202,6 +315,71 @@
         "glue",
         "mwaa"
       ],
+      "isNew": true
+    },
+    {
+      "id": "facdc34e3285b7ce",
+      "title": "Amazon Connect Customer now attributes evaluation scores to specific self-service AI agents",
+      "description": "Amazon Connect Customer can now separately evaluate each AI agent that worked on a contact, providing managers with insight on which agents perform well and which need improvement. Managers can set up automated evaluations using out-of-the-box criteria — such as handoff rates and response completeness — or custom criteria, such as whether the AI agent offered to solve additional issues. Managers can then view aggregated evaluation scores by AI agent within analytics dashboards, so they can monitor trends and drive improvements. This feature is available in the following AWS Regions: US East (N",
+      "descriptionHtml": "&lt;p&gt;Amazon Connect Customer can now separately evaluate each AI agent that worked on a contact, providing managers with insight on which agents perform well and which need improvement. Managers can set up automated evaluations using out-of-the-box criteria — such as handoff rates and response completeness — or custom criteria, such as whether the AI agent offered to solve additional issues. Managers can then view aggregated evaluation scores by AI agent within analytics dashboards, so they can monitor trends and drive improvements.&lt;/p&gt; \n&lt;p&gt;This feature is available in the following AWS Regions: US East (N. Virginia), US West (Oregon), Canada (Central), Europe (Frankfurt), Europe (London), Asia Pacific (Singapore), Asia Pacific (Sydney), Asia Pacific (Seoul), Asia Pacific (Tokyo). To learn more, visit our &lt;a href=\"https://docs.aws.amazon.com/connect/latest/adminguide/performance-evaluations-automated-interactions.html\"&gt;documentation&lt;/a&gt; and our &lt;a href=\"https://aws.amazon.com/products/connect/customer/conversational-analytics/\"&gt;webpage&lt;/a&gt;. For Amazon Connect Customer pricing, visit our &lt;a href=\"https://aws.amazon.com/products/connect/customer/pricing/?trk=758059ab-77e5-44fc-8a4a-1be845ee42b9&amp;amp;sc_channel=ps&amp;amp;ef_id=Cj0KCQiA-8XXBhDaARIsADnEOrC6AcGdc359ptTkUc4LUTvbjzEeQ5z7gYhB7FnoadVenwtyW0c3VoAaApRdEALw_wcB:G:s&amp;amp;gclid=Cj0KCQiA-8XXBhDaARIsADnEOrC6AcGdc359ptTkUc4LUTvbjzEeQ5z7gYhB7FnoadVenwtyW0c3VoAaApRdEALw_wcB\"&gt;pricing&lt;/a&gt; page.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-connect-customer-attributes-evaluation-scores-self-service-ai-agents/",
+      "publishedAt": "2026-11-29T18:00:00.000Z",
+      "updatedAt": "2026-11-29T18:00:00.000Z",
+      "categories": [
+        "Amazon Connect",
+        "Contact Center"
+      ],
+      "services": [
+        "Connect"
+      ],
+      "tags": [
+        "amazon connect",
+        "contact center",
+        "connect"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "2d408134874ff865",
+      "title": "AWS publishes an open-source Terraform provider for agentic CX designer",
+      "description": "AWS has published an open-source Terraform provider for agentic CX designer in Amazon Connect Customer. A Terraform provider connects Terraform to a service, allowing you to define and manage agentic CX designer resources as code. You can now version, review, and deploy these applications with the same version control and change review processes your engineering and DevOps teams use for the rest of your infrastructure. With this launch, you can define flows, data requests, slot types, knowledge bases, guardrails, roles, builds, and deployments across 21 resource types. Every resource supports ",
+      "descriptionHtml": "&lt;p&gt;AWS has published an open-source Terraform provider for agentic CX designer in Amazon Connect Customer. A Terraform provider connects Terraform to a service, allowing you to define and manage agentic CX designer resources as code. You can now version, review, and deploy these applications with the same version control and change review processes your engineering and DevOps teams use for the rest of your infrastructure.&lt;/p&gt; \n&lt;p&gt;With this launch, you can define flows, data requests, slot types, knowledge bases, guardrails, roles, builds, and deployments across 21 resource types. Every resource supports import, so you can bring applications built in the console under Terraform management without rebuilding them. You can review changes before they are applied and promote the same conversational application from development to production using the same configuration. The provider also validates references at plan and build time, so a flow that points to a missing variable or data request is caught before deployment.&lt;/p&gt; \n&lt;p&gt;You can use the provider in any AWS Region where agentic CX designer is available. This is a community-supported open-source project available under the Apache 2.0 license. To learn more, including installation instructions and complete examples, visit the &lt;a href=\"https://github.com/amazon-connect/terraform-provider-acxd\"&gt;terraform-provider-acxd repository&lt;/a&gt; on GitHub. To learn more about Amazon Connect Customer, an agentic AI solution that helps enterprises deliver exceptional customer experiences, visit the Amazon Connect Customer &lt;a href=\"https://docs.aws.amazon.com/connect/latest/adminguide/acxd.html\"&gt;website&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-connect-customer-acxd-terraform-provider/",
+      "publishedAt": "2026-11-29T18:00:00.000Z",
+      "updatedAt": "2026-11-29T18:00:00.000Z",
+      "categories": [],
+      "services": [
+        "Terraform"
+      ],
+      "tags": [
+        "terraform"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "276ec2e2dd9af711",
+      "title": "AWS Quick for legal teams (Preview)",
+      "description": "Announcing legal capabilities for AWS Quick, available through specialized plugins that brings legal work into one governed workspace. Legal professionals have long coordinated across disconnected systems, re-establishing context in each one. Now, Quick connects those systems so attorneys can move from research to advice, and from first draft to final work product, in one place. With AWS Quick, litigators can build out chronologies and issues from evidentiary corpora, using that to drive legal research across tools and build work product for client responses, motions, and briefs. They can draf",
+      "descriptionHtml": "&lt;p&gt;Announcing legal capabilities for AWS Quick, available through specialized plugins that brings legal work into one governed workspace. Legal professionals have long coordinated across disconnected systems, re-establishing context in each one. Now, Quick connects those systems so attorneys can move from research to advice, and from first draft to final work product, in one place.&lt;br&gt; With AWS Quick, litigators can build out chronologies and issues from evidentiary corpora, using that to drive legal research across tools and build work product for client responses, motions, and briefs. They can draft and redline contracts from approved templates and practice standards as well as track obligations across the contract portfolio. Regulatory teams can track changing regulations through horizon scanning to identify the impact of rule making activity on their business. They can also prepare first-drafts of responses to regulatory inquiries. In all legal work, teams can scope access to authorized users for specific matters.&lt;br&gt; AWS Quick integrates with e-discovery, legal research, document management, contract intelligence, matter and practice management, and business systems to enable legal teams to rapidly build new capabilities that differentiate their practices.&lt;/p&gt; \n&lt;p&gt;Available in Preview to all customers in the following AWS Regions: Asia Pacific (Mumbai), Canada (Central), Europe (Paris), South America (São Paulo), Asia Pacific (Sydney), US West (Oregon), Europe (Ireland), US East (N. Virginia), Asia Pacific (Tokyo), Asia Pacific (Singapore), Europe (Frankfurt), and Europe (London).&lt;/p&gt; \n&lt;p&gt;To learn more, see [Documents] in the &lt;i&gt;AWS Quick User Guide&lt;/i&gt;. To get started, visit &lt;a href=\"https://aws.amazon.com/quick/industries\"&gt;AWS Quick&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-legal-preview/",
+      "publishedAt": "2026-11-29T17:42:00.000Z",
+      "updatedAt": "2026-11-29T17:42:00.000Z",
+      "categories": [],
+      "services": [],
+      "tags": [],
+      "isNew": true
+    },
+    {
+      "id": "af1809816ed631e6",
+      "title": "AWS Quick now includes Quick Docs (Preview)",
+      "description": "AWS Quick now offers Quick Docs in preview, AI-native documents where your team and agents work from first draft to final version in one place. Most work starts with one person and finishes with many, but drafts often lose their context when teams export them for review. With Quick Docs, the work and its context stay together and you can find and browse the docs you created or that were shared with you in your Library. For example, a marketing lead can have Quick draft a launch plan in their style from past work and business data, then co-edit it with teammates in real time. Reviewers can ask ",
+      "descriptionHtml": "&lt;p&gt;AWS Quick now offers Quick Docs in preview, AI-native documents where your team and agents work from first draft to final version in one place. Most work starts with one person and finishes with many, but drafts often lose their context when teams export them for review. With Quick Docs, the work and its context stay together and you can find and browse the docs you created or that were shared with you in your Library.&lt;/p&gt; \n&lt;p&gt;For example, a marketing lead can have Quick draft a launch plan in their style from past work and business data, then co-edit it with teammates in real time. Reviewers can ask Quick or a specialist agent, such as a legal reviewer, to review the document for accuracy and suggest edits. Or they could mention Quick in a comment to address feedback, where Quick acts and responds in the comment thread. Each change shows who made it and where the information came from.&lt;/p&gt; \n&lt;p&gt;The Quick Docs preview is available on web and desktop in the following AWS Regions: US East (N. Virginia), US West (Oregon), Europe (Ireland), Europe (London), and Asia Pacific (Sydney).&lt;/p&gt; \n&lt;p&gt;To request access to the preview, administrators can &lt;a href=\"https://pages.awscloud.com/Quick-Docs-Preview.html\"&gt;register here&lt;/a&gt;. If accepted, access will be provided starting in December.. To get started with Quick, visit &lt;a href=\"https://aws.amazon.com/quick/\"&gt;AWS Quick&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-docs-preview/",
+      "publishedAt": "2026-11-29T17:37:00.000Z",
+      "updatedAt": "2026-11-29T17:37:00.000Z",
+      "categories": [],
+      "services": [],
+      "tags": [],
       "isNew": true
     },
     {
@@ -317,6 +495,98 @@
       "isNew": true
     },
     {
+      "id": "dd446075d9d2018a",
+      "title": "Amazon Bedrock Guardrails announces stateful guardrails in gated preview",
+      "description": "Amazon Bedrock Guardrails now offers stateful guardrails in gated preview for multi-turn chat assistants and AI agents. Stateful guardrails evaluate each request with the application’s system prompt and the relevant session history, not only the current message. Your application sends its system prompt and the earlier turns. Amazon Bedrock Guardrails selects the context that matters for each turn. The preview includes two checks on the InvokeGuardrailChecks API. Stateful Prompt attack helps reduce false positives on normal instructions that resemble attacks, such as a coding agent that is told",
+      "descriptionHtml": "&lt;p&gt;Amazon Bedrock Guardrails now offers stateful guardrails in gated preview for multi-turn chat assistants and AI agents. Stateful guardrails evaluate each request with the application’s system prompt and the relevant session history, not only the current message. Your application sends its system prompt and the earlier turns. Amazon Bedrock Guardrails selects the context that matters for each turn.&amp;nbsp;&lt;br&gt; The preview includes two checks on the InvokeGuardrailChecks API. Stateful Prompt attack helps reduce false positives on normal instructions that resemble attacks, such as a coding agent that is told to ignore generated files. It also helps detect attacks spread across turns or hidden in tool results. The security threat check reviews user prompts and agent tool calls. It flags connections to domains and IP addresses that AWS threat intelligence marks as malicious, commands that expose credentials or escalate privileges, and tool calls that break a security principle given the session so far.&amp;nbsp;&lt;br&gt; When your application calls the security threat check before a tool runs, it can stop the call, ask the user to confirm it or log it.&amp;nbsp;&lt;br&gt; The gated preview is available to allowlisted customers in US East (N. Virginia) and US West (Oregon) Regions. To request access, contact your AWS account team or request access &lt;a href=\"https://pages.awscloud.com/Amazon-stated-guardrails-preview.html\"&gt;here&lt;/a&gt;.&lt;/p&gt; \n&lt;p&gt;&amp;nbsp;&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/bedrock-guardrails-stateful-guardrails-preview/",
+      "publishedAt": "2026-11-29T17:00:00.000Z",
+      "updatedAt": "2026-11-29T17:00:00.000Z",
+      "categories": [
+        "Amazon Bedrock",
+        "Artificial Intelligence"
+      ],
+      "services": [
+        "Bedrock"
+      ],
+      "tags": [
+        "amazon bedrock",
+        "artificial intelligence",
+        "bedrock"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "52243efc0accfb14",
+      "title": "Simplified external tool integration for AgentCore harness is now available in preview",
+      "description": "Amazon Bedrock AgentCore now provides a simplified console experience for connecting AgentCore harness agents to external tools in preview. Previously, developers needed to manage complex gateway constructions directly in their workflows. With this new console experience, an administrator sets up a tool once and approves the actions agents can take. Developers then attach it to an AgentCore harness without handling credentials or Gateway resources. Administrators pick a connector from an AWS-maintained catalog, including GitHub, Atlassian, Stripe, PagerDuty, Linear, and Zapier, or add a compat",
+      "descriptionHtml": "&lt;p&gt;Amazon Bedrock AgentCore now provides a simplified console experience for connecting AgentCore harness agents to external tools in preview. Previously, developers needed to manage complex gateway constructions directly in their workflows. With this new console experience, an administrator sets up a tool once and approves the actions agents can take. Developers then attach it to an AgentCore harness without handling credentials or Gateway resources.&lt;/p&gt; \n&lt;p&gt;Administrators pick a connector from an AWS-maintained catalog, including GitHub, Atlassian, Stripe, PagerDuty, Linear, and Zapier, or add a compatible public MCP endpoint. AgentCore handles routing, authentication, and tool execution, and enforces the approved tool set on every call. Customers who need private VPC targets or direct gateway control can keep using AgentCore gateway.&lt;/p&gt; \n&lt;p&gt;This new console experience is available in public preview in the AWS Regions listed &lt;a href=\"https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/agentcore-regions.html\"&gt;here&lt;/a&gt;. To learn more, visit the &lt;a href=\"https://docs.aws.amazon.com/bedrock-agentcore/\"&gt;AgentCore documentation&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/agentcore-connections-preview/",
+      "publishedAt": "2026-11-29T17:00:00.000Z",
+      "updatedAt": "2026-11-29T17:00:00.000Z",
+      "categories": [
+        "Amazon Bedrock",
+        "Artificial Intelligence"
+      ],
+      "services": [
+        "Bedrock"
+      ],
+      "tags": [
+        "amazon bedrock",
+        "artificial intelligence",
+        "bedrock"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "05c9a1a70f7400ea",
+      "title": "AgentCore payments introduces agentic commerce capabilities, with Stripe, Paypal and Amazon Pay",
+      "description": "Today, AWS introduces AgentCore payments for agentic e-commerce purchases as part of Amazon Bedrock AgentCore. Shopping agents on merchants' websites and apps already help buyers find products, but when it's time to pay, they send buyers to a separate checkout page. Developers can now use AgentCore payments APIs to add checkout to their existing shopping agents and connect them to Stripe, PayPal and Amazon Pay. Buyers can then go from finding a product to completing the order without leaving the conversation. AgentCore payments gives shopping agents a secure foundation for taking payment, with",
+      "descriptionHtml": "&lt;p&gt;Today, AWS introduces AgentCore payments for agentic e-commerce purchases as part of Amazon Bedrock AgentCore. Shopping agents on merchants' websites and apps already help buyers find products, but when it's time to pay, they send buyers to a separate checkout page. Developers can now use AgentCore payments APIs to add checkout to their existing shopping agents and connect them to Stripe, PayPal and Amazon Pay. Buyers can then go from finding a product to completing the order without leaving the conversation.&lt;/p&gt; \n&lt;p&gt;AgentCore payments gives shopping agents a secure foundation for taking payment, with protections enforced by AgentCore rather than left to the agent. Every charge requires the buyer's approval of the exact items and total, and AgentCore payments keeps a signed record of that approval that the agent can't change. Buyers pay in the payment provider's own secure form, so card and wallet details never reach the agent, and payment provider credentials stay protected in AgentCore identity. Merchants set spending limits through AgentCore policy, see every transaction in AgentCore observability, and can charge immediately or capture later, such as for pre-orders or tickets. Payment and wallet providers process the payment and move the funds, and merchants remain the merchant of record with their existing provider, fraud and dispute processes.&lt;/p&gt; \n&lt;p&gt;AgentCore payments for agentic commerce is available in US East (N. Virginia), US East (Ohio), US West (Oregon), Europe (Ireland), Europe (Paris). To learn more, visit the &lt;a href=\"https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/payments.html\"&gt;AgentCore payments documentation&lt;/a&gt;. To learn about pricing, visit &lt;a href=\"https://aws.amazon.com/bedrock/agentcore/pricing/\"&gt;AgentCore pricing&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/agentcore-payments-agentic-e-commerce/",
+      "publishedAt": "2026-11-29T17:00:00.000Z",
+      "updatedAt": "2026-11-29T17:00:00.000Z",
+      "categories": [
+        "Amazon Bedrock",
+        "Artificial Intelligence"
+      ],
+      "services": [
+        "Bedrock"
+      ],
+      "tags": [
+        "amazon bedrock",
+        "artificial intelligence",
+        "bedrock"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "bd1309d40d8e6071",
+      "title": "Amazon Connect Customer helps agents resolve cases faster with AI-powered case assistance",
+      "description": "Amazon Connect Customer launches AI-powered case assistance that helps agents resolve cases faster, with less time spent piecing together case history or re-entering details. The agent workspace recommends the next best action based on what has happened on the case and what it needs to reach resolution. Agents can ask questions in natural language about past customer conversations and actions already taken on the case. Connect Customer also prefills case fields with details extracted from customer conversations, reducing manual data entry. For example, an agent picking up a case can ask what r",
+      "descriptionHtml": "&lt;p&gt;Amazon Connect Customer launches AI-powered case assistance that helps agents resolve cases faster, with less time spent piecing together case history or re-entering details. The agent workspace recommends the next best action based on what has happened on the case and what it needs to reach resolution. Agents can ask questions in natural language about past customer conversations and actions already taken on the case. Connect Customer also prefills case fields with details extracted from customer conversations, reducing manual data entry.&lt;/p&gt; \n&lt;p&gt;For example, an agent picking up a case can ask what refund amount the customer was promised on their last call. The agent can then follow the recommended action and update the case with fields already filled in.&lt;/p&gt; \n&lt;p&gt;Cases is available in the following AWS Regions: US East (N. Virginia), US West (Oregon), Canada (Central), Europe (Frankfurt), Europe (London), Asia Pacific (Seoul), Asia Pacific (Singapore), Asia Pacific (Sydney), Asia Pacific (Tokyo), and Africa (Cape Town). To learn more and get started, visit the Cases &lt;a href=\"https://aws.amazon.com/products/connect/customer/cases/\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;webpage&lt;/a&gt; and &lt;a href=\"https://docs.aws.amazon.com/connect/latest/adminguide/cases.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;documentation&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-connect-ai-case-assistance/",
+      "publishedAt": "2026-11-29T17:00:00.000Z",
+      "updatedAt": "2026-11-29T17:00:00.000Z",
+      "categories": [
+        "Messaging",
+        "Amazon Connect",
+        "Business Productivity",
+        "Contact Center"
+      ],
+      "services": [
+        "Connect"
+      ],
+      "tags": [
+        "messaging",
+        "amazon connect",
+        "business productivity",
+        "contact center",
+        "connect"
+      ],
+      "isNew": true
+    },
+    {
       "id": "36d4a7f4614833fa",
       "title": "Amazon EMR introduces system tables for observability, auditing, and usage analytics",
       "description": "Amazon EMR now offers system tables, which automatically capture usage data for your Apache Spark jobs and interactive sessions and make it available for observability, usage analysis, and audit use cases. When you enable system tables, usage data from Amazon EMR on EC2, Amazon EMR on EKS, and Amazon EMR Serverless is available within minutes and stored as service-managed, read-only Iceberg tables on Amazon S3 Tables . AWS manages the tables for you, including schema definition, partitioning, compaction, and snapshot maintenance, removing all operational burden. Amazon EMR provides usage data ",
@@ -395,6 +665,72 @@
         "aws transit gateway",
         "vpc",
         "connect"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "036c00c825562a9a",
+      "title": "Announcing Amazon EC2 M9i instances (Preview)",
+      "description": "Starting today, new general purpose Amazon Elastic Compute Cloud (Amazon EC2) M9i instances, powered by Intel Next-Gen Xeon processors (codenamed Diamond Rapids), are available in preview. These instances deliver up to 47% higher compute performance, and higher networking and Amazon Elastic Block Store (Amazon EBS) bandwidth than M8i instances. They are up to 47% faster on Java-based workloads, up to 67% faster for CPU-based inference, and up to 65% faster for web applications such as NGINX compared to M8i instances. M9i instances can be used for a broad range of workloads, including web and a",
+      "descriptionHtml": "&lt;p&gt;Starting today, new general purpose Amazon Elastic Compute Cloud (Amazon EC2) &lt;a href=\"https://aws.amazon.com/ec2/instance-types/m9i\"&gt;M9i&lt;/a&gt; instances, powered by Intel Next-Gen Xeon processors (codenamed Diamond Rapids), are available in preview. These instances deliver up to 47% higher compute performance, and higher networking and Amazon Elastic Block Store (Amazon EBS) bandwidth than M8i instances. They are up to 47% faster on Java-based workloads, up to 67% faster for CPU-based inference, and up to 65% faster for web applications such as NGINX compared to M8i instances.&lt;/p&gt; \n&lt;p&gt;M9i instances can be used for a broad range of workloads, including web and application servers, microservices, databases, analytics, gaming, and caching fleets, as well as agentic AI and CPU-based AI inference.&lt;/p&gt; \n&lt;p&gt;Amazon EC2 M9i instances are built on the &lt;a href=\"https://aws.amazon.com/ec2/nitro/\"&gt;AWS Nitro System&lt;/a&gt;, a collection of hardware and software innovations designed by AWS. To learn more or request access to the M9i instances preview, see &lt;a href=\"https://aws.amazon.com/ec2/instance-types/m9i\"&gt;Amazon EC2 M9i instances&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/ec2-m9i-instances-preview/",
+      "publishedAt": "2026-11-29T16:00:00.000Z",
+      "updatedAt": "2026-11-29T16:00:00.000Z",
+      "categories": [
+        "Compute",
+        "Amazon Ec2"
+      ],
+      "services": [
+        "EC2"
+      ],
+      "tags": [
+        "compute",
+        "amazon ec2",
+        "ec2"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "481850325bffa0cb",
+      "title": "Amazon Bedrock AgentCore Runtime adds x86 support",
+      "description": "Today, Amazon Bedrock AgentCore Runtime v2 supports agents built for x86 (x86_64). Until now, agents on Runtime had to run on ARM64, so teams whose agents depend on x86-native code (such as compiled libraries, vendor binaries, or tools with no ARM64 build) had to cross-compile and re-validate their images before deploying. Those agents now run unchanged, with the same hardware-isolated microVM sessions and consistent cold-start times as other Runtime v2 agents. Runtime v2 also gives agents more room to run. A build warmup hook lets agents load what every session needs ahead of time, so session",
+      "descriptionHtml": "&lt;p&gt;Today, Amazon Bedrock AgentCore Runtime v2 supports agents built for x86 (x86_64). Until now, agents on Runtime had to run on ARM64, so teams whose agents depend on x86-native code (such as compiled libraries, vendor binaries, or tools with no ARM64 build) had to cross-compile and re-validate their images before deploying. Those agents now run unchanged, with the same hardware-isolated microVM sessions and consistent cold-start times as other Runtime v2 agents.&lt;/p&gt; \n&lt;p&gt;Runtime v2 also gives agents more room to run. A build warmup hook lets agents load what every session needs ahead of time, so sessions start warm. Agents can use up to 8 vCPUs and 32 GB of memory per session, and container images of up to 10 GB. For storage you own, agents can mount an Amazon S3 bucket with Mountpoint for Amazon S3 or mount Amazon S3 Files file systems without VPC configuration, so they can work directly with your data in Amazon S3 as files. S3 Files access from outside your VPC is off by default and limited to the IAM roles and users you grant permission to. Agents must be in the same AWS Region as the file system.&lt;/p&gt; \n&lt;p&gt;Developers can choose x86 when they create or update an agent with the CreateAgentRuntime and UpdateAgentRuntime APIs, the AgentCore CLI, or the AWS Management Console. Support for x86 is available on AgentCore Runtime v2 in the &lt;a href=\"https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/agentcore-regions.html\"&gt;supported AWS Regions&lt;/a&gt;. To learn more, see the &lt;a href=\"https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/agents-tools-runtime.html\"&gt;AgentCore Runtime documentation&lt;/a&gt;. For pricing, visit &lt;a href=\"https://aws.amazon.com/bedrock/agentcore/pricing/\"&gt;AgentCore pricing&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/agentcore-runtime-x86-support/",
+      "publishedAt": "2026-11-29T16:00:00.000Z",
+      "updatedAt": "2026-11-29T16:00:00.000Z",
+      "categories": [
+        "Amazon Bedrock",
+        "Artificial Intelligence"
+      ],
+      "services": [
+        "Bedrock"
+      ],
+      "tags": [
+        "amazon bedrock",
+        "artificial intelligence",
+        "bedrock"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "4d6d7da4fdfb06e6",
+      "title": "Announcing new Amazon EC2 compute optimized C9a instances (Preview)",
+      "description": "Starting today, new compute optimized Amazon Elastic Compute Cloud (Amazon EC2) C9a instances, powered by sixth generation AMD EPYC processors, are available in preview. These instances deliver up to 20% higher compute performance, and higher networking and Amazon Elastic Block Store (Amazon EBS) bandwidth than C8a instances. They are up to 20% faster for video encoding and up to 37% faster for CPU-based AI inference compared to C8a instances. C9a instances are built on the AWS Nitro System, a collection of hardware and software innovations designed by AWS. The AWS Nitro System enables the del",
+      "descriptionHtml": "&lt;p&gt;Starting today, new compute optimized Amazon Elastic Compute Cloud (Amazon EC2) C9a instances, powered by sixth generation AMD EPYC processors, are available in preview. These instances deliver up to 20% higher compute performance, and higher networking and Amazon Elastic Block Store (Amazon EBS) bandwidth than C8a instances. They are up to 20% faster for video encoding and up to 37% faster for CPU-based AI inference compared to C8a instances.&lt;br&gt; &lt;br&gt; C9a instances are built on the AWS Nitro System, a collection of hardware and software innovations designed by AWS. The AWS Nitro System enables the delivery of efficient, flexible, and secure cloud services with isolated multitenancy, private networking, and fast local storage. Amazon EC2 C9a instances are ideal for compute-intensive workloads such as batch processing, distributed analytics, high-performance computing (HPC), ad serving, highly scalable multiplayer gaming, video encoding, and AI inference.&lt;/p&gt; \n&lt;p&gt;To learn more or request access to the C9a instances preview, visit the &lt;a href=\"https://aws.amazon.com/ec2/instance-types/c9a\" target=\"_blank\" style=\"background-color: rgb(255,255,255);\" rel=\"noopener noreferrer\"&gt;Amazon EC2 C9a page&lt;/a&gt;.&amp;nbsp;&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/ec2-c9a-instances-preview/",
+      "publishedAt": "2026-11-29T16:00:00.000Z",
+      "updatedAt": "2026-11-29T16:00:00.000Z",
+      "categories": [
+        "Amazon Ec2",
+        "Compute"
+      ],
+      "services": [
+        "EC2"
+      ],
+      "tags": [
+        "amazon ec2",
+        "compute",
+        "ec2"
       ],
       "isNew": true
     },
@@ -648,6 +984,227 @@
         "emr",
         "glue"
       ],
+      "isNew": true
+    },
+    {
+      "id": "d1b8472d239c5dc9",
+      "title": "Amazon Connect Customer Profiles announces predictive insights with new intent signals",
+      "description": "Today, Amazon Connect Customer Profiles is announcing the general availability of AI-powered predictive insights capabilities that anticipate what customers need before they ask, designed to help human and AI agents to resolve issues faster, retain customers and grow revenue. Previously, agents often lacked real-time context about what customers were doing before making contact, leading to repetitive interactions. Now, a purpose-built large language model (LLM) turns customers' real-time web and mobile activity into signals such as web session summary, last search intent, price sensitivity and",
+      "descriptionHtml": "&lt;p&gt;Today, Amazon Connect Customer Profiles is announcing the general availability of AI-powered predictive insights capabilities that anticipate what customers need before they ask, designed to help human and AI agents to resolve issues faster, retain customers and grow revenue. Previously, agents often lacked real-time context about what customers were doing before making contact, leading to repetitive interactions. Now, a purpose-built large language model (LLM) turns customers' real-time web and mobile activity into signals such as web session summary, last search intent, price sensitivity and upgrade or upsell propensity, with no model training required. Businesses can use these signals to personalize interactions across self-service, agent-assisted, and outbound channels. Businesses can use these signals in Amazon Connect agentic CX designer, a no-code visual workspace, to build personalized conversational experiences.&lt;/p&gt; \n&lt;p&gt;The four intent signals are as follows: \"Web session summary\" gives a natural language summary of what the customer did during their recent web sessions, such as pages viewed, products compared, and actions taken; \"Last search intent\" identifies the product, service, or topic that the customer was most recently looking for; \"Price sensitivity\" indicates how sensitive the customer is to price, based on signals such as discount page visits, price comparisons, and sorting by price; and \"Upgrade or upsell propensity\" shows how likely the customer is to be open to an upgrade, a premium tier, or an additional product. These intent signals can be configured to load at session start or at each turn, so human and AI agents have the context they need to deliver personalized experiences and drive better outcomes.&amp;nbsp;In internal testing on more than 110,000 synthetic web browsing sessions, Amazon Connect Customer Profiles predictive insights identified service intent with 94% accuracy.&amp;nbsp;&lt;/p&gt; \n&lt;p&gt;With Amazon Connect Customer Profiles, you only pay-as-you-go for utilized profiles. AI-powered predictive insights are available in US East (N. Virginia), US West (Oregon), Europe (Frankfurt), Asia Pacific (Seoul), Asia Pacific (Tokyo), Asia Pacific (Singapore), Asia Pacific (Sydney), Canada (Central).&lt;/p&gt; \n&lt;p&gt;To learn more, visit our webpages for &lt;a href=\"https://docs.aws.amazon.com/connect/latest/adminguide/customer-profiles-predictive-insights.html\" target=\"_blank\"&gt;Customer Profiles&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/connect-predictive-intent-signals/",
+      "publishedAt": "2026-11-29T08:00:00.000Z",
+      "updatedAt": "2026-11-29T08:00:00.000Z",
+      "categories": [
+        "Amazon Connect",
+        "Artificial Intelligence",
+        "Contact Center"
+      ],
+      "services": [
+        "Connect"
+      ],
+      "tags": [
+        "amazon connect",
+        "artificial intelligence",
+        "contact center",
+        "connect"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "78c7849ba1887ebf",
+      "title": "AWS expands system tables to 20 AWS services and adds analytics visualizations",
+      "description": "AWS now publishes metadata from 20 AWS services as more than 100 system tables that you can query as open Apache Iceberg tables. The tables include data from storage, database, streaming, analytics, and machine learning services and stay up to date in Amazon S3 Tables in your account. Query them with Amazon Athena, Amazon Redshift, or any Iceberg-compatible engine, or with AWS Agent Toolkit skills in Kiro or any other agent that supports skills. The tables hold two kinds of data. Resource tables list your resources and their settings, such as database clusters, streams, buckets, and machine le",
+      "descriptionHtml": "&lt;p&gt;AWS now publishes metadata from 20 AWS services as more than 100 system tables that you can query as open Apache Iceberg tables. The tables include data from storage, database, streaming, analytics, and machine learning services and stay up to date in Amazon S3 Tables in your account. Query them with Amazon Athena, Amazon Redshift, or any Iceberg-compatible engine, or with AWS Agent Toolkit skills in Kiro or any other agent that supports skills.&lt;/p&gt; \n&lt;p&gt;The tables hold two kinds of data. Resource tables list your resources and their settings, such as database clusters, streams, buckets, and machine learning models. Operational tables record activity over time, such as queries, job runs, and requests to your buckets. Use them to find resources, review configuration, troubleshoot failed jobs, and track storage usage. Join tables across services, for example, to list AWS Glue tables that no Athena query has read in 90 days.&lt;/p&gt; \n&lt;p&gt;For analytics observability, Amazon EMR and AWS Glue now offer job and session history, building on the query history in Redshift and Athena. New pre-built interactive visualizations in Amazon SageMaker Unified Studio show, for all four services, which queries got slower, which jobs failed and why, and who scans the most data.&lt;/p&gt; \n&lt;p&gt;EMR system tables are available in US East (N. Virginia), US East (Ohio), and Asia Pacific (Tokyo). AWS Glue system tables are available in US East (Ohio). The visualizations are available in all Regions where SageMaker Unified Studio is available. Region availability for other system tables varies by service.&lt;/p&gt; \n&lt;p&gt;To get started, see &lt;a href=\"https://docs.aws.amazon.com/AmazonS3/latest/userguide/working-with-system-tables.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;Working with system tables&lt;/a&gt;, which explains how to turn them on. For the analytics visualizations, open them from each service's console or the Monitoring tab in a SageMaker Unified Studio project. For details, see &lt;a href=\"https://docs.aws.amazon.com/sagemaker-unified-studio/latest/userguide/monitoring.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;Monitoring in Amazon SageMaker Unified Studio&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-expands-system-tables-20-services/",
+      "publishedAt": "2026-11-29T08:00:00.000Z",
+      "updatedAt": "2026-11-29T08:00:00.000Z",
+      "categories": [
+        "Amazon S3",
+        "Amazon Athena",
+        "Analytics",
+        "Amazon Redshift",
+        "Amazon Sagemaker",
+        "AWS Glue",
+        "Amazon Emr"
+      ],
+      "services": [
+        "S3",
+        "Redshift",
+        "SageMaker",
+        "Athena",
+        "EMR",
+        "Glue"
+      ],
+      "tags": [
+        "amazon s3",
+        "amazon athena",
+        "analytics",
+        "amazon redshift",
+        "amazon sagemaker",
+        "aws glue",
+        "amazon emr",
+        "s3",
+        "redshift",
+        "sagemaker",
+        "athena",
+        "emr",
+        "glue"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "6de532801e176fe3",
+      "title": "Amazon SageMaker Unified Studio introduces system tables for domain resources and user profiles",
+      "description": "Amazon SageMaker Unified Studio now offers system tables with daily snapshots of the projects, user profiles, and resources in each of your SageMaker Unified Studio domains, stored as Apache Iceberg tables in Amazon S3 Tables in your AWS account. Administrators use this history to see which domain units and projects are growing, which blueprints their environments use, and how notebooks, assets, and subscriptions change over time. AWS manages partitioning and compaction, and SageMaker Unified Studio keeps 365 days of history by default, which you can change. For each domain, SageMaker Unified ",
+      "descriptionHtml": "&lt;p&gt;&lt;a href=\"https://aws.amazon.com/sagemaker/unified-studio/\"&gt;Amazon SageMaker Unified Studio&lt;/a&gt; now offers system tables with daily snapshots of the projects, user profiles, and resources in each of your SageMaker Unified Studio domains, stored as Apache Iceberg tables in &lt;a href=\"https://aws.amazon.com/s3/features/tables/\"&gt;Amazon S3 Tables&lt;/a&gt; in your AWS account. Administrators use this history to see which domain units and projects are growing, which blueprints their environments use, and how notebooks, assets, and subscriptions change over time. AWS manages partitioning and compaction, and SageMaker Unified Studio keeps 365 days of history by default, which you can change.&lt;/p&gt; \n&lt;p&gt;For each domain, SageMaker Unified Studio offers two system tables: one for domain resources and one for user profiles. Domain resources cover 13 categories, including project profiles, blueprints, environments, notebooks, assets, connections, and subscriptions. The admin portal includes pre-built interactive visualizations of project creation by domain unit, blueprint use, and growth in environments, notebooks, user profiles, assets, and subscriptions. You can also query the tables with Amazon Athena, Amazon Redshift, or any Iceberg-compatible engine, or use skills from the AWS Agent Toolkit with &lt;a href=\"https://kiro.dev/\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;Kiro&lt;/a&gt; and other AI agents.&lt;/p&gt; \n&lt;p&gt;Amazon SageMaker Unified Studio offers system tables in all AWS Regions where it is available.&lt;/p&gt; \n&lt;p&gt;To get started, open Monitoring in the SageMaker Unified Studio Domain Management portal. To learn more, see &lt;a href=\"https://docs.aws.amazon.com/sagemaker-unified-studio/latest/adminguide/usage-system-tables.html\"&gt;Use Amazon SageMaker Unified Studio system tables&lt;/a&gt; in the Amazon SageMaker Unified Studio Administrator Guide.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/sagemaker-unified-studio-system-tables/",
+      "publishedAt": "2026-11-29T08:00:00.000Z",
+      "updatedAt": "2026-11-29T08:00:00.000Z",
+      "categories": [
+        "Amazon S3",
+        "Amazon Athena",
+        "Amazon Sagemaker Studio",
+        "Amazon Sagemaker",
+        "Analytics",
+        "Amazon Redshift"
+      ],
+      "services": [
+        "S3",
+        "Redshift",
+        "SageMaker",
+        "Athena"
+      ],
+      "tags": [
+        "amazon s3",
+        "amazon athena",
+        "amazon sagemaker studio",
+        "amazon sagemaker",
+        "analytics",
+        "amazon redshift",
+        "s3",
+        "redshift",
+        "sagemaker",
+        "athena"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "409e9e3d96d80fc8",
+      "title": "Amazon Connect Customer now offers an AI-driven experience in the agent workspace",
+      "description": "Amazon Connect Customer now provides an AI-driven experience in the agent workspace, where AI agents organize what your contact center agents see around each customer problem as the conversation unfolds. Contact center agents spend hours each day in the agent workspace, which includes the contact controls and applications they need to resolve customer issues. When a conversation covers several customer problems, contact center agents need to know where to look and what to do next, so the workspace lists each problem as it comes up, with the guidance, application, case, or customer profile the ",
+      "descriptionHtml": "&lt;p&gt;Amazon Connect Customer now provides an AI-driven experience in the agent workspace, where AI agents organize what your contact center agents see around each customer problem as the conversation unfolds. Contact center agents spend hours each day in the agent workspace, which includes the contact controls and applications they need to resolve customer issues. When a conversation covers several customer problems, contact center agents need to know where to look and what to do next, so the workspace lists each problem as it comes up, with the guidance, application, case, or customer profile the agent needs at each step.&lt;/p&gt; \n&lt;p&gt;For example, when a customer calls an airline to change an upcoming flight, the workspace shows the customer profile and a step-by-step guide for rebooking. When the customer asks how the change would affect their loyalty status, the workspace adds a step that opens the airline's loyalty application, and the agent can return to the rebooking where they left off. Administrators can enable the experience for teams whose common customer problems are covered by step-by-step guides, while other teams continue to use the Classic or Modern layouts.&lt;/p&gt; \n&lt;p&gt;You can the new layout for the Amazon Connect Customer agent workspace in the following AWS Regions: US East (N. Virginia), US West (Oregon), Asia Pacific (Seoul), Asia Pacific (Singapore), Asia Pacific (Sydney), Canada (Central), Europe (Frankfurt), and Europe (London).&lt;/p&gt; \n&lt;p&gt;To learn more and get started, see the &lt;a href=\"https://docs.aws.amazon.com/connect/latest/adminguide/agent-workspace.html\"&gt;agent workspace&lt;/a&gt; in the Amazon Connect Customer administrator guide.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/connect-customer-ai-agent-workspace/",
+      "publishedAt": "2026-11-29T08:00:00.000Z",
+      "updatedAt": "2026-11-29T08:00:00.000Z",
+      "categories": [
+        "Amazon Connect",
+        "Contact Center"
+      ],
+      "services": [
+        "Connect"
+      ],
+      "tags": [
+        "amazon connect",
+        "contact center",
+        "connect"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "4417aae782b32328",
+      "title": "Amazon Connect Customer now supports embedding step-by-step guides on your website",
+      "description": "Amazon Connect Customer now lets you embed step-by-step guides in pages on your website, giving your customers a full-page experience for workflows such as claims submissions and loan applications. Step-by-step guides walk contact center agents, back-office workers, and customers through workflows, showing them what to do at each step. You build each guide once, with the same inputs, outputs, and next steps, whether a customer completes it on your website or a contact center agent completes it during a contact. For example, an airline can create a step-by-step guide to request missing reward p",
+      "descriptionHtml": "&lt;p&gt;Amazon Connect Customer now lets you embed step-by-step guides in pages on your website, giving your customers a full-page experience for workflows such as claims submissions and loan applications. Step-by-step guides walk contact center agents, back-office workers, and customers through workflows, showing them what to do at each step. You build each guide once, with the same inputs, outputs, and next steps, whether a customer completes it on your website or a contact center agent completes it during a contact.&lt;/p&gt; \n&lt;p&gt;For example, an airline can create a step-by-step guide to request missing reward points. The airline can add the guide to the workspace for a contact center agent or back-office worker, and now, they can embed the same guide on its website. A traveler can enter their flight details and submit the request, and the airline can use Connect Customer to track follow-up actions.&lt;/p&gt; \n&lt;p&gt;You can use step-by-step guides in Amazon Connect Customer in the following AWS Regions: US East (N. Virginia), US West (Oregon), Africa (Cape Town), Asia Pacific (Seoul), Asia Pacific (Singapore), Asia Pacific (Sydney), Asia Pacific (Tokyo), Canada (Central), Europe (Frankfurt), Europe (London), and AWS GovCloud (US-West).&lt;/p&gt; \n&lt;p&gt;To learn more and get started, see &lt;a href=\"https://docs.aws.amazon.com/connect/latest/adminguide/embed-guides-customer-website.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;step-by-step guides&lt;/a&gt; in the Amazon Connect Customer administrator guide.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/connect-customer-embed-guides-website/",
+      "publishedAt": "2026-11-29T08:00:00.000Z",
+      "updatedAt": "2026-11-29T08:00:00.000Z",
+      "categories": [
+        "Amazon Connect"
+      ],
+      "services": [
+        "Connect"
+      ],
+      "tags": [
+        "amazon connect",
+        "connect"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "f925b47dac655a0e",
+      "title": "Amazon Connect Customer now enables you to validate experiences with simulated end-customers",
+      "description": "Amazon Connect Customer now enables you to test and validate agentic voice and chat experiences with an AI agent that simulates an end customer. You can now define a persona that describes the end customer's communication style, language, and knowledge of your services and policies, as well as a scenario that explains why they are reaching out and what information they provide. The AI agent uses this context to adapt to each response, so you can validate experiences across different end-customer scenarios and languages. With this launch, you can also test how AI agents use tools and simulate t",
+      "descriptionHtml": "&lt;p&gt;Amazon Connect Customer now enables you to test and validate agentic voice and chat experiences with an AI agent that simulates an end customer. You can now define a persona that describes the end customer's communication style, language, and knowledge of your services and policies, as well as a scenario that explains why they are reaching out and what information they provide. The AI agent uses this context to adapt to each response, so you can validate experiences across different end-customer scenarios and languages.&lt;/p&gt;\n&lt;p&gt;With this launch, you can also test how AI agents use tools and simulate tool responses without connecting to live systems. After each simulation, results include the full conversation transcript and explain whether the experience reached its expected outcome and why, so you can identify issues faster and deploy experiences to production with greater confidence.&lt;/p&gt;\n&lt;p&gt;This feature is available with Amazon Connect Customer in the following AWS Regions: US East (N. Virginia), US West (Oregon), Canada (Central), Europe (Frankfurt), Europe (London), Asia Pacific (Seoul), Asia Pacific (Singapore), Asia Pacific (Sydney), and Asia Pacific (Tokyo). To learn more about this feature, see &lt;a href=\"https://docs.aws.amazon.com/connect/latest/adminguide/testing-simulation.html\" target=\"_blank\"&gt;testing and simulation&lt;/a&gt; in the Connect Customer administrator guide. For pricing details, visit &lt;a href=\"https://aws.amazon.com/connect/pricing/\"&gt;Amazon Connect Customer pricing&lt;/a&gt;. To learn more about Amazon Connect Customer, an agentic AI solution that helps enterprises deliver exceptional customer experiences, visit the &lt;a href=\"https://aws.amazon.com/products/connect/customer/\"&gt;Amazon Connect Customer website&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/connect-simulate-synthetic-customers/",
+      "publishedAt": "2026-11-29T08:00:00.000Z",
+      "updatedAt": "2026-11-29T08:00:00.000Z",
+      "categories": [
+        "Contact Center",
+        "Amazon Connect"
+      ],
+      "services": [
+        "Connect"
+      ],
+      "tags": [
+        "contact center",
+        "amazon connect",
+        "connect"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "688d9e9bca9ac830",
+      "title": "Amazon Connect Customer agent workspace now supports real-time data integration",
+      "description": "Amazon Connect Customer agent workspace now offers real-time data integration, enabling agents to access and update customer information directly within the workspace without switching between applications. This new capability streamlines workflows and improves agent efficiency by providing immediate access to critical customer data during interactions. With real-time data integration, agents can view comprehensive customer profiles, including interaction history, preferences, and account details, all within a single interface. The workspace automatically synchronizes data bidirectionally, ens",
+      "descriptionHtml": "&lt;p&gt;Amazon Connect Customer agent workspace now offers real-time data integration, enabling agents to access and update customer information directly within the workspace without switching between applications. This new capability streamlines workflows and improves agent efficiency by providing immediate access to critical customer data during interactions.&lt;/p&gt; \n&lt;p&gt;With real-time data integration, agents can view comprehensive customer profiles, including interaction history, preferences, and account details, all within a single interface. The workspace automatically synchronizes data bidirectionally, ensuring that any updates made during customer interactions are immediately reflected in connected systems. This eliminates the need for manual data entry and reduces the risk of information discrepancies.&lt;/p&gt; \n&lt;p&gt;The integration supports multiple CRM systems including Salesforce, ServiceNow, and Zendesk, allowing organizations to maintain their existing customer data infrastructure while enhancing agent productivity. Administrators can configure which data fields are displayed and editable within the workspace, tailoring the experience to their specific business needs and security requirements.&lt;/p&gt; \n&lt;p&gt;Amazon Connect Customer agent workspace combines this real-time data integration with Connect's AI toolkit, including Connect Guides, Connect Assistant, and Conversational Analytics. Agents benefit from AI-powered recommendations and insights that leverage both real-time customer data and historical patterns, enabling more personalized and effective customer service.&lt;/p&gt; \n&lt;p&gt;To learn more, see &lt;a href=\"https://docs.aws.amazon.com/connect/latest/adminguide/real-time-data-integration.html\" target=\"_blank\"&gt;real-time data integration&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/connect-realtime-data-integration/",
+      "publishedAt": "2026-11-29T08:00:00.000Z",
+      "updatedAt": "2026-11-29T08:00:00.000Z",
+      "categories": [
+        "Contact Center",
+        "Amazon Connect"
+      ],
+      "services": [
+        "Connect"
+      ],
+      "tags": [
+        "contact center",
+        "amazon connect",
+        "connect"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "78153cead3d926a8",
+      "title": "Chatting with your data in Amazon Connect Customer is now generally available",
+      "description": "Amazon Connect Customer's ability to let managers chat with their data in plain language is now generally available. Managers can go beyond more than 150 metrics across self-service, agent, and queue performance. They can ask questions directly of the detailed data behind every interaction. Amazon Connect Customer finds what matters, explains why, and recommends the best next step. Managers can start broad and go all the way down to individual contacts in the same conversation. For example, a manager can ask why customer satisfaction (CSAT) scores dropped last week. Amazon Connect Customer ide",
+      "descriptionHtml": "&lt;p&gt;Amazon Connect Customer's ability to let managers chat with their data in plain language is now generally available. Managers can go beyond more than 150 metrics across self-service, agent, and queue performance. They can ask questions directly of the detailed data behind every interaction. Amazon Connect Customer finds what matters, explains why, and recommends the best next step.&lt;/p&gt; \n&lt;p&gt;Managers can start broad and go all the way down to individual contacts in the same conversation. For example, a manager can ask why customer satisfaction (CSAT) scores dropped last week. Amazon Connect Customer identifies the contact reasons and conversation patterns behind the decline, then pulls the specific contacts that match, so the manager can see exactly what happened and what to fix. Questions that once needed an analyst to write a custom query now get answered in one conversation.&lt;/p&gt; \n&lt;p&gt;This feature is available in all AWS Regions where &lt;a href=\"https://docs.aws.amazon.com/connect/latest/adminguide/regions.html#amazonconnect_region\"&gt;Amazon Connect Customer&lt;/a&gt; AI Agents are supported. To learn more, visit our &lt;a href=\"https://docs.aws.amazon.com/connect/latest/adminguide/manager-assistant.html\"&gt;product documentation&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-connect-customer-chat-with-data-ga/",
+      "publishedAt": "2026-11-29T08:00:00.000Z",
+      "updatedAt": "2026-11-29T08:00:00.000Z",
+      "categories": [
+        "Amazon Connect"
+      ],
+      "services": [
+        "Connect"
+      ],
+      "tags": [
+        "amazon connect",
+        "connect"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "e1a39f1825091648",
+      "title": "AWS Quick now includes specialized plugins, agents, skills, and connectors for industry verticals (Preview)",
+      "description": "AWS Quick now offers a growing catalog of industry-specific plugins, agents, skills, and connectors in preview across life sciences, telecommunications, oil &amp; gas, power &amp; utilities, financial services, automotive, and legal. Connected industry plugins can bring specialized tools, data, and capabilities from industry providers into your AI workspace, alongside the systems you already use. For example, financial services teams can use these capabilities for post-trade reconciliation and investment research. Life sciences researchers can analyze omics and variant data, and telecommunicat",
+      "descriptionHtml": "&lt;p&gt;AWS Quick now offers a growing catalog of industry-specific plugins, agents, skills, and connectors in preview across life sciences, telecommunications, oil &amp;amp; gas, power &amp;amp; utilities, financial services, automotive, and legal.&lt;/p&gt; \n&lt;p&gt;Connected industry plugins can bring specialized tools, data, and capabilities from industry providers into your AI workspace, alongside the systems you already use. For example, financial services teams can use these capabilities for post-trade reconciliation and investment research. Life sciences researchers can analyze omics and variant data, and telecommunications network operations teams can correlate alarms from multiple vendors to investigate root causes.&lt;/p&gt; \n&lt;p&gt;Quick combines these agents and skills with capabilities from the following:&lt;/p&gt; \n&lt;ul&gt; \n &lt;li&gt;&lt;p&gt;&lt;b&gt;Financial Services:&lt;/b&gt; FactSet, Duco, and Morning Star.&lt;/p&gt; &lt;/li&gt; \n &lt;li&gt;&lt;p&gt;&lt;b&gt;Life Sciences:&lt;/b&gt; Benchling, BioTuring, Causaly, Fovus, Genomics LTD Mystra, GenomOncology BioMCP, Quilt, Rhino Federated Computing, Seqera, and Wiley ARI Knowledge Feeds.&lt;/p&gt; &lt;/li&gt; \n &lt;li&gt;&lt;p&gt;&lt;b&gt;Legal: &lt;/b&gt;Clio, Docusign, Epiq AI, Harvey, Net Documents, Legora, and Sirion.&lt;/p&gt; &lt;/li&gt; \n &lt;li&gt;&lt;p&gt;&lt;b&gt;Oil &amp;amp; Gas:&lt;/b&gt; EPAM, PetraBytes, S&amp;amp;P Global Energy, and TigerData.&lt;/p&gt; &lt;/li&gt; \n &lt;li&gt;&lt;p&gt;&lt;b&gt;Power &amp;amp; Utilities:&lt;/b&gt; Bidgley and Ge Vernova.&lt;/p&gt; &lt;/li&gt; \n &lt;li&gt;&lt;p&gt;&lt;b&gt;Telecommunications:&lt;/b&gt; MCE, MoEngage, TechM ANOP, and Symphonica.&lt;/p&gt; &lt;/li&gt; \n&lt;/ul&gt; \n&lt;p&gt;Plugins include agents, skills, and connectors for specific use cases. Customers can configure each plugin for their own systems and processes.&lt;/p&gt; \n&lt;p&gt;The preview is available to all customers in the following AWS Regions: Asia Pacific (Mumbai), Canada (Central), Europe (Paris), South America (São Paulo), Asia Pacific (Sydney), US West (Oregon), Europe (Ireland), US East (N. Virginia), Asia Pacific (Tokyo), Asia Pacific (Singapore), Europe (Frankfurt), and Europe (London).&amp;nbsp;&lt;/p&gt; \n&lt;p&gt;To learn more, see the &lt;a href=\"https://docs.aws.amazon.com/quick/latest/userguide/quick-for-industries.html\" target=\"_blank\"&gt;AWS Quick for industries&lt;/a&gt; documenation in the AWS Quick User Guide. To get started, visit &lt;a href=\"https://aws.amazon.com/quick/industries\"&gt;AWS Quick&lt;/a&gt;.&lt;/p&gt; \n&lt;p&gt;&amp;nbsp;&lt;/p&gt; \n&lt;p&gt;&amp;nbsp;&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-for-industry-verticals-preview/",
+      "publishedAt": "2026-11-29T08:00:00.000Z",
+      "updatedAt": "2026-11-29T08:00:00.000Z",
+      "categories": [],
+      "services": [],
+      "tags": [],
       "isNew": true
     },
     {
@@ -1257,7 +1814,7 @@
         "artificial intelligence",
         "sagemaker"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "3dc1152e1f499045",
@@ -1283,7 +1840,7 @@
         "api gateway",
         "waf"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "65b0f097702a0c85",
@@ -1305,7 +1862,7 @@
         "amazon elasticsearch service",
         "opensearch"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "90d8a2522077f46d",
@@ -1327,7 +1884,7 @@
         "aws waf",
         "waf"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "86f55511f44ad82c",
@@ -1355,7 +1912,7 @@
         "waf",
         "bedrock"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "a77ffdbd0d142d6a",
@@ -1381,7 +1938,7 @@
         "business productivity",
         "connect"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "2024f1e5f153dbe9",
@@ -1403,7 +1960,7 @@
         "contact center",
         "connect"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "fcfb955b347968e7",
@@ -1425,7 +1982,7 @@
         "contact center",
         "connect"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "8e7f912f4fd9d932",
@@ -1447,7 +2004,7 @@
         "amazon cloudfront",
         "cloudfront"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "88b6e788074b3ca7",
@@ -1460,7 +2017,7 @@
       "categories": [],
       "services": [],
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "348d90e19114290c",
@@ -1477,7 +2034,7 @@
       "tags": [
         "aws govcloud us"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "43a6c4bf9895cdd0",
@@ -1499,7 +2056,7 @@
         "amazon cloudfront",
         "cloudfront"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "d34f9c6655efbd33",
@@ -1521,7 +2078,7 @@
         "amazon rds",
         "rds"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "d075502f5ba6ecea",
@@ -1543,7 +2100,7 @@
         "eks",
         "sagemaker"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "d79f4de66caf79ff",
@@ -1563,7 +2120,7 @@
         "artificial intelligence",
         "sagemaker"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "ae00d504d79a403a",
@@ -1582,7 +2139,7 @@
         "artificial intelligence",
         "analytics"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "a4e30b85e6ede0fd",
@@ -1602,7 +2159,7 @@
         "artificial intelligence",
         "sagemaker"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "9ba3e1b64667b1ca",
@@ -1624,7 +2181,7 @@
         "sagemaker",
         "health"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "c0a03c51c1bcaf37",
@@ -1643,7 +2200,7 @@
         "artificial intelligence",
         "analytics"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "bdbff56298b6bbb2",
@@ -10439,565 +10996,6 @@
         "amazon connect",
         "contact center",
         "connect"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "f7538761740eda60",
-      "title": "Amazon WorkSpaces for AI agents now supports Linux and Windows 11 cloud desktops",
-      "description": "WorkSpaces for AI agents now supports Linux and Windows 11 cloud desktops, in addition to Windows Server. You can run each AI agent on the operating system that its workflows and applications require. Your agents can then work in the same environments that your workforce already uses, without re-platforming. Linux desktops give agents full root access to the operating system where many developers already build, test, and automate agentic workflows. Agents can take on developer tasks, such as running builds, tests, and scripts, within the enterprise-grade security and governance controls you al",
-      "descriptionHtml": "&lt;p&gt;WorkSpaces for AI agents now supports Linux and Windows 11 cloud desktops, in addition to Windows Server. You can run each AI agent on the operating system that its workflows and applications require. Your agents can then work in the same environments that your workforce already uses, without re-platforming.&amp;nbsp;&lt;/p&gt; \n&lt;p&gt;Linux desktops give agents full root access to the operating system where many developers already build, test, and automate agentic workflows. Agents can take on developer tasks, such as running builds, tests, and scripts, within the enterprise-grade security and governance controls you already rely on. Windows 11 desktops let agents work in the enterprise applications your teams depend on every day.&lt;/p&gt; \n&lt;p&gt;Linux and Windows 11 desktops have the same security and governance controls as Windows Server desktops. These include network isolation, IAM-based access, and the compliance boundaries your organization already has in place.&lt;/p&gt; \n&lt;p&gt;To get started operating AI agents on WorkSpaces, visit: &lt;a href=\"https://docs.aws.amazon.com/appstream2/latest/developerguide/agent-access.html\"&gt;https://docs.aws.amazon.com/appstream2/latest/developerguide/agent-access.html&lt;/a&gt;.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/workspaces-ai-agents-linux-windows-11",
-      "publishedAt": "2026-11-03T18:00:00.000Z",
-      "updatedAt": "2026-11-03T18:00:00.000Z",
-      "categories": [
-        "Amazon Workspaces",
-        "Desktop And App Streaming"
-      ],
-      "services": [
-        "WorkSpaces"
-      ],
-      "tags": [
-        "amazon workspaces",
-        "desktop and app streaming",
-        "workspaces"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "56e1e8614ae87e8b",
-      "title": "Amazon Connect Customer prefills the email address for new threads started from cases",
-      "description": "Amazon Connect Customer automatically fills in the customer’s email address from the linked customer profile when agents start a new email thread from a case. This saves agents time and reduces manual entry errors by eliminating the need to look up or type the address. Cases is available in the following AWS regions: US East (N. Virginia), US West (Oregon), Canada (Central), Europe (Frankfurt), Europe (London), Asia Pacific (Seoul), Asia Pacific (Singapore), Asia Pacific (Sydney), Asia Pacific (Tokyo), and Africa (Cape Town). To learn more and get started, visit the Cases webpage and documenta",
-      "descriptionHtml": "&lt;p&gt;Amazon Connect Customer automatically fills in the customer’s email address from the linked customer profile when agents start a new email thread from a case. This saves agents time and reduces manual entry errors by eliminating the need to look up or type the address.&lt;/p&gt; \n&lt;p&gt;Cases is available in the following AWS regions: US East (N. Virginia), US West (Oregon), Canada (Central), Europe (Frankfurt), Europe (London), Asia Pacific (Seoul), Asia Pacific (Singapore), Asia Pacific (Sydney), Asia Pacific (Tokyo), and Africa (Cape Town). To learn more and get started, visit the Cases &lt;a href=\"https://aws.amazon.com/products/connect/customer/cases/\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;webpage&lt;/a&gt; and &lt;a href=\"https://docs.aws.amazon.com/connect/latest/adminguide/cases.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;documentation&lt;/a&gt;.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-connect-cases-email-addresses/",
-      "publishedAt": "2026-11-03T17:00:00.000Z",
-      "updatedAt": "2026-11-03T17:00:00.000Z",
-      "categories": [
-        "Contact Center",
-        "Amazon Connect",
-        "Messaging",
-        "Business Productivity"
-      ],
-      "services": [
-        "Connect"
-      ],
-      "tags": [
-        "contact center",
-        "amazon connect",
-        "messaging",
-        "business productivity",
-        "connect"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "8772ad386e5b2c91",
-      "title": "AWS Config now supports 10 new resource types",
-      "description": "AWS Config now supports 10 additional AWS resource types across key services including Amazon ElastiCache and Amazon QuickSight. This expansion provides greater coverage over your AWS environment, enabling you to more effectively discover, assess, audit, and remediate an even broader range of resources. With this launch, if you have enabled recording for all resource types, then AWS Config will automatically track these new additions. The newly supported resource types are also available in Config rules and Config aggregators. You can now use AWS Config to monitor the following newly supported",
-      "descriptionHtml": "&lt;p&gt;AWS Config now supports 10 additional AWS resource types across key services including Amazon ElastiCache and Amazon QuickSight. This expansion provides greater coverage over your AWS environment, enabling you to more effectively discover, assess, audit, and remediate an even broader range of resources.&lt;/p&gt; \n&lt;p&gt;With this launch, if you have enabled recording for all resource types, then AWS Config will automatically track these new additions. The newly supported resource types are also available in Config rules and Config aggregators.&lt;/p&gt; \n&lt;p&gt;You can now use AWS Config to monitor the following newly supported resource types in all &lt;a href=\"https://docs.aws.amazon.com/config/latest/developerguide/what-is-resource-config-coverage.html\"&gt;AWS Regions&lt;/a&gt; where the resources are available:&lt;/p&gt; \n&lt;p&gt;&lt;br&gt; Resource Types:&lt;/p&gt; \n&lt;table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" width=\"174\"&gt; \n &lt;tbody&gt;\n  &lt;tr&gt;\n   &lt;td height=\"21\" width=\"87\"&gt;AWS::Billing::BillingView&lt;/td&gt; \n   &lt;td width=\"87\"&gt;AWS::MPA::IdentitySource&lt;/td&gt; \n  &lt;/tr&gt;\n  &lt;tr&gt;\n   &lt;td height=\"21\"&gt;AWS::Connect::HoursOfOperation&lt;/td&gt; \n   &lt;td&gt;AWS::Notifications::OrganizationalUnitAssociation&lt;/td&gt; \n  &lt;/tr&gt;\n  &lt;tr&gt;\n   &lt;td height=\"21\"&gt;AWS::ElastiCache::CacheCluster&lt;/td&gt; \n   &lt;td&gt;AWS::NotificationsContacts::EmailContact&lt;/td&gt; \n  &lt;/tr&gt;\n  &lt;tr&gt;\n   &lt;td height=\"21\"&gt;AWS::ElastiCache::ReplicationGroup&lt;/td&gt; \n   &lt;td&gt;AWS::Oam::Link&lt;/td&gt; \n  &lt;/tr&gt;\n  &lt;tr&gt;\n   &lt;td height=\"21\"&gt;AWS::MediaLive::SignalMap&lt;/td&gt; \n   &lt;td&gt;AWS::QuickSight::Agent&lt;/td&gt; \n  &lt;/tr&gt;\n &lt;/tbody&gt;\n&lt;/table&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-config-new-resource-types",
-      "publishedAt": "2026-11-03T16:00:00.000Z",
-      "updatedAt": "2026-11-03T16:00:00.000Z",
-      "categories": [
-        "AWS Config",
-        "Management And Governance"
-      ],
-      "services": [
-        "Config"
-      ],
-      "tags": [
-        "aws config",
-        "management and governance",
-        "config"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "b2af10aaf918103e",
-      "title": "Amazon RDS now supports the latest Cumulative Update and GDR updates for Microsoft SQL Server",
-      "description": "Amazon Relational Database Service (Amazon RDS) for SQL Server now supports the latest Cumulative Updates (CU) and General Distribution Release (GDR) updates for Microsoft SQL Server. This release includes support for Microsoft SQL Server 2017 CU31+GDR KB5128496 (RDS version 14.00.3560.2.v1), SQL Server 2019 CU32+GDR KB5128494 (RDS version 15.00.4500.2.v1), SQL Server 2022 CU27+GDR KB5126934 (RDS version 16.00.4305.5.v1) and SQL Server 2025 CU10 KB5125471 (RDS version 17.00.5035.5.v1). For additional information on the improvements and fixes included in these updates, see Microsoft documentati",
-      "descriptionHtml": "&lt;p&gt;&lt;a href=\"https://aws.amazon.com/rds/sqlserver/\" target=\"_blank\"&gt;Amazon Relational Database Service (Amazon RDS) for SQL Server&lt;/a&gt; now supports the latest Cumulative Updates (CU) and General Distribution Release (GDR) updates for Microsoft SQL Server. This release includes support for Microsoft SQL Server 2017 CU31+GDR &lt;a href=\"https://support.microsoft.com/en-us/help/5128496\" target=\"_blank\"&gt;KB5128496&lt;/a&gt; (RDS version 14.00.3560.2.v1), SQL Server 2019 CU32+GDR &lt;a href=\"https://support.microsoft.com/en-us/help/5128494\" target=\"_blank\"&gt;KB5128494&lt;/a&gt; (RDS version 15.00.4500.2.v1), SQL Server 2022 CU27+GDR &lt;a href=\"https://support.microsoft.com/en-us/help/5126934\" target=\"_blank\"&gt;KB5126934&lt;/a&gt; (RDS version 16.00.4305.5.v1) and SQL Server 2025 CU10 &lt;a href=\"https://support.microsoft.com/en-us/help/5125471\" target=\"_blank\"&gt;KB5125471&lt;/a&gt; (RDS version 17.00.5035.5.v1).&lt;/p&gt; \n&lt;p&gt;For additional information on the improvements and fixes included in these updates, see Microsoft documentation for KB5128496, KB5128494, KB5126934 and KB5125471. We recommend that you upgrade your Amazon RDS for SQL Server instances to apply these updates using Amazon RDS Management Console, or by using the AWS SDK or CLI. You can learn more about upgrading your database instance in the &lt;a href=\"https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_UpgradeDBInstance.SQLServer.html\" target=\"_blank\"&gt;Amazon RDS SQL Server User Guide for upgrading your RDS Microsoft SQL Server DB engine&lt;/a&gt;.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-rds-supports-latest-cumulative-update-gdr-microsoft-sql-server/",
-      "publishedAt": "2026-11-03T08:30:00.000Z",
-      "updatedAt": "2026-11-03T08:30:00.000Z",
-      "categories": [
-        "AWS Govcloud Us",
-        "Amazon Rds For Sql Server",
-        "Databases"
-      ],
-      "services": [
-        "RDS"
-      ],
-      "tags": [
-        "aws govcloud us",
-        "amazon rds for sql server",
-        "databases",
-        "rds"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "da66e3cbd236fe00",
-      "title": "AWS Transform for mainframe improves the reimagine modernization workflow",
-      "description": "AWS Transform for mainframe now discovers business functions with field-level precision and generates a new requirements coverage report in the assess and reimagine workflow. Previously, business functions that used the same table or file were grouped together, and you had to build your own traceability reporting from AWS Transform artifacts. With this launch, you can start modernizing z/OS COBOL and PL/I workloads from a more accurate catalog of business functions and verify requirements coverage before you build. Business functions are now grouped only when they affect the same data fields. ",
-      "descriptionHtml": "&lt;p&gt;AWS Transform for mainframe now discovers business functions with field-level precision and generates a new requirements coverage report in the assess and reimagine workflow. Previously, business functions that used the same table or file were grouped together, and you had to build your own traceability reporting from AWS Transform artifacts. With this launch, you can start modernizing z/OS COBOL and PL/I workloads from a more accurate catalog of business functions and verify requirements coverage before you build.&lt;/p&gt;\n&lt;p&gt;Business functions are now grouped only when they affect the same data fields. They also include screens and queues and carry clearer names and descriptions. The new requirements coverage report shows how every part of your application is accounted for in the generated requirements. Every line of source code is classified by how it was handled, every business rule links to the exact lines it came from, and every requirement is backed by the business rules that support it. You can review coverage from the full portfolio down to a single line before moving into forward engineering in Kiro and other IDEs.&lt;/p&gt;\n&lt;p&gt;These capabilities are available in all AWS Regions where AWS Transform for mainframe is available. For more information, see the &lt;a href=\"https://aws.amazon.com/about-aws/global-infrastructure/regional-product-services/\"&gt;AWS Region table&lt;/a&gt;. To learn more, visit &lt;a href=\"https://aws.amazon.com/transform/mainframe/\"&gt;AWS Transform for mainframe&lt;/a&gt; or see the &lt;a href=\"https://docs.aws.amazon.com/transform/\"&gt;AWS Transform for mainframe documentation&lt;/a&gt;.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-transform-mainframe-reimagine/",
-      "publishedAt": "2026-11-03T08:00:00.000Z",
-      "updatedAt": "2026-11-03T08:00:00.000Z",
-      "categories": [],
-      "services": [],
-      "tags": [],
-      "isNew": false
-    },
-    {
-      "id": "29014fa16b8dafd9",
-      "title": "Amazon CloudWatch now supports API keys for OpenTelemetry traces",
-      "description": "Amazon CloudWatch now supports bearer token authentication, using API keys (bearer tokens), as an additional option for sending OpenTelemetry traces to the AWS X-Ray OpenTelemetry Protocol (OTLP) traces endpoint. Any OTLP/HTTP client that can set an Authorization header, including the OpenTelemetry Collector and OpenTelemetry SDK exporters, can now authenticate with a bearer token instead of signing requests with AWS Signature Version 4 (SigV4). This helps teams send traces from workloads that can't use the AWS SDK or short-term credentials, such as applications running on premises or in other",
-      "descriptionHtml": "&lt;p&gt;&lt;a href=\"https://aws.amazon.com/cloudwatch/\"&gt;Amazon CloudWatch&lt;/a&gt; now supports bearer token authentication, using API keys (bearer tokens), as an additional option for sending OpenTelemetry traces to the AWS X-Ray OpenTelemetry Protocol (OTLP) traces endpoint. Any OTLP/HTTP client that can set an Authorization header, including the OpenTelemetry Collector and OpenTelemetry SDK exporters, can now authenticate with a bearer token instead of signing requests with AWS Signature Version 4 (SigV4). This helps teams send traces from workloads that can't use the AWS SDK or short-term credentials, such as applications running on premises or in other clouds, CI/CD pipelines, and third-party tools that support only a static Authorization header.&lt;/p&gt; \n&lt;p&gt;SigV4 remains the recommended authentication method for sending traces to CloudWatch, and the AWS Distro for OpenTelemetry (ADOT) SDKs continue to use SigV4 by default with no changes required. Traces sent with either method get the same CloudWatch capabilities, including Transaction Search, Amazon CloudWatch Application Signals, and Amazon CloudWatch Omni.&lt;/p&gt; \n&lt;p&gt;Bearer token&amp;nbsp;authentication for traces is available in all commercial AWS Regions where the AWS X-Ray OTLP traces endpoint is available.&lt;/p&gt; \n&lt;p&gt;To learn more, see &lt;a href=\"https://docs.aws.amazon.com/xray/latest/devguide/xray-opentelemetry-bearer-token.html\"&gt;Setting up bearer token authentication for traces&lt;/a&gt; in the AWS X-Ray Developer Guide.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-cloudwatch-api-keys-opentelemetry/",
-      "publishedAt": "2026-11-03T08:00:00.000Z",
-      "updatedAt": "2026-11-03T08:00:00.000Z",
-      "categories": [
-        "Amazon Cloudwatch",
-        "AWS X Ray"
-      ],
-      "services": [
-        "X-Ray",
-        "CloudWatch"
-      ],
-      "tags": [
-        "amazon cloudwatch",
-        "aws x ray",
-        "x-ray",
-        "cloudwatch"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "980ca816123c76ea",
-      "title": "Amazon EKS Capabilities now supports Argo CD Notifications",
-      "description": "The Amazon Elastic Kubernetes Service (Amazon EKS) Capability for Argo CD now supports Argo CD Notifications, providing notifications when your applications sync, fail, or change health. You define triggers and message templates in your cluster and subscribe individual Applications with an annotation, the same way you do in upstream Argo CD. With this launch, you can deliver notifications to 16 notification services, including Slack, PagerDuty, Opsgenie, Amazon SQS, and Amazon EventBridge. The Amazon SQS and Amazon EventBridge services authenticate with your IAM Capability Role, so you can rou",
-      "descriptionHtml": "&lt;p&gt;The Amazon Elastic Kubernetes Service (Amazon EKS) Capability for Argo CD now supports Argo CD Notifications, providing notifications when your applications sync, fail, or change health. You define triggers and message templates in your cluster and subscribe individual Applications with an annotation, the same way you do in upstream Argo CD.&lt;/p&gt; \n&lt;p&gt;With this launch, you can deliver notifications to 16 notification services, including Slack, PagerDuty, Opsgenie, Amazon SQS, and Amazon EventBridge. The Amazon SQS and Amazon EventBridge services authenticate with your IAM Capability Role, so you can route deployment events into your own event-driven workflows without storing credentials in your cluster. For a service that requires third-party credentials such as a Slack token, you can specify an AWS Secrets Manager ARN in place of the secret and EKS will automatically use it on your behalf.&lt;/p&gt; \n&lt;p&gt;Notifications are available in all AWS Regions where the EKS Capability for Argo CD is available, at no additional charge. Standard charges apply for resources related to the services your notifications use, for example Amazon SQS or Amazon EventBridge. To learn more, visit &lt;a href=\"https://aws.amazon.com/eks/features/\"&gt;Amazon EKS&lt;/a&gt;&amp;nbsp;and refer to the &lt;a href=\"https://docs.aws.amazon.com/eks/latest/userguide/argocd-notifications.html\"&gt;Amazon EKS User Guide&lt;/a&gt;.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-eks-argo-cd-notifications",
-      "publishedAt": "2026-11-03T06:00:00.000Z",
-      "updatedAt": "2026-11-03T06:00:00.000Z",
-      "categories": [
-        "Amazon Eks",
-        "Containers"
-      ],
-      "services": [
-        "EKS"
-      ],
-      "tags": [
-        "amazon eks",
-        "containers",
-        "eks"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "5224de753aa13f4f",
-      "title": "Amazon RDS for Oracle now supports M8i and R8i instances in additional AWS Regions",
-      "description": "Amazon Relational Database Service (Amazon RDS) for Oracle now supports M8i and R8i instances in additional AWS Regions. Both M8i and R8i instances are now available in Asia Pacific (New Zealand) and Canada West (Calgary), and R8i instances are now available in Europe (Milan, Stockholm, and Zurich) and Israel (Tel Aviv). These instances are powered by custom Intel Xeon 6 processors, available only on AWS, delivering the highest performance and fastest memory bandwidth among comparable Intel processors in the cloud. The M8i and R8i instances offer up to 15% better price-performance, and 2.5x mo",
-      "descriptionHtml": "&lt;p&gt;&lt;a href=\"https://aws.amazon.com/rds/oracle/\"&gt;Amazon Relational Database Service (Amazon RDS) for Oracle&lt;/a&gt;&amp;nbsp;now supports M8i and R8i instances in additional AWS Regions. Both M8i and R8i instances are now available in Asia Pacific (New Zealand) and Canada West (Calgary), and R8i instances are now available in Europe (Milan, Stockholm, and Zurich) and Israel (Tel Aviv).&lt;/p&gt; \n&lt;p&gt;These instances are powered by custom Intel Xeon 6 processors, available only on AWS, delivering the highest performance and fastest memory bandwidth among comparable Intel processors in the cloud. The M8i and R8i instances offer up to 15% better price-performance, and 2.5x more memory bandwidth compared to previous generation Intel-based instances.&lt;/p&gt; \n&lt;p&gt;M8i and R8i instances are available for Amazon RDS for Oracle in Bring Your Own License model for Oracle Database Enterprise Edition (EE) and Oracle Database Standard Edition 2 (SE2). For EE, instances are available in sizes from large to 48xlarge, as well as bare metal sizes metal-48xl and metal-96xl. For SE2, instances are available in sizes from large to 4xlarge and bare metal sizes metal-48xl and metal-96xl. Refer to &lt;a href=\"https://aws.amazon.com/rds/oracle/pricing/\"&gt;Amazon RDS for Oracle Pricing&lt;/a&gt; for available instance configurations, pricing, and region availability.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/rds-oracle-m8i-r8i-instances-new-regions/",
-      "publishedAt": "2026-11-03T00:00:00.000Z",
-      "updatedAt": "2026-11-03T00:00:00.000Z",
-      "categories": [
-        "Amazon Rds For Oracle",
-        "Databases",
-        "Amazon Rds"
-      ],
-      "services": [
-        "RDS"
-      ],
-      "tags": [
-        "amazon rds for oracle",
-        "databases",
-        "amazon rds",
-        "rds"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "19dd4f204ced16af",
-      "title": "Haiku 5.5 now available on Kiro in AWS GovCloud (US)",
-      "description": "A new Anthropic model is now available in the Kiro IDE and CLI for the AWS GovCloud (US) Regions. With Haiku 5.5, all three Claude 5.5 models are now available in Kiro in AWS GovCloud (US). Claude Haiku 5.5 is the fastest model in the Claude 5.5 family. It's a clear step up from Claude Haiku 4.5, built for work that runs in large volumes and needs quick responses. Developers can use it to summarize and compact long context, classify and route requests, process text in bulk, and make small, targeted edits across many files. It also works well as a review subagent that runs in parallel, while Op",
-      "descriptionHtml": "&lt;p&gt;A new Anthropic model is now available in the Kiro IDE and CLI for the AWS GovCloud (US) Regions. With Haiku 5.5, all three Claude 5.5 models are now available in Kiro in AWS GovCloud (US).&lt;/p&gt; \n&lt;p&gt;Claude Haiku 5.5 is the fastest model in the Claude 5.5 family. It's a clear step up from Claude Haiku 4.5, built for work that runs in large volumes and needs quick responses. Developers can use it to summarize and compact long context, classify and route requests, process text in bulk, and make small, targeted edits across many files. It also works well as a review subagent that runs in parallel, while Opus 5.5 and Sonnet 5.5 take on harder planning and coding work. Haiku 5.5 uses adaptive thinking across five effort levels from low to max, with medium as the default. It's available with a 1M context window and a 0.06x credit multiplier. Requests over 100K tokens are billed at a 0.3x multiplier.&lt;/p&gt; \n&lt;p&gt;Ensure your IDE or CLI is updated to the latest version, then restart it to access the new model from the model selector. For more details, visit the &lt;a href=\"https://docs.aws.amazon.com/govcloud-us/latest/UserGuide/govcloud-kiro.html\"&gt;GovCloud documentation&lt;/a&gt;, the &lt;a href=\"https://kiro.dev/docs/enterprise/monitor-and-track/\"&gt;monitoring and tracking guide&lt;/a&gt;, or contact your AWS account team. To learn more about Kiro, visit the &lt;a href=\"https://kiro.dev/\"&gt;Kiro product page&lt;/a&gt;.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/kiro-haiku-5-5-aws-govcloud-us/",
-      "publishedAt": "2026-11-02T20:45:00.000Z",
-      "updatedAt": "2026-11-02T20:45:00.000Z",
-      "categories": [
-        "AWS Govcloud Us"
-      ],
-      "services": [],
-      "tags": [
-        "aws govcloud us"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "64a2dd4e9d1d0904",
-      "title": "Amazon RDS now supports per snapshot billing",
-      "description": "Starting today, Amazon RDS supports per snapshot billing for Amazon RDS snapshots. Per snapshot billing allows you to get the cost of each individual snapshot. Previously, RDS snapshot charges were aggregated at the database instance level on the Cost and Usage report as well as the Cost Explorer. This meant that while understanding the snapshot charges, you could only see the aggregate view at the database instance instead of drilling down to each individual snapshot. Now, you can use cost allocation tags on your snapshots to see exactly how much each snapshot costs, giving you a better under",
-      "descriptionHtml": "&lt;p&gt;Starting today, Amazon RDS supports per snapshot billing for Amazon RDS snapshots. Per snapshot billing allows you to get the cost of each individual snapshot.&lt;/p&gt; \n&lt;p&gt;Previously, RDS snapshot charges were aggregated at the database instance level on the Cost and Usage report as well as the Cost Explorer. This meant that while understanding the snapshot charges, you could only see the aggregate view at the database instance instead of drilling down to each individual snapshot. Now, you can use cost allocation tags on your snapshots to see exactly how much each snapshot costs, giving you a better understanding of your backups spend and budgets. Per snapshot billing is enabled by default on all RDS snapshots for no additional charge.&lt;/p&gt; \n&lt;p&gt;Per snapshot billing is available for all Amazon RDS engines in all commercial AWS Regions and the AWS GovCloud (US) Regions. To learn more, please visit our &lt;a href=\"https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_WorkingWithAutomatedBackups.html\" target=\"_blank\"&gt;documentation&lt;/a&gt;.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-rds-per-snapshot-billing/",
-      "publishedAt": "2026-11-02T18:43:00.000Z",
-      "updatedAt": "2026-11-02T18:43:00.000Z",
-      "categories": [
-        "Databases",
-        "Amazon Rds"
-      ],
-      "services": [
-        "RDS"
-      ],
-      "tags": [
-        "databases",
-        "amazon rds",
-        "rds"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "e8096676fcdf2b30",
-      "title": "Amazon Quick on desktop now uses your organization's existing Amazon Quick sign-in",
-      "description": "For organizations that use Amazon Quick, the desktop application now signs users in with the same sign-in method the organization already uses for Quick on the web. Administrators no longer need to register an OIDC application in their identity provider or set up separate desktop sign-in before users can get started. If a user can sign in to Quick on the web, that user can sign in to the desktop application. To turn on desktop access, an administrator adds the desktop connector once in the Amazon Quick console. Users then enter their Quick account name, choose Sign In, and finish signing in th",
-      "descriptionHtml": "&lt;p&gt;For organizations that use Amazon Quick, the desktop application now signs users in with the same sign-in method the organization already uses for Quick on the web. Administrators no longer need to register an OIDC application in their identity provider or set up separate desktop sign-in before users can get started. If a user can sign in to Quick on the web, that user can sign in to the desktop application.&lt;/p&gt; \n&lt;p&gt;To turn on desktop access, an administrator adds the desktop connector once in the Amazon Quick console. Users then enter their Quick account name, choose Sign In, and finish signing in through their browser. This works for accounts that use IAM Identity Center, IAM federation, or native Amazon Quick users. If your organization wants to manage desktop sign-in separately, you can still set up a dedicated identity provider configuration with providers such as Microsoft Entra ID, Google Workspace, Okta, or Ping Identity.&lt;/p&gt; \n&lt;p&gt;Amazon Quick on desktop is available in &lt;a href=\"https://docs.aws.amazon.com/quick/latest/userguide/regions.html#regions-qs\" target=\"_blank\"&gt;AWS Regions that support the full Amazon Quick feature set&lt;/a&gt;.&lt;/p&gt; \n&lt;p&gt;To get started, see &lt;a href=\"https://docs.aws.amazon.com/quick/latest/userguide/amazon-quick-desktop.html\"&gt;Amazon Quick on desktop&lt;/a&gt; in the Amazon Quick User Guide.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-quick-desktop-organization-sign-in/",
-      "publishedAt": "2026-11-02T18:36:00.000Z",
-      "updatedAt": "2026-11-02T18:36:00.000Z",
-      "categories": [
-        "Business Productivity",
-        "Artificial Intelligence"
-      ],
-      "services": [],
-      "tags": [
-        "business productivity",
-        "artificial intelligence"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "f3a59aac8a8e76c1",
-      "title": "Amazon Aurora MySQL 8.4.10 is now generally available",
-      "description": "Starting today, Amazon Aurora MySQL-Compatible Edition 8.4 supports MySQL 8.4.10. We recommend upgrading to the newer minor versions to accept fixes for Common Vulnerabilities and Exposures (CVEs) in prior versions of MySQL and to benefit from bug fixes, performance improvements, and new functionality added by the MySQL community. For more details, refer to the Aurora MySQL 8.4 and MySQL 8.4.10 release notes. Aurora MySQL 8.4.10 adds support for global transaction identifiers (GTID) tags, which lets you assign a user-defined tag to GTIDs to help you identify and group related transactions in b",
-      "descriptionHtml": "&lt;p&gt;Starting today, &lt;a href=\"https://aws.amazon.com/rds/aurora/\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;Amazon Aurora MySQL-Compatible Edition&lt;/a&gt; 8.4 supports MySQL 8.4.10. We recommend upgrading to the newer minor versions to accept fixes for Common Vulnerabilities and Exposures (CVEs) in prior versions of MySQL and to benefit from bug fixes, performance improvements, and new functionality added by the MySQL community. For more details, refer to the &lt;a href=\"https://docs.aws.amazon.com/AmazonRDS/latest/AuroraMySQLReleaseNotes/AuroraMySQL.Updates.84Updates.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;Aurora MySQL 8.4&lt;/a&gt; and &lt;a href=\"https://dev.mysql.com/doc/relnotes/mysql/8.4/en/news-8-4-10.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;MySQL 8.4.10&lt;/a&gt; release notes.&lt;/p&gt; \n&lt;p&gt;Aurora MySQL 8.4.10 adds support for global transaction identifiers (GTID) tags, which lets you assign a user-defined tag to&amp;nbsp;GTIDs&amp;nbsp;to help you&amp;nbsp;identify and group related transactions in binary log replication. This release also adds&amp;nbsp;support for a maximum of 50,000 simultaneous connections per DB instance, which allows connection-intensive applications to scale without adding a connection pooling layer. Learn more about maximum connections best practices in the &lt;a href=\"https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/AuroraMySQL.Managing.Performance.html#AuroraMySQL.Managing.MaxConnections\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;Amazon Aurora MySQL User Guide&lt;/a&gt;. &amp;nbsp;&lt;/p&gt; \n&lt;p&gt;You can upgrade your databases during scheduled maintenance windows using automatic minor version upgrades. To simplify operations at scale, enable &lt;a href=\"https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/AuroraMySQL.Updates.AMVU.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;automatic minor version upgrades&lt;/a&gt; and use the AWS Organizations &lt;a href=\"https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/Aurora.Maintenance.AMVU.UpgradeRollout.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;Upgrade Rollout Policy&lt;/a&gt; to orchestrate upgrades across your clusters in phases, validating on lower-priority environments before upgrading your most critical ones. You can perform minor version upgrades in-place or via snapshot restore. Learn more about performing version upgrades in the &lt;a href=\"https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/AuroraMySQL.Updates.Upgrading.html\" target=\"_blank\"&gt;Amazon Aurora User Guide&lt;/a&gt;. This release is supported in all &lt;a href=\"https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/Concepts.RegionsAndAvailabilityZones.html#Aurora.Overview.Availability.MySQL\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;AWS Regions&lt;/a&gt; where Aurora MySQL is available.&lt;/p&gt; \n&lt;p&gt;&lt;a href=\"https://aws.amazon.com/rds/aurora/\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;Amazon Aurora&lt;/a&gt; is designed for high performance and availability at global scale with full MySQL compatibility. It provides scale-to-zero serverless compute, Aurora Global Database for multi-Region resilience, Aurora I/O-Optimized for improved price performance on I/O-intensive workloads, and built-in security and continuous backups. To get started, take a look at Aurora's &lt;a href=\"https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/CHAP_AuroraOverview.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;getting started page&lt;/a&gt;.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-aurora-mysql-8410-available/",
-      "publishedAt": "2026-11-02T17:00:00.000Z",
-      "updatedAt": "2026-11-02T17:00:00.000Z",
-      "categories": [
-        "Amazon Aurora",
-        "Databases"
-      ],
-      "services": [
-        "Aurora"
-      ],
-      "tags": [
-        "amazon aurora",
-        "databases",
-        "aurora"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "af8aad33a673cf11",
-      "title": "AWS Lambda now supports queues for Apache Kafka in self-managed Kafka event sources",
-      "description": "AWS Lambda now supports queues for Apache Kafka in self-managed Kafka event source mappings (ESM), for Kafka clusters that customers run themselves and for managed offerings such as Confluent Cloud. Customers can now scale processing for Kafka workloads beyond the partition count of a topic, increasing throughput during traffic spikes and improving processing resilience. Customers building event-driven Kafka workloads for use cases such as image and video encoding, fraud detection, notification delivery, and telemetry ingestion treat each event as an independent unit of work, where processing ",
-      "descriptionHtml": "&lt;p&gt;AWS Lambda now supports &lt;a href=\"https://cwiki.apache.org/confluence/spaces/KAFKA/pages/255070434/KIP-932+Queues+for+Kafka\"&gt;queues for Apache Kafka&lt;/a&gt; in &lt;a href=\"https://docs.aws.amazon.com/lambda/latest/dg/with-kafka.html\"&gt;self-managed Kafka event source mappings&lt;/a&gt; (ESM), for Kafka clusters that customers run themselves and for managed offerings such as Confluent Cloud.&amp;nbsp;Customers can now scale processing for Kafka workloads beyond the partition count of a topic, increasing throughput during traffic spikes and improving processing resilience.&lt;/p&gt; \n&lt;p&gt;Customers building event-driven Kafka workloads for use cases such as image and video encoding, fraud detection, notification delivery, and telemetry ingestion treat each event as an independent unit of work, where processing speed matters more than strict ordering. Previously, Kafka ESMs used the Kafka consumer group protocol, which assigns each partition to exactly one consumer within a consumer group. Customers needing higher parallelism had to over-partition topics or move traffic to a separate queuing system, adding infrastructure to operate and producer code to maintain. Queue support for self-managed Kafka ESMs is built on Kafka share groups, which are generally available in Apache Kafka 4.2. This launch enables multiple event pollers to consume concurrently from the same partition, with each event poller supporting up to 10 concurrent invocations. This decouples parallelism from partition count with no changes to producers, topic configuration, or function code. As a result, customers get higher throughput during traffic spikes and more resilient processing, because a slow or failed event no longer holds up other events in the same partition. Queue mode does not preserve partition ordering and is intended for workloads that do not require it.&lt;/p&gt; \n&lt;p&gt;This capability requires a Kafka cluster with share groups enabled, such as Apache Kafka 4.2 or later, and is available in all &lt;a href=\"https://builder.aws.com/build/capabilities\"&gt;AWS commercial Regions&lt;/a&gt; where self-managed Kafka ESM is available. To get started, create a self-managed&amp;nbsp;Kafka ESM with ConsumptionMode set to Queue through the AWS Management Console, Lambda API, AWS CLI, AWS CloudFormation, AWS SAM, or AWS CDK. Standard Lambda pricing applies. Customers who configure &lt;a href=\"https://docs.aws.amazon.com/lambda/latest/dg/kafka-scaling-modes.html#kafka-provisioned-mode\"&gt;provisioned mode&lt;/a&gt; for their self-managed Kafka ESM also pay for Event Poller Unit (EPU) usage. To learn more, see the &lt;a href=\"https://docs.aws.amazon.com/lambda/latest/dg/polling-kafka-queue.html\"&gt;AWS Lambda Developer Guide&lt;/a&gt; and &lt;a href=\"https://aws.amazon.com/lambda/pricing/\"&gt;AWS Lambda pricing&lt;/a&gt;.&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-lambda-queue-kafka-esm/",
-      "publishedAt": "2026-11-02T17:00:00.000Z",
-      "updatedAt": "2026-11-02T17:00:00.000Z",
-      "categories": [],
-      "services": [
-        "Lambda",
-        "Kafka"
-      ],
-      "tags": [
-        "lambda",
-        "kafka"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "ffd68c265483a73e",
-      "title": "Amazon Aurora MySQL 3.14 (compatible with MySQL 8.0.46) is generally available",
-      "description": "Starting today, Amazon Aurora MySQL-Compatible Edition 3 (compatible with MySQL 8.0) supports MySQL 8.0.46, which includes community MySQL fixes and Aurora-specific improvements. In addition to operational improvements, Aurora MySQL 3.14 introduces support for post-quantum TLS (PQ-TLS) key exchange, providing you with post-quantum cryptography options for encrypting your data in-transit. For detailed information on this release, refer to Aurora MySQL 3 and MySQL 8.0.46 release notes. You can upgrade your databases during scheduled maintenance windows using automatic minor version upgrades. To ",
-      "descriptionHtml": "&lt;p&gt;Starting today, Amazon Aurora MySQL-Compatible Edition 3 (compatible with MySQL 8.0) supports MySQL 8.0.46, which includes community MySQL fixes and Aurora-specific improvements. In addition to operational improvements, Aurora MySQL 3.14 introduces support for post-quantum TLS (PQ-TLS) key exchange, providing you with post-quantum cryptography options for encrypting your data in-transit. For detailed information on this release, refer to &lt;a href=\"https://docs.aws.amazon.com/AmazonRDS/latest/AuroraMySQLReleaseNotes/AuroraMySQL.Updates.30Updates.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;Aurora MySQL 3&lt;/a&gt; and &lt;a href=\"https://dev.mysql.com/doc/relnotes/mysql/8.0/en/news-8-0-46.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;MySQL 8.0.46&lt;/a&gt; release notes.&lt;/p&gt; \n&lt;p&gt;You can upgrade your databases during scheduled maintenance windows using automatic minor version upgrades. To simplify operations at scale, enable &lt;a href=\"https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/AuroraMySQL.Updates.AMVU.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;automatic minor version upgrades&lt;/a&gt; and use the AWS Organizations &lt;a href=\"https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/Aurora.Maintenance.AMVU.UpgradeRollout.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;Upgrade Rollout Policy&lt;/a&gt; to orchestrate upgrades across your clusters in phases. You can perform minor version upgrades in-place or via snapshot restore. This release is supported in all &lt;a href=\"https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/Concepts.RegionsAndAvailabilityZones.html#Aurora.Overview.Availability.MySQL\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;AWS Regions&lt;/a&gt; where Aurora MySQL is available.&lt;/p&gt; \n&lt;p&gt;&lt;a href=\"https://aws.amazon.com/rds/aurora/\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;Amazon Aurora&lt;/a&gt; is designed for high performance and availability at global scale with full MySQL compatibility. It provides scale-to-zero serverless compute, Aurora Global Database for multi-Region resilience, Aurora I/O-Optimized for improved price performance on I/O-intensive workloads, and built-in security and continuous backups. To get started, take a look at Aurora’s &lt;a href=\"https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/CHAP_AuroraOverview.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;getting started page&lt;/a&gt;.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-aurora-mysql-314-available/",
-      "publishedAt": "2026-11-02T17:00:00.000Z",
-      "updatedAt": "2026-11-02T17:00:00.000Z",
-      "categories": [
-        "Amazon Aurora",
-        "Databases"
-      ],
-      "services": [
-        "Aurora"
-      ],
-      "tags": [
-        "amazon aurora",
-        "databases",
-        "aurora"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "5761ea8655ade162",
-      "title": "Amazon Connect Customer now supports Model Context Protocol (MCP) tools in flows",
-      "description": "Amazon Connect Customer now enables you to invoke Model Context Protocol (MCP) tools in customer experience flows through the new 'External Tool' block. With this launch, you can connect flows to third-party applications through Amazon Bedrock AgentCore Gateway and reuse the same tools used by your agentic experiences to retrieve data or trigger actions, without writing custom Lambda functions. For example, when a customer contacts a financial institution about a recent transaction, a flow can use the External Tool block to retrieve relevant context from a third-party application, such as case",
-      "descriptionHtml": "&lt;p&gt;Amazon Connect Customer now enables you to invoke Model Context Protocol (MCP) tools in customer experience flows through the new 'External Tool' block. With this launch, you can connect flows to third-party applications through Amazon Bedrock AgentCore Gateway and reuse the same tools used by your agentic experiences to retrieve data or trigger actions, without writing custom Lambda functions. For example, when a customer contacts a financial institution about a recent transaction, a flow can use the External Tool block to retrieve relevant context from a third-party application, such as case history from their CRM system, or transaction details from a banking platform.&lt;/p&gt; \n&lt;p&gt;This feature is available in the following AWS Regions: US East (N. Virginia), US West (Oregon), Canada (Central), Europe (Frankfurt), Europe (London), Asia Pacific (Seoul), Asia Pacific (Singapore), Asia Pacific (Sydney), and Asia Pacific (Tokyo). To learn more about this feature, refer to the &lt;a href=\"https://docs.aws.amazon.com/connect/latest/adminguide/external-tool.html\"&gt;administrator guide&lt;/a&gt;. To learn more about Amazon Connect Customer, an agentic AI solution that helps enterprises deliver exceptional customer experiences, visit the &lt;a href=\"https://aws.amazon.com/products/connect/customer/\"&gt;Amazon Connect Customer website.&lt;/a&gt;&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/10/connect-flows-mcp-tools/",
-      "publishedAt": "2026-11-02T16:00:00.000Z",
-      "updatedAt": "2026-11-02T16:00:00.000Z",
-      "categories": [
-        "Contact Center"
-      ],
-      "services": [
-        "Connect"
-      ],
-      "tags": [
-        "contact center",
-        "connect"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "903beca356366dc7",
-      "title": "Amazon Connect Customer now supports Cases and External Tool events in the Wait block",
-      "description": "Amazon Connect Customer now supports Cases and External Tool events in the Wait block, giving you more control over how your customer experience flows react to real-time data changes. In addition to waiting for a Lambda function to complete, you can now wait until a Connect Case field meets a specified condition or an External Tool invocation completes. This enables you to wait for critical information before advancing an interaction, reducing unnecessary transfers and saving time for both your end-customers and agents. For example, you can hold a flow until a refund status field is updated on",
-      "descriptionHtml": "&lt;p&gt;Amazon Connect Customer now supports Cases and External Tool events in the Wait block, giving you more control over how your customer experience flows react to real-time data changes. In addition to waiting for a Lambda function to complete, you can now wait until a Connect Case field meets a specified condition or an External Tool invocation completes. This enables you to wait for critical information before advancing an interaction, reducing unnecessary transfers and saving time for both your end-customers and agents. For example, you can hold a flow until a refund status field is updated on a case, then automatically resume and route the interaction based on the outcome.&amp;nbsp;&lt;/p&gt; \n&lt;p&gt;To learn more about this feature, refer to the &lt;a href=\"https://docs.aws.amazon.com/connect/latest/adminguide/wait.html\"&gt;administrator guide &lt;/a&gt;and availability of &lt;a href=\"https://docs.aws.amazon.com/connect/latest/adminguide/regions.html#cases_region\"&gt;Connect Customer features by Region&lt;/a&gt;. To learn more about Amazon Connect Customer, an agentic AI solution that helps enterprises deliver exceptional customer experiences, visit the &lt;a href=\"https://aws.amazon.com/products/connect/customer/\"&gt;Amazon Connect Customer website.&lt;/a&gt;&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/10/connect-wait-block-cases-tool-events/",
-      "publishedAt": "2026-11-02T16:00:00.000Z",
-      "updatedAt": "2026-11-02T16:00:00.000Z",
-      "categories": [],
-      "services": [
-        "Connect"
-      ],
-      "tags": [
-        "connect"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "ca919141e797b7e6",
-      "title": "EC2 Amazon Machine Images can now be scanned for vulnerabilities through Amazon Inspector",
-      "description": "Amazon Inspector now extends its vulnerability scanning to EC2 Amazon Machine Images (AMIs), enabling you to identify software vulnerabilities in your AMIs without launching instances or installing additional software. This helps you fix issues at the source before AMIs are used to launch instances across your fleet. With this capability, you can run continuous evaluations to monitor your AMI catalog for newly discovered vulnerabilities, or perform targeted one-time scans for specific AMIs directly from the EC2 Console. You can enable AMI scanning for an account or across your entire organizat",
-      "descriptionHtml": "&lt;p&gt;Amazon Inspector now extends its vulnerability scanning to EC2 Amazon Machine Images (AMIs), enabling you to identify software vulnerabilities in your AMIs without launching instances or installing additional software. This helps you fix issues at the source before AMIs are used to launch instances across your fleet.&lt;/p&gt; \n&lt;p&gt;With this capability, you can run continuous evaluations to monitor your AMI catalog for newly discovered vulnerabilities, or perform targeted one-time scans for specific AMIs directly from the EC2 Console. You can enable AMI scanning for an account or across your entire organization in Amazon Inspector. For AWS Security Hub customers, you can enable AMI scanning as an add-on across your organization, and findings are also delivered to Security Hub. Based on the scan results, you can enable the &lt;a href=\"https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-allowed-amis.html\"&gt;Allowed AMIs&lt;/a&gt; setting and specify security criteria that AMIs must meet to be available within your account and enforce this setting across the entire organization using Declarative Policies. Customers building AMIs with &lt;a href=\"https://docs.aws.amazon.com/imagebuilder/latest/userguide/integ-inspector.html#integ-inspector-ami-scan\"&gt;EC2 Image Builder&lt;/a&gt; can integrate scanning directly into their pipelines and restrict distribution of AMIs that do not meet their security standards.&lt;/p&gt; \n&lt;p&gt;AMI Scanning helps you detect and remediate vulnerabilities earlier in your deployment pipeline, reducing the risk of deploying compromised compute resources. Security teams can now establish a consistent vulnerability scanning process across all AMIs improving their security posture before instances are launched.&lt;/p&gt; \n&lt;p&gt;This capability is available in all commercial AWS Regions where Amazon Inspector is available. To learn more, see the &lt;a href=\"https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ami-scanning.html\"&gt;EC2 User Guide&lt;/a&gt;,&amp;nbsp;&lt;a href=\"https://docs.aws.amazon.com/inspector/latest/user/what-is-inspector.html\"&gt;Amazon Inspector User Guide&lt;/a&gt;,&amp;nbsp;the &lt;a href=\"https://aws.amazon.com/inspector/pricing/\"&gt;Amazon Inspector pricing page&lt;/a&gt;, and the &lt;a href=\"https://aws.amazon.com/inspector/\"&gt;Amazon Inspector product page&lt;/a&gt;.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/ec2-amis-scanned-through-inspector/",
-      "publishedAt": "2026-11-02T08:00:00.000Z",
-      "updatedAt": "2026-11-02T08:00:00.000Z",
-      "categories": [
-        "Security Identity And Compliance",
-        "Amazon Ec2",
-        "Amazon Inspector",
-        "AWS Security Hub",
-        "Compute",
-        "Ami"
-      ],
-      "services": [
-        "EC2",
-        "Inspector"
-      ],
-      "tags": [
-        "security identity and compliance",
-        "amazon ec2",
-        "amazon inspector",
-        "aws security hub",
-        "compute",
-        "ami",
-        "ec2",
-        "inspector"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "f37f66c472b6fa09",
-      "title": "Amazon Textract now available in Asia Pacific (Tokyo) and Europe (Zurich)",
-      "description": "Amazon Textract is now available in the Asia Pacific (Tokyo) and Europe (Zurich) Regions. Amazon Textract is a machine learning service that automatically extracts text, handwriting, and data from scanned documents, going beyond simple optical character recognition (OCR) to identify and extract text and structured data. At launch in these Regions, Amazon Textract supports text detection and document analysis. This includes the DetectDocumentText, AnalyzeDocument, StartDocumentTextDetection, GetDocumentTextDetection, StartDocumentAnalysis, and GetDocumentAnalysis operations. The AnalyzeExpense,",
-      "descriptionHtml": "&lt;p&gt;Amazon Textract is now available in the Asia Pacific (Tokyo) and Europe (Zurich) Regions. Amazon Textract is a machine learning service that automatically extracts text, handwriting, and data from scanned documents, going beyond simple optical character recognition (OCR) to identify and extract text and structured data.&lt;/p&gt;\n&lt;p&gt;At launch in these Regions, Amazon Textract supports text detection and document analysis. This includes the DetectDocumentText, AnalyzeDocument, StartDocumentTextDetection, GetDocumentTextDetection, StartDocumentAnalysis, and GetDocumentAnalysis operations. The AnalyzeExpense, AnalyzeID, and AnalyzeLending operations, and Custom Queries (adapters), are not available in these Regions at this time.&lt;/p&gt;\n&lt;p&gt;With this launch, Amazon Textract is available in a total of 18 AWS Regions: US East (Ohio), US East (N. Virginia), US West (N. California), US West (Oregon), Asia Pacific (Mumbai), Asia Pacific (Seoul), Asia Pacific (Singapore), Asia Pacific (Sydney), Canada (Central), Europe (Frankfurt), Europe (Ireland), Europe (London), Europe (Paris), Europe (Spain), the AWS GovCloud (US-East) and AWS GovCloud (US-West) Regions, and the newly added Asia Pacific (Tokyo) and Europe (Zurich) Regions.&lt;/p&gt;\n&lt;p&gt;To learn more, see the &lt;a href=\"https://aws.amazon.com/textract/\"&gt;Amazon Textract product page&lt;/a&gt; and the &lt;a href=\"https://docs.aws.amazon.com/textract/\"&gt;Amazon Textract Developer Guide&lt;/a&gt;. For pricing and Region availability, see the &lt;a href=\"https://aws.amazon.com/textract/pricing/\"&gt;Amazon Textract pricing page&lt;/a&gt; and &lt;a href=\"https://docs.aws.amazon.com/general/latest/gr/textract.html\"&gt;Amazon Textract endpoints and quotas&lt;/a&gt;.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/textract-tokyo-zurich/",
-      "publishedAt": "2026-11-02T08:00:00.000Z",
-      "updatedAt": "2026-11-02T08:00:00.000Z",
-      "categories": [],
-      "services": [
-        "Textract"
-      ],
-      "tags": [
-        "textract"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "ea05669f6d829be1",
-      "title": "Announcing AWS for Fluent Bit 3.0.0 based on Fluent Bit 4.1.1",
-      "description": "AWS for Fluent Bit announces version 3.0.0 , based on Fluent Bit version 4.1.1 and Amazon Linux 2023. Container logging using AWS for Fluent Bit is now more performant and more feature-rich for AWS customers, including those using Amazon Elastic Container Services (Amazon ECS) and Amazon Elastic Kubernetes Service (Amazon EKS). AWS for Fluent Bit enables Amazon ECS and Amazon EKS customers to collect, process, and route container logs to destinations including Amazon CloudWatch Logs, Amazon Data Firehose, Amazon Kinesis Data Streams, and Amazon S3 without changing application code. AWS for Flu",
-      "descriptionHtml": "&lt;p&gt;AWS for Fluent Bit announces version &lt;a href=\"https://github.com/aws/aws-for-fluent-bit/releases/tag/v3.0.0\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;3.0.0&lt;/a&gt;, based on Fluent Bit version 4.1.1 and Amazon Linux 2023. Container logging using AWS for Fluent Bit is now more performant and more feature-rich for AWS customers, including those using &lt;a href=\"https://aws.amazon.com/ecs/\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;Amazon Elastic Container Services&lt;/a&gt; (Amazon ECS) and &lt;a href=\"https://aws.amazon.com/eks/\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;Amazon Elastic Kubernetes Service&lt;/a&gt; (Amazon EKS).&lt;br&gt; &lt;br&gt; AWS for Fluent Bit enables Amazon ECS and Amazon EKS customers to collect, process, and route container logs to destinations including Amazon CloudWatch Logs, Amazon Data Firehose, Amazon Kinesis Data Streams, and Amazon S3 without changing application code. AWS for Fluent Bit 3.0.0 upgrades the Fluent Bit version to 4.1.1, and upgrades the base image to Amazon Linux 2023. These updates deliver access to the latest Fluent Bit features, significant performance improvements, and enhanced security. New features include native OpenTelemetry (OTel) support for ingesting and forwarding OTLP logs, metrics, and traces with AWS SigV4 authentication. Performance improvements include faster JSON parsing, processing more logs per vCPU with lower latency. Security enhancements include TLS min version and cipher controls, which enforce your TLS policy on outputs from AWS for Fluent Bit for stronger protocol posture.&lt;br&gt; &lt;br&gt; You can use AWS for Fluent Bit 3.0.0 on both ECS and EKS. On ECS, update the FireLens log-router container image in your task definition to the 3.0.0 tag from the Amazon ECR Public Gallery. On EKS, upgrade by either updating the Helm release or setting the DaemonSet image to the 3.0.0 version.&lt;br&gt; &lt;br&gt; The &lt;a href=\"https://docs.aws.amazon.com/AmazonECS/latest/developerguide/firelens-using-fluentbit.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;AWS for Fluent Bit image&lt;/a&gt; is available in the &lt;a href=\"https://gallery.ecr.aws/aws-observability/aws-for-fluent-bit\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;Amazon ECR Public Gallery&lt;/a&gt; and in the Amazon ECR repository. You can also find it on &lt;a href=\"https://github.com/aws/aws-for-fluent-bit\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;GitHub&lt;/a&gt; for source code and additional guidance.&lt;/p&gt; \n&lt;p&gt;&amp;nbsp;&lt;/p&gt; \n&lt;p&gt;&lt;i&gt;10/29/2025 - This post has been updated to accurately reflect the Fluent Bit version at launch.&lt;br&gt; 11/02/2026 - This post has been updated to clarify the scope of OpenTelemetry support.&lt;/i&gt;&lt;/p&gt; \n&lt;p&gt;&amp;nbsp;&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2025/10/aws-fluent-bit-3-0-0-based-4-1-1",
-      "publishedAt": "2026-11-02T08:00:00.000Z",
-      "updatedAt": "2026-11-02T08:00:00.000Z",
-      "categories": [
-        "Amazon Eks",
-        "Containers",
-        "Amazon Ecs",
-        "AWS Govcloud Us"
-      ],
-      "services": [
-        "ECS",
-        "EKS"
-      ],
-      "tags": [
-        "amazon eks",
-        "containers",
-        "amazon ecs",
-        "aws govcloud us",
-        "ecs",
-        "eks"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "e310b3298634a096",
-      "title": "Announcing an updated text detection model for Amazon Textract",
-      "description": "Amazon Textract now provides an updated text detection model that improves accuracy, expands language support, and enhances multilingual table extraction. The updated model applies to the DetectDocumentText and AnalyzeDocument APIs and requires no changes to your Amazon Textract API requests or response schema. Your applications are served by the updated model automatically, so you can continue calling Amazon Textract exactly as before. The updated model expands language coverage to more than 40 languages, including Albanian, Arabic, Basque, Belarusian, Bosnian, Bulgarian, Chinese (Simplified ",
-      "descriptionHtml": "&lt;p&gt;Amazon Textract now provides an updated text detection model that improves accuracy, expands language support, and enhances multilingual table extraction. The updated model applies to the DetectDocumentText and AnalyzeDocument APIs and requires no changes to your Amazon Textract API requests or response schema. Your applications are served by the updated model automatically, so you can continue calling Amazon Textract exactly as before.&lt;/p&gt;\n&lt;p&gt;The updated model expands language coverage to more than 40 languages, including Albanian, Arabic, Basque, Belarusian, Bosnian, Bulgarian, Chinese (Simplified and Traditional), Croatian, Czech, Danish, Dutch, English, Estonian, Finnish, French, German, Hebrew, Hindi, Hungarian, Icelandic, Italian, Japanese, Korean, Latvian, Lithuanian, Luxembourgish, Norwegian, Polish, Portuguese, Romanian, Russian, Serbian Cyrillic, Serbian Latin, Slovak, Slovenian, Spanish, Swedish, Turkish, Turkmen, and Ukrainian, enabling reliable processing of previously unsupported scripts. Accuracy improvements include enhanced long-word recognition and handwriting detection. Additionally, multilingual table extraction is more robust on merged cells, skewed or rotated tables, and partial or corrupted tables. These improvements help you accurately process invoices, forms, identity documents, and other multilingual or complex documents, including those with tables, at scale.&lt;/p&gt;\n&lt;p&gt;The updated Amazon Textract model is available in all AWS Regions where Amazon Textract is available. To learn more, see the &lt;a href=\"https://aws.amazon.com/textract/\"&gt;Amazon Textract product page&lt;/a&gt; and the &lt;a href=\"https://docs.aws.amazon.com/textract/\"&gt;Amazon Textract Developer Guide&lt;/a&gt;.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/textract-text-detection-model/",
-      "publishedAt": "2026-11-02T08:00:00.000Z",
-      "updatedAt": "2026-11-02T08:00:00.000Z",
-      "categories": [
-        "Amazon Textract"
-      ],
-      "services": [
-        "Textract"
-      ],
-      "tags": [
-        "amazon textract",
-        "textract"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "6c4568784723aa0e",
-      "title": "Amazon CloudFront now supports self-service increases in AWS Service Quotas",
-      "description": "Amazon CloudFront now supports AWS Service Quotas, so you can view, monitor, and request increases for 28 CloudFront quotas from the Service Quotas console or API. Until now, increasing a quota on resources such as distributions, cache policies, origins, or alternate domain names meant opening a support case and waiting for manual review. If you have AWS Business Support or higher, requests for limit increases within published thresholds are now approved automatically. For example, you can raise your distribution quota from 500 to 1,000, or the number of alternate domain names per distribution",
-      "descriptionHtml": "&lt;p&gt;Amazon CloudFront now supports AWS Service Quotas, so you can view, monitor, and request increases for 28 CloudFront quotas from the Service Quotas console or API.&lt;/p&gt; \n&lt;p&gt;Until now, increasing a quota on resources such as distributions, cache policies, origins, or alternate domain names meant opening a support case and waiting for manual review. If you have AWS Business Support or higher, requests for limit increases within published thresholds are now approved automatically. For example, you can raise your distribution quota from 500 to 1,000, or the number of alternate domain names per distribution from 100 to 500, without opening a support case. Some quotas also publish usage metrics to Amazon CloudWatch every 5 minutes, so you can set alarms and request an increase before you reach a limit..&lt;/p&gt; \n&lt;p&gt;This feature is available in all AWS Regions where Amazon CloudFront is supported.&lt;/p&gt; \n&lt;p&gt;To get started, visit &lt;a href=\"https://console.aws.amazon.com/servicequotas/home#!/services/cloudfront/quotas\"&gt;the Service Quotas console&lt;/a&gt; to view and request increases for your CloudFront quotas. To learn more, see &lt;a href=\"https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/cloudfront-limits.html\"&gt;Amazon CloudFront quotas&lt;/a&gt; in the Amazon CloudFront Developer Guide.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/cloudfront-self-service-quotas/",
-      "publishedAt": "2026-11-02T08:00:00.000Z",
-      "updatedAt": "2026-11-02T08:00:00.000Z",
-      "categories": [
-        "Amazon Cloudfront",
-        "Management And Governance"
-      ],
-      "services": [
-        "CloudFront"
-      ],
-      "tags": [
-        "amazon cloudfront",
-        "management and governance",
-        "cloudfront"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "36667cc5a7503bab",
-      "title": "AWS Compute Optimizer now supports additional Amazon EC2 instance types in the AWS GovCloud (US) Regions",
-      "description": "AWS Compute Optimizer now provides rightsizing recommendations for 389 additional Amazon Elastic Compute Cloud (Amazon EC2) instance types in AWS GovCloud (US-West) and 276 in AWS GovCloud (US-East) Regions. Customers running regulated and government workloads can find the same cost and performance opportunities on current-generation instance types without manual analysis. Compute Optimizer has expanded support to include the latest generation families in every workload category. The additions include Compute Optimized (C7i, C7i-flex, C8g, C8gn), General Purpose (M7i, M7i-flex, M8g, M8gd, M8i,",
-      "descriptionHtml": "&lt;p&gt;AWS Compute Optimizer now provides rightsizing recommendations for 389 additional Amazon Elastic Compute Cloud (Amazon EC2) instance types in AWS GovCloud (US-West) and 276 in AWS GovCloud (US-East) Regions. Customers running regulated and government workloads can find the same cost and performance opportunities on current-generation instance types without manual analysis.&lt;/p&gt; \n&lt;p&gt;Compute Optimizer has expanded support to include the latest generation families in every workload category. The additions include Compute Optimized (C7i, C7i-flex, C8g, C8gn), General Purpose (M7i, M7i-flex, M8g, M8gd, M8i, M8i-flex), Memory Optimized (R7i, R8g, R8gd, R8i, R8i-flex), Memory Intensive (X2iedn, X8i), and Storage Optimized (I7i, I7ie, I8g, I8ge) instance types. With this expansion, Compute Optimizer supports 724 instance types across 102 families in AWS GovCloud (US-West) and 542 instance types across 69 families in AWS GovCloud (US-East), in both EC2 instance and EC2 Auto Scaling group recommendations.&lt;/p&gt; \n&lt;p&gt;This expanded coverage is available today at no additional cost in the AWS GovCloud (US-West) and AWS GovCloud (US-East) Regions. You can start using Compute Optimizer through the AWS Management Console, AWS CLI, or AWS SDK. To learn more, see the &lt;a href=\"https://aws.amazon.com/compute-optimizer/\"&gt;AWS Compute Optimizer product page&lt;/a&gt; and &lt;a href=\"https://docs.aws.amazon.com/govcloud-us/latest/UserGuide/govcloud-compute-optimizer.html\"&gt;AWS Compute Optimizer in the AWS GovCloud (US) User Guide&lt;/a&gt;.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/10/aws-compute-optimizer-amazon-ec2/",
-      "publishedAt": "2026-10-30T22:50:00.000Z",
-      "updatedAt": "2026-10-30T22:50:00.000Z",
-      "categories": [
-        "AWS Compute Optimizer",
-        "Cost Management"
-      ],
-      "services": [
-        "EC2"
-      ],
-      "tags": [
-        "aws compute optimizer",
-        "cost management",
-        "ec2"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "ddc752643fc015b8",
-      "title": "Amazon Bedrock expands API support and introduces Cross-Region Inferencing for OpenAI models in AWS GovCloud (US)",
-      "description": "Amazon Bedrock now supports the OpenAI GPT-5.6 models (Terra and Luna) on the bedrock-runtime endpoint, with support for the Responses, Converse, and Chat Completions APIs in AWS GovCloud (US). It also adds support for Cross-Region Inference, allowing customers to use Cross-Region Inference within AWS GovCloud (US) regions to access higher throughput and increased redundancy. Cross-Region Inference automatically routes inference requests across both AWS GovCloud (US) Regions to give you higher throughput, without you needing to manage capacity across multiple Regions. Cross-Region Inference wi",
-      "descriptionHtml": "&lt;p&gt;Amazon Bedrock now supports the OpenAI GPT-5.6 models (Terra and Luna) on the bedrock-runtime endpoint, with support for the Responses, Converse, and Chat Completions APIs in AWS GovCloud (US). It also adds support for Cross-Region Inference, allowing customers to use Cross-Region Inference within AWS GovCloud (US) regions to access higher throughput and increased redundancy.&amp;nbsp;&amp;nbsp;&lt;/p&gt; \n&lt;p&gt;Cross-Region Inference automatically routes inference requests across both AWS GovCloud (US) Regions to give you higher throughput, without you needing to manage capacity across multiple Regions. Cross-Region Inference within AWS GovCloud (US) routes requests across both regions so you can scale while maintaining US data sovereignty, giving you the broadest access to Bedrock capacity and the highest throughput during demand spikes. This launch also expands API support; you can use OpenAI GPT models with the Responses API, Chat Completions API, and the Converse API on the bedrock-runtime endpoint. Because these native OpenAI APIs now run on bedrock-runtime, the models work with the same account-level controls you already use for other models on Bedrock: usage appears in Bedrock model invocation logging (deliverable to Amazon S3 or Amazon CloudWatch Logs) and in Amazon CloudWatch metrics covering invocation counts, token counts, latency, throttles, and errors, and it is itemized in AWS Cost Explorer and the AWS Cost and Usage Report so you can attribute spend by model.&lt;/p&gt; \n&lt;p&gt;Cross-Region Inference for OpenAI models is available in all AWS Regions where OpenAI models on Amazon Bedrock are offered. To get started, review the model cards for GPT-5.6 (Terra and Luna) in the &lt;a href=\"https://docs.aws.amazon.com/bedrock/\"&gt;Amazon Bedrock User Guide.&lt;/a&gt;&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/10/bedrock-openai-runtime-govcloud/",
-      "publishedAt": "2026-10-30T20:43:00.000Z",
-      "updatedAt": "2026-10-30T20:43:00.000Z",
-      "categories": [
-        "AWS Govcloud Us",
-        "Amazon Bedrock"
-      ],
-      "services": [
-        "Bedrock"
-      ],
-      "tags": [
-        "aws govcloud us",
-        "amazon bedrock",
-        "bedrock"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "c82e903baa3d40fa",
-      "title": "Web Search now available on Kiro in AWS GovCloud (US)",
-      "description": "Kiro web search gives the agent real-time access to current information on the internet, so its answers draw on up-to-date search results and page content. The agent uses web search automatically when a question involves recent changes or topics beyond the model's training data. Answers that use web results include citations. Kiro enterprise administrators can turn off web search and web fetch for their organization from the Kiro console under Settings. Teams can also remove web tools from individual custom agents, or block them with capability-based permission rules. For more details, visit t",
-      "descriptionHtml": "&lt;p&gt;Kiro web search gives the agent real-time access to current information on the internet, so its answers draw on up-to-date search results and page content. The agent uses web search automatically when a question involves recent changes or topics beyond the model's training data. Answers that use web results include citations.&lt;/p&gt; \n&lt;p&gt;Kiro enterprise administrators can turn off web search and web fetch for their organization from the Kiro console under Settings. Teams can also remove web tools from individual custom agents, or block them with capability-based permission rules.&lt;/p&gt; \n&lt;p&gt;For more details, visit the&amp;nbsp;&lt;a href=\"https://docs.aws.amazon.com/govcloud-us/latest/UserGuide/govcloud-kiro.html\"&gt;AWS GovCloud (US) documentation&lt;/a&gt;, the &lt;a href=\"https://kiro.dev/docs/enterprise/monitor-and-track/\"&gt;monitoring and tracking guide&lt;/a&gt;, or contact your AWS account team. To learn more about Kiro, visit the &lt;a href=\"https://kiro.dev/\"&gt;Kiro product page&lt;/a&gt;.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/10/kiro-web-search-aws-govcloud-us/",
-      "publishedAt": "2026-10-30T19:40:00.000Z",
-      "updatedAt": "2026-10-30T19:40:00.000Z",
-      "categories": [
-        "AWS Govcloud Us"
-      ],
-      "services": [],
-      "tags": [
-        "aws govcloud us"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "dddbb2a157e0733f",
-      "title": "Amazon Connect Customer automatically saves in-progress emails as drafts",
-      "description": "Amazon Connect Customer automatically saves in-progress emails as drafts, helping agents resume work without losing progress when connectivity is interrupted or when their browser is accidentally closed or refreshed. When agents return, their drafts are restored with the message body, recipients, subject line, and attachment references intact. Customers can also access saved draft data in their Amazon S3 buckets to build integrations with other applications.",
-      "descriptionHtml": "&lt;p&gt;Amazon Connect Customer automatically saves in-progress emails as drafts, helping agents resume work without losing progress when connectivity is interrupted or when their browser is accidentally closed or refreshed. When agents return, their drafts are restored with the message body, recipients, subject line, and attachment references intact. Customers can also access saved draft data in their Amazon S3 buckets to build integrations with other applications.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/10/amazon-connect-email-draft-save/",
-      "publishedAt": "2026-10-30T19:30:00.000Z",
-      "updatedAt": "2026-10-30T19:30:00.000Z",
-      "categories": [
-        "Contact Center",
-        "Amazon Connect"
-      ],
-      "services": [
-        "Connect"
-      ],
-      "tags": [
-        "contact center",
-        "amazon connect",
-        "connect"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "68c37105a25991b7",
-      "title": "Daybreak Red from OpenAI now available to eligible customers on Amazon Bedrock in AWS GovCloud (US-East)",
-      "description": "Security teams need powerful tools to find vulnerabilities, test exploits, and build defenses. Daybreak Red from OpenAI is now available to eligible customers on Amazon Bedrock in AWS GovCloud (US-East), bringing advanced AI to this work. Part of OpenAI’s Daybreak cyber defense initiative, Daybreak Red: GPT-5.6 Cyber is built for authorized vulnerability research, exploit reproduction, and mitigation development. It gives verified defenders more room to investigate complex security problems, with fewer refusals for this work and stronger identity verification, monitoring, and access controls. ",
-      "descriptionHtml": "&lt;p&gt;Security teams need powerful tools to find vulnerabilities, test exploits, and build defenses. Daybreak Red from OpenAI is now available to eligible customers on Amazon Bedrock in AWS GovCloud (US-East), bringing advanced AI to this work.&lt;/p&gt; \n&lt;p&gt;&amp;nbsp;&lt;/p&gt; \n&lt;p&gt;Part of OpenAI’s Daybreak cyber defense initiative, Daybreak Red: GPT-5.6 Cyber is built for authorized vulnerability research, exploit reproduction, and mitigation development. It gives verified defenders more room to investigate complex security problems, with fewer refusals for this work and stronger identity verification, monitoring, and access controls.&lt;/p&gt; \n&lt;p&gt;Daybreak Red runs on Bedrock’s next-generation inference engine, with zero-operator access enforced at the chip. Your inference data is not used to train models, and you do not need to share your Daybreak Red data with OpenAI.&lt;/p&gt; \n&lt;p&gt;&amp;nbsp;&lt;/p&gt; \n&lt;p&gt;The model is available in US East (Ohio) and AWS GovCloud (US-East). Access to the model requires &lt;a href=\"https://openai.com/form/enterprise-trusted-access-for-cyber/\"&gt;enrollment in Daybreak access&lt;/a&gt; from OpenAI.&amp;nbsp;To get started, contact OpenAI or your AWS account team about Daybreak eligibility. Once approved, work with your AWS account team to enable access.&amp;nbsp;Learn more in the &lt;a href=\"https://aws.amazon.com/blogs/machine-learning/accelerate-cyber-defense-with-openai-and-aws-daybreak-red-daybreak-blue-now-available-to-eligible-customers-on-amazon-bedrock/\"&gt;blog&lt;/a&gt;.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/10/openai-daybreak-red-govcloud-east/",
-      "publishedAt": "2026-10-30T18:20:00.000Z",
-      "updatedAt": "2026-10-30T18:20:00.000Z",
-      "categories": [
-        "Amazon Bedrock",
-        "AWS Govcloud Us"
-      ],
-      "services": [
-        "Bedrock"
-      ],
-      "tags": [
-        "amazon bedrock",
-        "aws govcloud us",
-        "bedrock"
       ],
       "isNew": false
     }
