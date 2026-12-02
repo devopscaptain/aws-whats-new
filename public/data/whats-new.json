@@ -1,7 +1,260 @@
 {
-  "lastUpdated": "2026-12-02T13:46:13.877Z",
+  "lastUpdated": "2026-12-02T19:30:21.361Z",
   "itemCount": 500,
   "items": [
+    {
+      "id": "d4f2624e8a254391",
+      "title": "AWS Ops Agent code change risk analysis is now generally available",
+      "description": "AWS Ops Agent (formerly DevOps Agent) code change risk analysis is now generally available. It reviews code changes for production risks before they are deployed, using the code dependencies and application topology that AWS Ops Agent learns from your connected repositories and environments. You can request an analysis through custom agents, chat, or webhooks, or turn on automatic pull request analysis for your developers' code repositories. Code change risk analysis uses production intelligence to check whether a code change will break your observability metrics and alarms. It also checks whe",
+      "descriptionHtml": "&lt;p&gt;AWS Ops Agent (formerly DevOps Agent) code change risk analysis is now generally available. It reviews code changes for production risks before they are deployed, using the code dependencies and application topology that AWS Ops Agent learns from your connected repositories and environments. You can request an analysis through custom agents, chat, or webhooks, or turn on automatic pull request analysis for your developers' code repositories.&lt;/p&gt; \n&lt;p&gt;Code change risk analysis uses production intelligence to check whether a code change will break your observability metrics and alarms. It also checks whether AWS Identity and Access Management (IAM) or resource policies in your production environments will stop the code change from working as expected, and whether data flows will fail in a target production environment.&lt;/p&gt; \n&lt;p&gt;You can now set review depth for each branch in a repository. Static code analysis delivers faster, more cost-efficient reviews. Verification testing provides deeper validation, confirming findings for more accurate results. For example, reviews requested by a coding agent can run static analysis, while merges to the main branch run verification testing. You configure branch settings in the .aws-code-review.yaml file, and you can choose review depth in chat or through MCP. Verification testing environments support customer managed keys in AWS Key Management Service (AWS KMS).&lt;/p&gt; \n&lt;p&gt;For &lt;a href=\"https://aws.amazon.com/about-aws/whats-new/2026/06/aws-devops-agent-release-management/\"&gt;preview&lt;/a&gt; customers, release readiness review is now code change risk analysis. Release testing will no longer be available as of December 2, 2026.&lt;/p&gt; \n&lt;p&gt;Code change risk analysis is available in all commercial &lt;a href=\"https://docs.aws.amazon.com/devopsagent/latest/userguide/about-aws-devops-agent-supported-regions.html\"&gt;AWS Regions&lt;/a&gt; where AWS Ops Agent is available. It is available at no additional cost through February 2, 2027.&amp;nbsp;After that, static analysis and verification testing will be billed as separate line items at different rates. To learn more, visit the &lt;a href=\"https://aws.amazon.com/devops-agent/pricing/\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;pricing page&lt;/a&gt; and the &lt;a href=\"https://docs.aws.amazon.com/devopsagent/latest/userguide/working-with-devops-agent-code-change-risk-analysis-index.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;User Guide&lt;/a&gt;. To get started, connect your code repositories in your Agent Space.&lt;/p&gt; \n&lt;p&gt;&amp;nbsp;&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ops-agent-code-change-analysis/",
+      "publishedAt": "2026-12-02T16:00:00.000Z",
+      "updatedAt": "2026-12-02T16:00:00.000Z",
+      "categories": [],
+      "services": [],
+      "tags": [],
+      "isNew": true
+    },
+    {
+      "id": "3f9b7eede4827f5a",
+      "title": "Announcing database branching for Amazon Aurora PostgreSQL (Preview)",
+      "description": "Today, AWS announces the preview of database branching for Amazon Aurora PostgreSQL, letting developers and AI coding agents safely test database changes against production data before shipping them. With branching, every developer, agent, and pull request can get its own isolated branch of the production database to run and validate migrations in parallel, without coordinating access to a shared staging environment or queuing behind one another. As AI agents increase the pace of application and database schema changes, branching helps you keep database testing moving at the pace of applicatio",
+      "descriptionHtml": "&lt;p&gt;Today, AWS announces the preview of database branching for Amazon Aurora PostgreSQL, letting developers and AI coding agents safely test database changes against production data before shipping them. With branching, every developer, agent, and pull request can get its own isolated branch of the production database to run and validate migrations in parallel, without coordinating access to a shared staging environment or queuing behind one another. As AI agents increase the pace of application and database schema changes, branching helps you keep database testing moving at the pace of application development.&lt;/p&gt; \n&lt;p&gt;Each branch runs on its own serverless compute that scales to zero and uses copy-on-write storage, so changes made during testing do not affect production data. There is no additional charge for branching, and you pay only for the serverless compute your branches consume and the data changed within the branch, billed at existing Aurora serverless rates. Aurora manages each branch's infrastructure and deletes branches when their time-to-live expires, and branches inherit the parent cluster's encryption, IAM controls, database users and roles, and dynamic data masking policies, so sensitive data stays protected.&lt;/p&gt; \n&lt;p&gt;Database branching is available in preview for Aurora PostgreSQL versions 17 and higher in the following AWS Regions: US East (Ohio), Europe (Frankfurt), and Asia Pacific (Mumbai). Developers and AI coding agents can create and manage branches through the AWS Management Console, AWS CLI, SDKs, and the AWS MCP Server. To learn more, visit &lt;a href=\"https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/aurora-branching.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;Aurora User Guide.&amp;nbsp;&lt;/a&gt;&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/",
+      "publishedAt": "2026-12-02T16:00:00.000Z",
+      "updatedAt": "2026-12-02T16:00:00.000Z",
+      "categories": [
+        "Amazon Aurora"
+      ],
+      "services": [
+        "Aurora"
+      ],
+      "tags": [
+        "amazon aurora",
+        "aurora"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "21b66169580c08f8",
+      "title": "Simplify your network operations with AWS Ops Agent for networking, now available in preview",
+      "description": "Today, AWS announces the preview of AWS Ops Agent for networking, an AWS networking specialist in AWS Ops Agent that helps you troubleshoot connectivity, strengthen network security, and improve network resiliency across all your accounts and Regions. It quickly gives you accurate, verified answers to networking questions, at the scale of your entire network, so they can resolve issues faster and prevent future ones. Until now, AWS Ops Agent answered networking questions by gathering resource configuration by making individual AWS API calls, and correlating with AWS CloudTrail changes, metrics",
+      "descriptionHtml": "&lt;p&gt;Today, AWS announces the preview of AWS Ops Agent for networking, an AWS networking specialist in AWS Ops Agent that helps you troubleshoot connectivity, strengthen network security, and improve network resiliency across all your accounts and Regions. It quickly gives you accurate, verified answers to networking questions, at the scale of your entire network, so they can resolve issues faster and prevent future ones.&lt;/p&gt; \n&lt;p&gt;Until now, AWS Ops Agent answered networking questions by gathering resource configuration by making individual AWS API calls, and correlating with AWS CloudTrail changes, metrics, and logs. With the networking specialist, AWS Ops Agent improves the accuracy, efficiency, and confidence of its reasoning. It does so by applying AWS networking runbooks and best practices learned from real AWS networking incidents, builds a topology of your network ahead of time to answer faster across thousands of Amazon Virtual Private Clouds (Amazon VPCs) across accounts and Regions, and uses automated reasoning to verify paths rather than infer them.&lt;/p&gt; \n&lt;p&gt;You can ask questions such as:&lt;/p&gt; \n&lt;ul&gt; \n &lt;li&gt;\"Why did payments slow down after the routing change?\" The specialist uses networking runbooks to find that a firewall had expired idle connections, so requests retried, a cause a route check would miss.&lt;/li&gt; \n&lt;/ul&gt; \n&lt;ul&gt; \n &lt;li&gt;\"Can any of my AWS WAF WebACLs be bypassed?\" The specialist analyzes your network to raise findings for firewall configurations that don't meet AWS best practices and prioritizes them based on Internet reachability.&lt;/li&gt; \n&lt;/ul&gt; \n&lt;ul&gt; \n &lt;li&gt;\"Is my development VPC isolated from my production VPC?\" Automated reasoning checks every path between them and shows where isolation breaks or confirms that it holds, so the answer is verified.&lt;/li&gt; \n&lt;/ul&gt; \n&lt;p&gt;AWS Ops Agent for networking is available in preview at no charge in select &lt;a href=\"https://docs.aws.amazon.com/network-manager/latest/ops-agent-networking/ops-agent-networking-supported-regions.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;AWS Regions&lt;/a&gt;. To get started, add the Networking specialist to your Agent Space in the AWS Ops Agent&amp;nbsp;&lt;a href=\"https://signin.aws.amazon.com/signin?redirect_uri=https%3A%2F%2Fus-east-1.console.aws.amazon.com%2Faidevops%2Fhome%3Fca-oauth-flow-id%3D268c%26hashArgs%3D%2523%26isauthcode%3Dtrue%26oauthStart%3D1795985193125%26region%3Dus-east-1%26state%3DhashArgsFromTB_us-east-1_3bca8e074496e75e&amp;amp;client_id=arn%3Aaws%3Asignin%3A%3A%3Aconsole%2Fcloudsmith&amp;amp;forceMobileApp=0&amp;amp;oauth_region=us-east-1&amp;amp;code_challenge=3psxCYjhuJh9xbg6TUbnDrLV39m7Vs7uSMWnNtE-nJ0&amp;amp;code_challenge_method=SHA-256\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;console&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-AWS-ops-agent-for-networking-preview/",
+      "publishedAt": "2026-12-02T12:00:00.000Z",
+      "updatedAt": "2026-12-02T12:00:00.000Z",
+      "categories": [
+        "Amazon Vpc",
+        "Networking"
+      ],
+      "services": [
+        "VPC"
+      ],
+      "tags": [
+        "amazon vpc",
+        "networking",
+        "vpc"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "b89e9c125c1cabf8",
+      "title": "AWS Ops Agent for FinOps (Preview. Formerly known as AWS FinOps Agent) now works across your AWS Organization",
+      "description": "AWS Ops Agent for FinOps (preview) investigates cost anomalies, answers cost questions and runs recurring cost reports for FinOps and finance teams. You can now set up one agent for your whole AWS Organization from your management account or a delegated administrator account. It gets read-only access to cost and usage data across your member accounts, plus Amazon CloudWatch metrics and AWS CloudTrail activity for investigations. The agent can also answer questions in natural language from your AWS Cost and Usage Report data, at line-item detail such as cost by resource or by tag; turn it on wh",
+      "descriptionHtml": "&lt;p&gt;AWS Ops Agent for FinOps (preview) investigates cost anomalies, answers cost questions and runs recurring cost reports for FinOps and finance teams.&lt;/p&gt; \n&lt;p&gt;You can now set up one agent for your whole AWS Organization from your management account or a delegated administrator account. It gets read-only access to cost and usage data across your member accounts, plus Amazon CloudWatch metrics and AWS CloudTrail activity for investigations. The agent can also answer questions in natural language from your AWS Cost and Usage Report data, at line-item detail such as cost by resource or by tag; turn it on when you create an agent space, or in the settings of an existing one. New skills include Savings Plans recommendations and Savings Plans purchase analysis.&lt;/p&gt; \n&lt;p&gt;Teams using AWS Ops Agent can connect their agent space to an AWS Ops Agent for FinOps agent space and ask cost questions in chat. Engineers working through an incident or a deployment can check the cost of the services they run without switching tools. Answers follow the connected agent space’s permissions. Existing agent spaces, automations and reports keep working as they do today.&amp;nbsp;&lt;/p&gt; \n&lt;p&gt;AWS Ops Agent for FinOps is available in preview in US East (N. Virginia). To get started, visit the Ops Agent for FinOps &lt;a href=\"https://aws.amazon.com/finops-agent/\"&gt;site&lt;/a&gt; or &lt;a href=\"https://docs.aws.amazon.com/finops-agent/\"&gt;documentation&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-finops/",
+      "publishedAt": "2026-12-02T08:24:00.000Z",
+      "updatedAt": "2026-12-02T08:24:00.000Z",
+      "categories": [
+        "Cost Management"
+      ],
+      "services": [],
+      "tags": [
+        "cost management"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "40f6a6f76757ae61",
+      "title": "AWS Ops Agent integrates with Well-Architected optimization",
+      "description": "AWS Ops Agent (formerly DevOps Agent) integrates with Well-Architected optimization, a service provided by AWS Support, to provide recommendations across cost, security, resilience, and performance. It prioritizes recommendations based on your business goals, impact, and effort, and provides ready-to-use AWS Systems Manager (SSM) runbooks to automate supported fixes. You can also upload AWS CloudFormation, Terraform, or AWS Cloud Development Kit (AWS CDK) files to get specific infrastructure as code recommendations. A guided setup simplifies onboarding across your AWS Organization, and you can",
+      "descriptionHtml": "&lt;p&gt;AWS Ops Agent (formerly DevOps Agent) integrates with Well-Architected optimization, a service provided by AWS Support, to provide recommendations across cost, security, resilience, and performance.&lt;/p&gt; \n&lt;p&gt;It prioritizes recommendations based on your business goals, impact, and effort, and provides ready-to-use AWS Systems Manager (SSM) runbooks to automate supported fixes. You can also upload AWS CloudFormation, Terraform, or AWS Cloud Development Kit (AWS CDK) files to get specific infrastructure as code recommendations. A guided setup simplifies onboarding across your AWS Organization, and you can refresh assessments on demand or on a schedule.&amp;nbsp;&lt;/p&gt; \n&lt;p&gt;Share Well-Architected optimization profiles with the teams who act on findings and provide additional context about your applications and workload priorities to get recommendations tailored to how your applications work and what they need most. Export reports to track the impact of your recommendations and share results with leadership.&lt;/p&gt; \n&lt;p&gt;For the list of AWS Regions where AWS Ops Agent is available, see the &lt;a href=\"https://docs.aws.amazon.com/devopsagent/latest/userguide/about-aws-devops-agent-supported-regions.html?refid=77f1fbea-4ad5-4c1d-b16e-e5634ca5086e\"&gt;supported Regions table&lt;/a&gt;. Well-Architected optimization is included at no additional cost with Business+, Enterprise and Unified Operations support plans.&lt;/p&gt; \n&lt;p&gt;Get started &lt;a href=\"https://us-east-1.console.aws.amazon.com/wellarchitected/home?region=us-east-1#/\"&gt;here&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/well-architected-optimization/",
+      "publishedAt": "2026-12-02T08:00:00.000Z",
+      "updatedAt": "2026-12-02T08:00:00.000Z",
+      "categories": [
+        "Aiml",
+        "AWS Support",
+        "AWS Organizations",
+        "AWS Systems Manager"
+      ],
+      "services": [
+        "Organizations"
+      ],
+      "tags": [
+        "aiml",
+        "aws support",
+        "aws organizations",
+        "aws systems manager",
+        "organizations"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "e5162c4f0831bd64",
+      "title": "AWS Ops Agent  adds constellations for cross-team incident response",
+      "description": "AWS Ops Agent (formerly known as AWS DevOps Agent) now supports constellations for cross-team incident management. With constellations, AWS Ops Agent coordinates investigations across your teams and applications. It learns relationships between team-specific Agent Spaces and brings the right team's Agent Spaces into cross-team incident investigations. Each team configures and manages their own agent's skills, memories, capabilities, and permissions. When incidents span multiple teams and applications, response can break down into repeated escalations and lost context at handoffs. Constellation",
+      "descriptionHtml": "&lt;p&gt;AWS Ops Agent (formerly known as AWS DevOps Agent) now supports constellations for cross-team incident management. With constellations, AWS Ops Agent coordinates investigations across your teams and applications. It learns relationships between team-specific Agent Spaces and brings the right team's Agent Spaces into cross-team incident investigations. Each team configures and manages their own agent's skills, memories, capabilities, and permissions.&lt;/p&gt; \n&lt;p&gt;When incidents span multiple teams and applications, response can break down into repeated escalations and lost context at handoffs. Constellations help you avoid this. A lead Agent Space acts as incident commander and autonomously engages member Agent Spaces to investigate the resources they own. Findings are shared in real time, so your teams can work from shared context from the start and get to root cause faster.&amp;nbsp;&lt;/p&gt; \n&lt;p&gt;See the latest AWS Ops Agent features on the &lt;a href=\"https://docs.aws.amazon.com/devopsagent/latest/userguide/whats-new.html\" style=\"background-color: rgb(255,255,255);\"&gt;release history&lt;/a&gt; page. For the list of AWS Regions where AWS Ops Agent is available, see the &lt;a href=\"https://docs.aws.amazon.com/devopsagent/latest/userguide/about-aws-devops-agent-supported-regions.html\"&gt;supported Regions table&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-constellations/",
+      "publishedAt": "2026-12-02T08:00:00.000Z",
+      "updatedAt": "2026-12-02T08:00:00.000Z",
+      "categories": [
+        "Management And Governance"
+      ],
+      "services": [],
+      "tags": [
+        "management and governance"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "fcbcbb02cf832b16",
+      "title": "Announcing database cluster groups for Amazon Aurora MySQL (Preview)",
+      "description": "Today, AWS announces the preview of database cluster groups for Amazon Aurora MySQL, a new capability to manage multiple database clusters as a group, simplifying operations and scaling while preserving the flexibility and control of independent database clusters. With database cluster group, you can coordinate operations across related database clusters, including rolling minor version upgrades, maintenance, monitoring, and backups that restore them to a consistent point in time, making it easier to keep your database clusters up to date. As demand changes, you can add database clusters to in",
+      "descriptionHtml": "&lt;p&gt;Today, AWS announces the preview of database cluster groups for Amazon Aurora MySQL, a new capability to manage multiple database clusters as a group, simplifying operations and scaling while preserving the flexibility and control of independent database clusters. With database cluster group, you can coordinate operations across related database clusters, including rolling minor version upgrades, maintenance, monitoring, and backups that restore them to a consistent point in time, making it easier to keep your database clusters up to date. As demand changes, you can add database clusters to increase capacity or consolidate database clusters to reduce costs.&lt;/p&gt; \n&lt;p&gt;For applications that partition data across database clusters, database cluster groups provide a serverless routing layer with a single routing endpoint that directs each query to the database holding the data, reducing custom routing logic. The routing layer supports schema-based, hash, modulo, prefix and column function-based routing to support your existing partitioning strategy. With managed data movement, you can move tables or databases between clusters to balance demand while the source cluster continues serving traffic, and applications using the routing endpoint access the data in its new location without changing how existing applications work. You continue to access, configure, and tune each database using familiar open source tools and existing application connections.&lt;/p&gt; \n&lt;p&gt;Database cluster groups are available in preview for Aurora MySQL 8.4 in these &lt;a href=\"https://aws.amazon.com/about-aws/global-infrastructure/regional-product-services/\"&gt;&lt;u&gt;AWS Regions&lt;/u&gt;&lt;/a&gt;: US East (N. Virginia), US East (Ohio), US West (Oregon), Asia Pacific (Mumbai), Asia Pacific (Tokyo), Asia Pacific (Malaysia), Asia Pacific (Thailand), Europe (Ireland), and Europe (Spain). There is no additional charge for database cluster groups during preview, and enrolled database clusters continue to be billed at standard Aurora rates.&lt;/p&gt; \n&lt;p&gt;To learn more, see &lt;a href=\"https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups.html\"&gt;database cluster groups for Aurora&lt;/a&gt;. Get started with database cluster groups using the Amazon &lt;a href=\"https://console.aws.amazon.com/rds/\"&gt;RDS console&lt;/a&gt;, AWS CLI, or AWS SDK.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-database-cluster-groups-amazon-aurora-mysql-preview/",
+      "publishedAt": "2026-12-02T08:00:00.000Z",
+      "updatedAt": "2026-12-02T08:00:00.000Z",
+      "categories": [
+        "Databases",
+        "Amazon Rds",
+        "Amazon Aurora"
+      ],
+      "services": [
+        "RDS",
+        "Aurora"
+      ],
+      "tags": [
+        "databases",
+        "amazon rds",
+        "amazon aurora",
+        "rds",
+        "aurora"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "ebc6e90cb4c423cf",
+      "title": "AWS Ops Agent adds expertise for networking, AI, FinOps, and architecture",
+      "description": "AWS Ops Agent (formerly AWS DevOps Agent) now goes deeper into networking, AI workload operations, FinOps, and Well-Architected optimization. It applies this expertise across chat, investigations, and improvements, without separate tools or setup. For networking (preview), AWS Ops Agent uses automated reasoning to troubleshoot connectivity issues across your accounts and Regions, finds missing or misconfigured firewalls, and recommends ways to improve network resiliency and close monitoring gaps. Available in US East (N. Virginia, Ohio), US West (Oregon), Europe (Frankfurt, Ireland, Stockholm)",
+      "descriptionHtml": "&lt;p&gt;AWS Ops Agent (formerly AWS DevOps Agent) now goes deeper into networking, AI workload operations, FinOps, and Well-Architected optimization. It applies this expertise across chat, investigations, and improvements, without separate tools or setup.&lt;/p&gt; \n&lt;p&gt;For networking (preview), AWS Ops Agent uses automated reasoning to troubleshoot connectivity issues across your accounts and Regions, finds missing or misconfigured firewalls, and recommends ways to improve network resiliency and close monitoring gaps. Available in US East (N. Virginia, Ohio), US West (Oregon), Europe (Frankfurt, Ireland, Stockholm), and Asia Pacific (Mumbai, Singapore, Sydney, Tokyo).&lt;/p&gt; \n&lt;p&gt;For AI workload operations, AWS Ops Agent uses skills drawn from over 30,000 real-world support cases to troubleshoot and improve your Amazon Bedrock, Amazon Bedrock AgentCore, and Amazon SageMaker deployments. It checks configuration, permissions, token spend, guardrails, and retrieval quality, and can generate an operational readiness report that ranks gaps by impact.&lt;/p&gt; \n&lt;p&gt;For FinOps (preview), AWS Ops Agent answers your cost questions, surfaces rightsizing, idle resource, and Savings Plans recommendations, and investigates cost anomalies. You can set it up once for your entire AWS Organization. Available in US East (N. Virginia).&lt;/p&gt; \n&lt;p&gt;For architecture, AWS Ops Agent integrates with Well-Architected optimization to assess your infrastructure and IaC templates against AWS best practices and prioritize fixes by business goals, impact, and effort. Available in all commercial Regions.&lt;/p&gt; \n&lt;p&gt;To get started, turn on these capabilities in your Agent Space, or download the AI workload operations skills from the &lt;a href=\"https://aws.github.io/tools-for-devops-agent/\"&gt;AWS Ops Agent Tools repository.&lt;/a&gt; See all the latest AWS Ops Agent features on the&amp;nbsp;&lt;a href=\"https://docs.aws.amazon.com/devopsagent/latest/userguide/whats-new.html\"&gt;release history&lt;/a&gt;&amp;nbsp;page.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-adds-domain-expertise/",
+      "publishedAt": "2026-12-02T08:00:00.000Z",
+      "updatedAt": "2026-12-02T08:00:00.000Z",
+      "categories": [
+        "Artificial Intelligence"
+      ],
+      "services": [],
+      "tags": [
+        "artificial intelligence"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "00247f85dc7930ca",
+      "title": "AWS Ops Agent adds directed mitigation plans to speed up incident response",
+      "description": "AWS Ops Agent (formerly AWS DevOps Agent) now guides you through executing the mitigation plan so you can move from root cause to resolution faster while staying in control. Finding the root cause is only part of incident response. You still need to act on it safely. With directed mitigation plans, you define which actions AWS Ops Agent can take and approve actions before they run. AWS Ops Agent checks that each action is safe to apply before it runs, confirms afterward that the issue is resolved, and shows each step as it happens. You reduce time to mitigation without giving up oversight. See",
+      "descriptionHtml": "&lt;p&gt;AWS Ops Agent (formerly AWS DevOps Agent) now guides you through executing the mitigation plan so you can move from root cause to resolution faster while staying in control.&lt;/p&gt; \n&lt;p&gt;Finding the root cause is only part of incident response. You still need to act on it safely. With directed mitigation plans, you define which actions AWS Ops Agent can take and approve actions before they run. AWS Ops Agent checks that each action is safe to apply before it runs, confirms afterward that the issue is resolved, and shows each step as it happens. You reduce time to mitigation without giving up oversight.&lt;/p&gt; \n&lt;p&gt;See all the latest AWS Ops Agent features on the &lt;a href=\"https://docs.aws.amazon.com/devopsagent/latest/userguide/whats-new.html\"&gt;release history&lt;/a&gt; page. For the list of AWS Regions where AWS Ops Agent is available, see the &lt;a href=\"https://docs.aws.amazon.com/devopsagent/latest/userguide/about-aws-devops-agent-supported-regions.html\"&gt;supported Regions table&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-directed-mitigation-plans/",
+      "publishedAt": "2026-12-02T08:00:00.000Z",
+      "updatedAt": "2026-12-02T08:00:00.000Z",
+      "categories": [],
+      "services": [],
+      "tags": [],
+      "isNew": true
+    },
+    {
+      "id": "adca6fdcd49f449b",
+      "title": "Announcing data groups to simplify multi-tenancy in Amazon Aurora (Preview)",
+      "description": "Today, AWS announces the preview of data groups for Amazon Aurora PostgreSQL, giving multi-tenant application developers control over individual tenants' data within a shared Aurora cluster. Data groups make multi-tenant architectures easier to manage and more cost-efficient to run on shared clusters. Each tenant, represented as a data group, can now be encrypted with its own AWS KMS key, restored from a backup independently, and moved between clusters within seconds, with no application changes. Traditionally, developers building multi-tenant applications had to choose between a dedicated dat",
+      "descriptionHtml": "&lt;p&gt;Today, AWS announces the preview of data groups for Amazon Aurora PostgreSQL, giving multi-tenant application developers control over individual tenants' data within a shared Aurora cluster. Data groups make multi-tenant architectures easier to manage and more cost-efficient to run on shared clusters. Each tenant, represented as a data group, can now be encrypted with its own AWS KMS key, restored from a backup independently, and moved between clusters within seconds, with no application changes.&lt;/p&gt; \n&lt;p&gt;Traditionally, developers building multi-tenant applications had to choose between a dedicated database cluster per tenant for individual control, which raises cost and operational burden, or a shared cluster that lowers cost but gives up per-tenant flexibility. With data groups, you no longer have to choose up front. Each tenant is managed independently within a shared cluster, so you keep per-tenant control while sharing infrastructure. &amp;nbsp;As needs evolve, you can move a tenant to a different cluster in seconds regardless of data size, enabling you to give a fast-growing tenant its own dedicated cluster, consolidate underutilized clusters as workloads shrink, or rebalance tenants to resolve noisy-neighbor contention, without building custom tooling. You can also restore a single data group on its own, for instance to recover from human error, without restoring the entire cluster.&lt;/p&gt; \n&lt;p&gt;You can use data groups with Amazon Aurora PostgreSQL version 19 beta 4 in the Amazon RDS Database Preview environment in the US East (Ohio) Region through the Amazon RDS console, AWS CLI, and Amazon RDS API. To learn more, see the &lt;a href=\"https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/aurora-data-groups.html\"&gt;user guide&lt;/a&gt;.&amp;nbsp;&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-data-groups/",
+      "publishedAt": "2026-12-02T08:00:00.000Z",
+      "updatedAt": "2026-12-02T08:00:00.000Z",
+      "categories": [
+        "Amazon Rds",
+        "Amazon Aurora",
+        "Databases"
+      ],
+      "services": [
+        "RDS",
+        "Aurora"
+      ],
+      "tags": [
+        "amazon rds",
+        "amazon aurora",
+        "databases",
+        "rds",
+        "aurora"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "a18f759065428380",
+      "title": "Aurora PostgreSQL now supports integration with Amazon S3 Tables (Preview)",
+      "description": "Amazon Aurora PostgreSQL integration with Amazon S3 Tables is now available in preview. The integration is fully managed and continuously replicates operational data from Aurora PostgreSQL into S3 Tables as Apache Iceberg tables within minutes. You simply select an Aurora PostgreSQL cluster, a target S3 Tables bucket, and the tables to replicate, and Aurora handles the rest, with no pipelines to build or maintain. With this integration, you and your AI agents can analyze operational data within minutes of a change, alongside the rest of the data in your data lake. For example, you can run dash",
+      "descriptionHtml": "&lt;p&gt;Amazon Aurora PostgreSQL integration with Amazon S3 Tables is now available in preview. The integration is fully managed and continuously replicates operational data from Aurora PostgreSQL into S3 Tables as Apache Iceberg tables within minutes. You simply select an Aurora PostgreSQL cluster, a target S3 Tables bucket, and the tables to replicate, and Aurora handles the rest, with no pipelines to build or maintain.&lt;/p&gt; \n&lt;p&gt;With this integration, you and your AI agents can analyze operational data within minutes of a change, alongside the rest of the data in your data lake. For example, you can run dashboards and reports on data that is minutes old. You define the replication scope at the database, schema, or table level, and apply column-level filters at the source to exclude sensitive data such as personally identifiable information (PII). After the initial sync, Aurora automatically replicates inserts, updates, deletes, and schema changes from your source tables to Amazon S3 Tables. You can then query the replicated tables with Amazon Athena, Amazon EMR, or other Iceberg-compatible engines.&amp;nbsp;&lt;/p&gt; \n&lt;p&gt;This integration is available in preview for Aurora PostgreSQL versions 16.4 and higher, 17.4 and higher, and 18.3 and higher, in all AWS commercial Regions where both services are available.&lt;/p&gt; \n&lt;p&gt;You can configure an integration through the Amazon RDS console, AWS CLI, AWS SDK, or AWS CloudFormation on provisioned and Aurora Serverless clusters. To learn more, see the Aurora Integrations &lt;a href=\"https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/s3tables-integration.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;documentation&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-s3-tables-preview/",
+      "publishedAt": "2026-12-02T08:00:00.000Z",
+      "updatedAt": "2026-12-02T08:00:00.000Z",
+      "categories": [
+        "Amazon S3",
+        "Amazon Aurora",
+        "Databases",
+        "Amazon Rds"
+      ],
+      "services": [
+        "S3",
+        "RDS",
+        "Aurora"
+      ],
+      "tags": [
+        "amazon s3",
+        "amazon aurora",
+        "databases",
+        "amazon rds",
+        "s3",
+        "rds",
+        "aurora"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "107b94422231bb5c",
+      "title": "AWS AI Factories now bring Anthropic and OpenAI models to customers’ own data centers",
+      "description": "AWS AI Factories now offer Anthropic Claude and OpenAI models through Amazon Bedrock, with inference running in customers’ own data centers. AWS AI Factories provide dedicated, fully managed AI infrastructure and AWS services in customers’ data centers. With this launch, customers can use Claude and OpenAI models for workloads with strict security, regulatory, and data sovereignty requirements. Each AWS AI Factory combines AI accelerators, high-performance networking, compute, storage, and a broad set of AWS services. Using familiar Amazon Bedrock APIs, customers can build advanced reasoning, ",
+      "descriptionHtml": "&lt;p&gt;AWS AI Factories now offer Anthropic Claude and OpenAI models through Amazon Bedrock, with inference running in customers’ own data centers. AWS AI Factories provide dedicated, fully managed AI infrastructure and AWS services in customers’ data centers. With this launch, customers can use Claude and OpenAI models for workloads with strict security, regulatory, and data sovereignty requirements.&lt;/p&gt; \n&lt;p&gt;Each AWS AI Factory combines AI accelerators, high-performance networking, compute, storage, and a broad set of AWS services. Using familiar Amazon Bedrock APIs, customers can build advanced reasoning, agentic, coding, and enterprise AI applications while keeping inference in customers’ data centers. The AWS Nitro System provides zero operator access for AWS Trainium and NVIDIA GPUs, enforcing restrictions designed to prevent anyone, including AWS operators and model providers, from accessing sensitive customer data.&lt;/p&gt; \n&lt;p&gt;Claude and OpenAI models are available in AWS AI Factories, with model availability varying by geography. To learn more, visit the &lt;a href=\"https://aws.amazon.com/about-aws/global-infrastructure/ai-factories\"&gt;AWS AI Factories product page&lt;/a&gt;, &lt;a href=\"https://aws.amazon.com/about-aws/global-infrastructure/ai-factories/faqs/\"&gt;FAQs&lt;/a&gt;, and the &lt;a href=\"https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents\"&gt;Anthropic&lt;/a&gt; and&amp;nbsp; &lt;a href=\"https://www.aboutamazon.com/news/aws/aws-openai-partnership-enterprise-ai\"&gt;OpenAI&lt;/a&gt; and blog posts.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/",
+      "publishedAt": "2026-12-02T08:00:00.000Z",
+      "updatedAt": "2026-12-02T08:00:00.000Z",
+      "categories": [
+        "AWS Outposts",
+        "Artificial Intelligence",
+        "Amazon Bedrock"
+      ],
+      "services": [
+        "Outposts",
+        "Bedrock"
+      ],
+      "tags": [
+        "aws outposts",
+        "artificial intelligence",
+        "amazon bedrock",
+        "outposts",
+        "bedrock"
+      ],
+      "isNew": true
+    },
     {
       "id": "00751151b81548ee",
       "title": "Amazon Bedrock AgentCore harness now supports Amazon Ergo",
@@ -795,7 +1048,7 @@
       "id": "00ab1a3cb9a52ab2",
       "title": "Amazon EBS announces Adaptive Volumes that charge for the storage you use, not the volume size you provision",
       "description": "Amazon EBS announces Adaptive Volumes, the only cloud block storage that charges for the data stored on each volume, not the size you provision. Now you can size an Adaptive Volume for future growth without paying for unused storage and spend less time resizing volumes and moving data to lower-cost storage. When you migrate from on-premises you can keep your existing volume sizes without paying for unused storage. Adaptive Volumes are available for both the General Purpose and Provisioned IOPS volume types. EBS General Purpose Adaptive (gp3a) volumes are suited for large, long-running workload",
-      "descriptionHtml": "&lt;p&gt;Amazon EBS announces Adaptive Volumes, the only cloud block storage that charges for the data stored on each volume, not the size you provision. Now you can size an Adaptive Volume for future growth without paying for unused storage and spend less time resizing volumes and moving data to lower-cost storage. When you migrate from on-premises you can keep your existing volume sizes without paying for unused storage. Adaptive Volumes are available for both the General Purpose and Provisioned IOPS volume types. EBS General Purpose Adaptive (gp3a) volumes are suited for large, long-running workloads such as single-instance databases, and reduce storage costs by up to 50% compared with gp3 for volumes over 250 GB. EBS Provisioned IOPS Adaptive (io2a) volumes are built for I/O-intensive, mission-critical applications, and reduce costs by up to 25% compared with io2. Both deliver the same performance and durability as gp3 and io2.&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt; \n&lt;p&gt;Adaptive Volumes separate storage from performance, so you pay only for the data you store and the performance your application needs. You provision and pay for performance independently, and unlike gp3, gp3a does not include baseline IOPS and throughput. Storage is priced at the same per-GB rates as gp3 and io2, and a storage price up to 28% lower applies automatically once the data stored on a volume grows past 500 GB. Adaptive Volumes have TRIM enabled by default, so your storage costs go down when your application deletes data. You can track used storage with the VolumeConsumedBytes Amazon CloudWatch metric.&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt; \n&lt;p&gt;When choosing the right volumes for your workloads, use the following guidance. For Provisioned IOPS workloads, use io2a in place of io2, because io2a delivers the same durability and performance while lowering your storage costs. For general purpose workloads with a volume that has more than 250 GB of unused space, use gp3a to lower your costs. For volumes smaller than 250 GB, such as boot volumes, you should use gp3. AWS Compute Optimizer analyzes your workloads and identifies the ones that will cost less on gp3a. You can use Elastic Volumes to change existing gp3 volumes to gp3a and io2 volumes to io2a without downtime.&lt;/p&gt; \n&lt;p&gt;EBS Adaptive Volumes is available in the majority of AWS regions. For the full list of supported regions, visit the &lt;a href=\"https://builder.aws.com/build/capabilities\"&gt;AWS Capabilities tool in Builder Center&lt;/a&gt; or see the &lt;a href=\"https://docs.aws.amazon.com/ebs/latest/userguide/ebs-volume-types.html\"&gt;user guide&lt;/a&gt;. To learn more, read the &lt;a href=\"https://aws.amazon.com/ebs/adaptive-volumes/\"&gt;EBS Adaptive Volumes product page&lt;/a&gt;, &lt;a href=\"https://docs.aws.amazon.com/ebs/latest/userguide/ebs-volume-types.html\"&gt;documentation&lt;/a&gt;, and the &lt;a href=\"https://aws.amazon.com/ebs/pricing/\"&gt;Amazon EBS pricing page&lt;/a&gt;.&lt;/p&gt;",
+      "descriptionHtml": "&lt;p&gt;Amazon EBS announces Adaptive Volumes, the only cloud block storage that charges for the data stored on each volume, not the size you provision. Now you can size an Adaptive Volume for future growth without paying for unused storage and spend less time resizing volumes and moving data to lower-cost storage. When you migrate from on-premises you can keep your existing volume sizes without paying for unused storage. Adaptive Volumes are available for both the General Purpose and Provisioned IOPS volume types. EBS General Purpose Adaptive (gp3a) volumes are suited for large, long-running workloads such as single-instance databases, and reduce storage costs by up to 50% compared with gp3 for volumes over 250 GB. EBS Provisioned IOPS Adaptive (io2a) volumes are built for I/O-intensive, mission-critical applications, and reduce costs by up to 25% compared with io2. Both deliver the same performance and durability as gp3 and io2.&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt; \n&lt;p&gt;Adaptive Volumes separate storage from performance, so you pay only for the data you store and the performance your application needs. You provision and pay for performance independently, and unlike gp3, gp3a does not include baseline IOPS and throughput. Storage is priced at the same per-GB rates as gp3 and io2, and a storage price up to 28% lower applies automatically once the data stored on a volume grows past 500 GB. Adaptive Volumes have TRIM enabled by default, so your storage costs go down when your application deletes data. You can track used storage with the VolumeConsumedBytes Amazon CloudWatch metric.&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt; \n&lt;p&gt;When choosing the right volumes for your workloads, use the following guidance. For Provisioned IOPS workloads, use io2a in place of io2, because io2a delivers the same durability and performance while lowering your storage costs. For general purpose workloads with a volume that has more than 250 GB of unused space, use gp3a to lower your costs. For volumes smaller than 250 GB, such as boot volumes, you should use gp3. AWS Compute Optimizer analyzes your workloads and identifies the ones that will cost less on gp3a. You can use Elastic Volumes to change existing gp3 volumes to gp3a and io2 volumes to io2a without downtime.&lt;/p&gt; \n&lt;p&gt;EBS Adaptive Volumes is available in the majority of AWS regions. For the full list of supported regions, see the &lt;a href=\"https://docs.aws.amazon.com/ebs/latest/userguide/ebs-volume-types.html\"&gt;user guide&lt;/a&gt;. To learn more, read the &lt;a href=\"https://aws.amazon.com/ebs/adaptive-volumes/\"&gt;EBS Adaptive Volumes product page&lt;/a&gt;, &lt;a href=\"https://docs.aws.amazon.com/ebs/latest/userguide/ebs-volume-types.html\"&gt;documentation&lt;/a&gt;, and the &lt;a href=\"https://aws.amazon.com/ebs/pricing/\"&gt;Amazon EBS pricing page&lt;/a&gt;.&lt;/p&gt;",
       "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-adaptive-volumes",
       "publishedAt": "2026-11-30T17:01:00.000Z",
       "updatedAt": "2026-11-30T17:01:00.000Z",
@@ -812,7 +1065,7 @@
       "id": "30d2a99e37687f94",
       "title": "Amazon EBS now supports multi-Availability Zone volumes",
       "description": "Amazon EBS now supports multi-Availability Zone volumes for increased resilience within a Region. EBS has always replicated your data within a single-Availability Zone (AZ) and now with multi-AZ volumes your data is synchronously written across two independent Availability Zones, increasing availability and durability. For gp3 and io2, your data stays available through planned application downtime and unexpected events without you having to build and manage your own cross-AZ replication. You can now keep the data for your business-critical workloads in sync across two AZs. With multi-AZ volume",
-      "descriptionHtml": "&lt;p&gt;Amazon EBS now supports multi-Availability Zone volumes for increased resilience within a Region. EBS has always replicated your data within a single-Availability Zone (AZ) and now with multi-AZ volumes your data is synchronously written across two independent Availability Zones, increasing availability and durability. For gp3 and io2, your data stays available through planned application downtime and unexpected events without you having to build and manage your own cross-AZ replication.&lt;/p&gt; \n&lt;p&gt;You can now keep the data for your business-critical workloads in sync across two AZs. With multi-AZ volumes, you choose a standby AZ and EBS synchronously replicates your data to it. You keep using the EBS APIs you already know, and you initiate failover with a single API call when you are ready. You now have a recovery point objective of zero and 10-nines (99.99999999%) of durability for io2 volumes and 6-nines (99.9999%) of durability for gp3.&lt;/p&gt; \n&lt;p&gt;EBS multi-AZ volumes are available in the majority of AWS regions. For the full list of supported regions, visit the &lt;a href=\"https://builder.aws.com/build/capabilities\"&gt;AWS Capabilities tool in Builder Center&lt;/a&gt;&amp;nbsp;or see the &lt;a href=\"https://docs.aws.amazon.com/ebs/latest/userguide/ebs-multi-az-volumes.html\"&gt;user guide&lt;/a&gt;. To learn more, visit the &lt;a href=\"https://aws.amazon.com/ebs/multi-az\"&gt;product page&lt;/a&gt;, &lt;a href=\"https://aws.amazon.com/ebs/pricing/\"&gt;pricing page&lt;/a&gt;, and &lt;a href=\"https://docs.aws.amazon.com/ebs/latest/userguide/ebs-multi-az-volumes.html\"&gt;documentation&lt;/a&gt;.&lt;/p&gt;",
+      "descriptionHtml": "&lt;p&gt;Amazon EBS now supports multi-Availability Zone volumes for increased resilience within a Region. EBS has always replicated your data within a single-Availability Zone (AZ) and now with multi-AZ volumes your data is synchronously written across two independent Availability Zones, increasing availability and durability. For gp3 and io2, your data stays available through planned application downtime and unexpected events without you having to build and manage your own cross-AZ replication.&lt;/p&gt; \n&lt;p&gt;You can now keep the data for your business-critical workloads in sync across two AZs. With multi-AZ volumes, you choose a standby AZ and EBS synchronously replicates your data to it. You keep using the EBS APIs you already know, and you initiate failover with a single API call when you are ready. You now have a recovery point objective of zero and 10-nines (99.99999999%) of durability for io2 volumes and 6-nines (99.9999%) of durability for gp3.&lt;/p&gt; \n&lt;p&gt;EBS multi-AZ volumes are available in the majority of AWS regions. For the full list of supported regions, see the &lt;a href=\"https://docs.aws.amazon.com/ebs/latest/userguide/ebs-multi-az-volumes.html\"&gt;user guide&lt;/a&gt;. To learn more, visit the &lt;a href=\"https://aws.amazon.com/ebs/multi-az\"&gt;product page&lt;/a&gt;, &lt;a href=\"https://aws.amazon.com/ebs/pricing/\"&gt;pricing page&lt;/a&gt;, and &lt;a href=\"https://docs.aws.amazon.com/ebs/latest/userguide/ebs-multi-az-volumes.html\"&gt;documentation&lt;/a&gt;.&lt;/p&gt;",
       "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-multi-az-volumes",
       "publishedAt": "2026-11-30T16:45:00.000Z",
       "updatedAt": "2026-11-30T16:45:00.000Z",
@@ -879,22 +1132,22 @@
       "id": "68c219b5c14d00c1",
       "title": "Amazon EBS adds TRIM support for all volume types to reduce snapshot storage costs",
       "description": "Amazon EBS adds TRIM support for all volume types, so deleted data on your volume is no longer included in your new snapshots, which lowers your snapshot storage costs. Applications that regularly write and delete data, such as databases that compact pages or drop temporary tables, benefit the most. TRIM is an industry-standard way for operating systems to tell storage which blocks no longer hold data. After you turn on TRIM for a volume and your operating system sends TRIM requests, Amazon EBS leaves those blocks out of the snapshots you take from then on. Existing snapshots do not change, an",
-      "descriptionHtml": "&lt;p&gt;Amazon EBS adds TRIM support for all volume types, so deleted data on your volume is no longer included in your new snapshots, which lowers your snapshot storage costs. Applications that regularly write and delete data, such as databases that compact pages or drop temporary tables, benefit the most.&amp;nbsp;&lt;/p&gt; \n&lt;p&gt;TRIM is an industry-standard way for operating systems to tell storage which blocks no longer hold data. After you turn on TRIM for a volume and your operating system sends TRIM requests, Amazon EBS leaves those blocks out of the snapshots you take from then on. Existing snapshots do not change, and your savings depend on how often you delete data and take snapshots.&lt;/p&gt; \n&lt;p&gt;For the new &lt;a href=\"https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-adaptive-volumes/\"&gt;Amazon EBS Adaptive Volumes&lt;/a&gt; (gp3a and io2a), TRIM also lowers your volume costs, because Adaptive Volumes charge for the storage your data uses. For all other EBS volumes, TRIM lowers your snapshot costs, and your volume bill continues to be based on provisioned size.&lt;/p&gt; \n&lt;p&gt;TRIM is enabled by default for Adaptive Volumes and disabled by default on all other volume types. You can turn TRIM on or off when you create or modify a volume with the Amazon EBS APIs. On an existing volume, the change takes effect after you detach and reattach the volume. Support for TRIM configuration in Amazon EC2 APIs for launching instances and creating images will be available soon.&lt;/p&gt; \n&lt;p&gt;TRIM is supported for all EBS volume types attached to instances built on the AWS Nitro System and is availabily in the majority of AWS regions. For the full list of supported regions, visit the &lt;a href=\"https://builder.aws.com/build/capabilities\"&gt;AWS Capabilities tool in Builder Center&lt;/a&gt; or see the &lt;a href=\"https://docs.aws.amazon.com/ebs/latest/userguide/ebs-volume-types.html\"&gt;user guide&lt;/a&gt;.&amp;nbsp;To learn more, read the &lt;a href=\"https://docs.aws.amazon.com/ebs/latest/userguide/ebs-trim.html\"&gt;Amazon EBS documentation&lt;/a&gt;.&lt;/p&gt;",
+      "descriptionHtml": "&lt;p&gt;Amazon EBS adds TRIM support for all volume types, so deleted data on your volume is no longer included in your new snapshots, which lowers your snapshot storage costs. Applications that regularly write and delete data, such as databases that compact pages or drop temporary tables, benefit the most.&amp;nbsp;&lt;/p&gt; \n&lt;p&gt;TRIM is an industry-standard way for operating systems to tell storage which blocks no longer hold data. After you turn on TRIM for a volume and your operating system sends TRIM requests, Amazon EBS leaves those blocks out of the snapshots you take from then on. Existing snapshots do not change, and your savings depend on how often you delete data and take snapshots.&lt;/p&gt; \n&lt;p&gt;For the new &lt;a href=\"https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-adaptive-volumes/\"&gt;Amazon EBS Adaptive Volumes&lt;/a&gt; (gp3a and io2a), TRIM also lowers your volume costs, because Adaptive Volumes charge for the storage your data uses. For all other EBS volumes, TRIM lowers your snapshot costs, and your volume bill continues to be based on provisioned size.&lt;/p&gt; \n&lt;p&gt;TRIM is enabled by default for Adaptive Volumes and disabled by default on all other volume types. You can turn TRIM on or off when you create or modify a volume with the Amazon EBS APIs. On an existing volume, the change takes effect after you detach and reattach the volume. Support for TRIM configuration in Amazon EC2 APIs for launching instances and creating images will be available soon.&lt;/p&gt; \n&lt;p&gt;TRIM is supported for all EBS volume types attached to instances built on the AWS Nitro System and is availability in the majority of AWS regions. For the full list of supported regions, see the &lt;a href=\"https://docs.aws.amazon.com/ebs/latest/userguide/ebs-volume-types.html\"&gt;user guide&lt;/a&gt;.&amp;nbsp;To learn more, read the &lt;a href=\"https://docs.aws.amazon.com/ebs/latest/userguide/ebs-trim.html\"&gt;Amazon EBS documentation&lt;/a&gt;.&lt;/p&gt;",
       "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-trim-command-all-volume-types/",
       "publishedAt": "2026-11-30T08:00:00.000Z",
       "updatedAt": "2026-11-30T08:00:00.000Z",
       "categories": [
         "Storage",
-        "Amazon Elastic Block Store",
-        "Lower Cost"
+        "Lower Cost",
+        "Amazon Elastic Block Store"
       ],
       "services": [
         "EBS"
       ],
       "tags": [
         "storage",
-        "amazon elastic block store",
         "lower cost",
+        "amazon elastic block store",
         "ebs"
       ],
       "isNew": true
@@ -10705,288 +10958,6 @@
         "analytics",
         "amazon mwaa",
         "mwaa"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "49bfc3e203d7b866",
-      "title": "Introducing an open-source UI for graph analytics over data lakes with Amazon Neptune Analytics",
-      "description": "Today, AWS is introducing an open-source solution with a local web UI that helps customers turn data lake records into graphs for analysis with Amazon Neptune Analytics. By projecting selected records and relationships, customers can investigate connections across tables and run graph algorithms without building their own ETL pipelines. For example, a customer could project accounts and transactions into a graph to explore how accounts are connected or identify communities that may warrant investigation. Doing this today often means writing queries to prepare node and relationship data, creati",
-      "descriptionHtml": "&lt;p&gt;Today, AWS is introducing an open-source solution with a local web UI that helps customers turn data lake records into graphs for analysis with Amazon Neptune Analytics. By projecting selected records and relationships, customers can investigate connections across tables and run graph algorithms without building their own ETL pipelines.&lt;/p&gt; \n&lt;p&gt;For example, a customer could project accounts and transactions into a graph to explore how accounts are connected or identify communities that may warrant investigation. Doing this today often means writing queries to prepare node and relationship data, creating a Neptune Analytics graph, and managing the import. Customers may also need to build a selective projection so they do not load an entire dataset for a narrower question.&lt;/p&gt; \n&lt;p&gt;The new UI brings those steps into single workflow. To run graph analytics over iceberg tables, customers select an Athena catalog and database, define a property graph using SQL/PGQ, and preview rows before import. The solution runs the projection queries through Athena, stages the selected data in Amazon S3, and imports it into Neptune Analytics. The UI helps customers manage the resulting graph. They can open the loaded graph in Graph Explorer to query and visualize relationships. &lt;a href=\"https://github.com/awslabs/nx-neptune\"&gt;&lt;b&gt;[1]&lt;/b&gt;&lt;/a&gt;&lt;/p&gt; \n&lt;p&gt;The UI runs locally and it is available in all regions where Amazon Neptune Analytics is available. To get started, see the &lt;a href=\"https://github.com/awslabs/nx-neptune/blob/main/proxy/README.md\"&gt;&lt;b&gt;setup instructions&lt;/b&gt;&lt;/a&gt;.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-graphover-datalakes-generally-available",
-      "publishedAt": "2026-11-09T17:00:00.000Z",
-      "updatedAt": "2026-11-09T17:00:00.000Z",
-      "categories": [
-        "Artificial Intelligence",
-        "Databases",
-        "Analytics",
-        "Amazon Neptune"
-      ],
-      "services": [
-        "Neptune"
-      ],
-      "tags": [
-        "artificial intelligence",
-        "databases",
-        "analytics",
-        "amazon neptune",
-        "neptune"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "418eeb70a29cce34",
-      "title": "Amazon DocumentDB Serverless now provides up to 35% higher throughput",
-      "description": "Amazon DocumentDB Serverless now provides up to 35% higher throughput with the launch of platform version 4. Platform versions represent improvements in performance, scaling capabilities, or features, and are automatically managed at the cluster level. All new serverless clusters launch on the latest platform version available in your AWS Region. You can upgrade existing clusters on platform version 3 to platform version 4 by applying the serverless-platform-version-update pending maintenance action. This gives you control over when to apply the update, either immediately or during your next s",
-      "descriptionHtml": "&lt;p&gt;Amazon DocumentDB Serverless now provides up to 35% higher throughput with the launch of platform version 4. Platform versions represent improvements in performance, scaling capabilities, or features, and are automatically managed at the cluster level.&lt;/p&gt; \n&lt;p&gt;All new serverless clusters launch on the latest platform version available in your AWS Region. You can upgrade existing clusters on platform version 3 to platform version 4 by applying the serverless-platform-version-update pending maintenance action. This gives you control over when to apply the update, either immediately or during your next scheduled maintenance window. After you upgrade to a newer platform version, you can't downgrade to a previous version.&lt;a href=\"https://docs.aws.amazon.com/documentdb/latest/devguide/docdb-serverless-how-it-works.html#docdb-serverless-scaling-capacity\"&gt;&lt;/a&gt;&lt;a href=\"https://docs.aws.amazon.com/documentdb/latest/devguide/docdb-serverless-how-it-works.html#docdb-serverless-scaling-capacity\"&gt;&lt;/a&gt;&lt;/p&gt; \n&lt;p&gt;You can view the platform version of a cluster in the AWS Management Console or through the ServerlessV2PlatformVersion field of the DescribeDBClusters API. For more information, see &lt;a href=\"https://docs.aws.amazon.com/documentdb/latest/devguide/docdb-serverless-how-it-works.html#docdb-serverless-scaling-capacity\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;Amazon DocumentDB serverless scaling capacity&lt;/a&gt; and &lt;a href=\"https://docs.aws.amazon.com/documentdb/latest/devguide/docdb-serverless-managing.html#docdb-serverless-platform-version\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;Checking and upgrading the platform version of a serverless cluster&lt;/a&gt;.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/documentdb-serverless-platform-version-4/",
-      "publishedAt": "2026-11-09T16:00:00.000Z",
-      "updatedAt": "2026-11-09T16:00:00.000Z",
-      "categories": [
-        "Amazon Documentdb",
-        "Databases"
-      ],
-      "services": [
-        "DocumentDB"
-      ],
-      "tags": [
-        "amazon documentdb",
-        "databases",
-        "documentdb"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "eed4836e7cfb5ee4",
-      "title": "Amazon Athena introduces system tables for observability, auditing, and usage analytics",
-      "description": "Amazon Athena now offers system tables which automatically capture your usage data and make it available for observability, usage analysis, and audit use cases. When you enable system tables, usage data is available within minutes of query completion across your workgroups and stored as service-managed, read-only Iceberg tables on Amazon S3 Tables with configurable retention. You can query it directly with Athena, while AWS manages the tables for you, including schema definition, partitioning, compaction, and snapshot maintenance, removing all operational burden. Athena provides usage data thr",
-      "descriptionHtml": "&lt;p&gt;&lt;a href=\"https://aws.amazon.com/athena/\"&gt;Amazon Athena&lt;/a&gt; now offers system tables which automatically capture your usage data and make it available for observability, usage analysis, and audit use cases. When you enable system tables, usage data is available within minutes of query completion across your workgroups and stored as service-managed, read-only Iceberg tables on &lt;a href=\"https://aws.amazon.com/s3/features/tables/\"&gt;Amazon S3 Tables&lt;/a&gt; with configurable retention. You can query it directly with Athena, while AWS manages the tables for you, including schema definition, partitioning, compaction, and snapshot maintenance, removing all operational burden.&lt;/p&gt; \n&lt;p&gt;Athena provides usage data through APIs like GetQueryExecution, CloudWatch metrics, and CloudTrail logs. With this launch, usage data is also available as iceberg tables that you can search, filter, aggregate, and join directly without building or maintaining custom pipelines. Platform teams can query the query_executions table to build cost allocation dashboards that show data scanned by workgroup, by user, or by table using simple SQL statements, and without custom ETL. Additionally, the &lt;a href=\"https://github.com/aws/agent-toolkit-for-aws/tree/main/skills/specialized-skills/system-table-skills\"&gt;AWS Agent Toolkit&lt;/a&gt; provides skills for querying system tables to surface usage patterns and optimization recommendations. Because the data is stored in the open Apache Iceberg format, you can also query it with &lt;a href=\"https://duckdb.org/\"&gt;DuckDB&lt;/a&gt;, &lt;a href=\"https://aws.amazon.com/pm/redshift/?trk=de3518c5-eb66-4ef5-ab94-ec69c34b86df&amp;amp;sc_channel=ps&amp;amp;ef_id=CjwKCAjws_DTBhB_EiwAXZknGRt-CfJCeVl3UL127isQ9p0q7arv1kekRNZF_pd22P4m8ReyZkhvahoCNwYQAvD_BwE&amp;amp;gads_camp=23522747487&amp;amp;gads_ag=196433734207&amp;amp;gads_ad=795876995213&amp;amp;gads_kw=amazon%20redshift&amp;amp;gads_matchtype=e&amp;amp;gads_network=g&amp;amp;gads_device=c&amp;amp;gads_geo=1027744&amp;amp;gad_campaignid=23522747487&amp;amp;gbraid=0AAAAADjHtp9cwZBKiv30JXu5qrPDkKSyb&amp;amp;gclid=CjwKCAjws_DTBhB_EiwAXZknGRt-CfJCeVl3UL127isQ9p0q7arv1kekRNZF_pd22P4m8ReyZkhvahoCNwYQAvD_BwE\"&gt;Amazon Redshift,&lt;/a&gt; &lt;a href=\"https://aws.amazon.com/emr/\"&gt;Amazon EMR&lt;/a&gt; or any other Iceberg-compatible engine.&lt;/p&gt; \n&lt;p&gt;Athena system tables are available in all AWS Regions where Athena and Amazon S3 Tables are available. To get started, enable system tables from the Athena console or API. To learn more, visit the Amazon Athena &lt;a href=\"https://docs.aws.amazon.com/athena/latest/ug/athena-system-tables.html\"&gt;documentation &lt;/a&gt;or the &amp;nbsp;&lt;a href=\"https://aws.amazon.com/blogs/big-data/amazon-athena-introduces-system-tables-for-query-execution-observability/\" style=\"background-color: rgb(255,255,255);\"&gt;blog&lt;/a&gt;.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/athena-system-tables/",
-      "publishedAt": "2026-11-09T16:00:00.000Z",
-      "updatedAt": "2026-11-09T16:00:00.000Z",
-      "categories": [
-        "Analytics",
-        "Ease Of Use",
-        "Amazon Athena",
-        "Security And Compliance"
-      ],
-      "services": [
-        "Athena"
-      ],
-      "tags": [
-        "analytics",
-        "ease of use",
-        "amazon athena",
-        "security and compliance",
-        "athena"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "a816e2f39785f302",
-      "title": "Claude Fable 5.2 is now available on AWS",
-      "description": "Claude Fable 5.2 is now available on AWS and brings Anthropic's most capable generally available model for technical work to all customers. Fable 5.2 sets a new standard on the hardest projects in coding, math, and science, and Anthropic recommends it for fields like software engineering, scientific research, and finance, where judgment, iteration, and accuracy are critical. Claude Mythos 5.2, the same underlying model as Claude Fable 5.2 with its full cyber and bio capabilities retained for cybersecurity and biology research, is available through Anthropic’s verification programs. Claude Fabl",
-      "descriptionHtml": "&lt;p&gt;Claude Fable 5.2 is now available on AWS and brings Anthropic's most capable generally available model for technical work&amp;nbsp;to all customers. Fable 5.2 sets a new standard on the hardest projects in coding, math, and science, and Anthropic recommends it for fields like software engineering, scientific research, and finance, where judgment, iteration, and accuracy are critical. Claude Mythos 5.2, the same underlying model as Claude Fable 5.2 with its full cyber and bio capabilities retained for cybersecurity and biology research, is available through Anthropic’s verification programs.&lt;/p&gt; \n&lt;p&gt;Claude Fable 5.2 can work for hours and up to days unattended, driving autonomous work and taking on bigger, more challenging projects. It takes on large, loosely defined engineering problems across multiple repositories and monorepos, tests its own work as it goes, and is more willing to question inherited conclusions, so it finds root causes previous Claude models miss. In Anthropic’s testing, it coordinated hundreds of subagents as a lead agent and flagged results that don't reproduce. Beyond coding, it develops new analytical methods for scientific research and brings frontier reasoning to quantitative finance.&lt;/p&gt; \n&lt;p&gt;Anthropic has designated Fable 5.2 and Mythos 5.2 as covered models, which require data retention for safety monitoring. Until Enterprise Frontier Safeguards is available, eligible customers can use Fable 5.2 with zero data retention. Visit the Amazon Bedrock &lt;a href=\"https://docs.aws.amazon.com/bedrock/latest/userguide/abuse-detection.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;abuse detection&lt;/a&gt; page to learn more about details regarding data retention for these models.&lt;/p&gt; \n&lt;p&gt;Customers have two ways to access Claude Fable 5.2: Amazon Bedrock and Claude Platform on AWS. To learn more, see the Amazon Bedrock &lt;a href=\"https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-fable-5-2.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;documentation&lt;/a&gt;, &lt;a href=\"https://docs.aws.amazon.com/bedrock/latest/userguide/models-region-compatibility.html#model-regions-anthropic\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;regional availability&lt;/a&gt;, and &lt;a href=\"https://docs.aws.amazon.com/claude-platform/latest/userguide/welcome.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;Claude Platform on AWS&lt;/a&gt; documentation.&amp;nbsp;&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/claude-fable-5-2-aws/",
-      "publishedAt": "2026-11-09T15:00:00.000Z",
-      "updatedAt": "2026-11-09T15:00:00.000Z",
-      "categories": [
-        "Amazon Bedrock",
-        "Artificial Intelligence"
-      ],
-      "services": [
-        "Bedrock",
-        "Claude"
-      ],
-      "tags": [
-        "amazon bedrock",
-        "artificial intelligence",
-        "bedrock",
-        "claude"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "7f14c6dbd459dc1f",
-      "title": "AWS Analytics services now support Workday Data Cloud integration",
-      "description": "Today, AWS announces a new bi-directional, zero-copy integration between AWS Analytics services and Workday Data Cloud. Instead of building and maintaining ETL pipelines to replicate data between systems, joint customers can now query across their AWS and Workday datasets in place, without moving or copying data, while retaining existing security controls in both environments. From AWS, you can use Amazon SageMaker Unified Studio, Amazon EMR, AWS Glue, Amazon Redshift, and Amazon Athena to query Workday data through Workday Live Data Query or federate to Apache Iceberg tables in Workday Data C",
-      "descriptionHtml": "&lt;p&gt;Today, AWS announces a new bi-directional, zero-copy integration between AWS Analytics services and Workday Data Cloud. Instead of building and maintaining ETL pipelines to replicate data between systems, joint customers can now query across their AWS and Workday datasets in place, without moving or copying data, while retaining existing security controls in both environments.&lt;/p&gt;\n&lt;p&gt;From AWS, you can use Amazon SageMaker Unified Studio, Amazon EMR, AWS Glue, Amazon Redshift, and Amazon Athena to query Workday data through Workday Live Data Query or federate to Apache Iceberg tables in Workday Data Cloud through catalog federation. Configure a connection in SageMaker Unified Studio, AWS Glue, or AWS Lake Formation consoles and begin querying immediately. Access is governed by AWS and Workday permissions.&lt;/p&gt;\n&lt;p&gt;From Workday, you can register your AWS Glue Data Catalog Iceberg REST endpoint as an external catalog in Workday Analytics and query your AWS Iceberg tables directly. Common use cases include joining workforce data with business data for talent analytics, workforce planning, and machine learning.&lt;/p&gt;\n&lt;p&gt;This integration is available in all AWS commercial regions where AWS Glue is available. To learn more, see the &lt;a href=\"https://docs.aws.amazon.com/glue/latest/dg/connecting-to-data-workday.html\" target=\"_blank\"&gt;AWS Glue User Guide&lt;/a&gt;, the &lt;a href=\"https://doc.workday.com/admin-guide/en-us/workday-data-cloud/data-out/workday-data-lake/workday-data-lake.html\" target=\"_blank\"&gt;Workday Data Cloud integration with AWS on Workday Data Cloud&lt;/a&gt;, and the &lt;a href=\"https://aws.amazon.com/blogs/big-data/introducing-the-workday-data-cloud-integration-with-aws/\" target=\"_blank\"&gt;AWS Big Data Blog post&lt;/a&gt;.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-analytics-workday-data-cloud/",
-      "publishedAt": "2026-11-09T08:00:00.000Z",
-      "updatedAt": "2026-11-09T08:00:00.000Z",
-      "categories": [
-        "Amazon Redshift",
-        "AWS Glue",
-        "Amazon Athena",
-        "Amazon Sagemaker"
-      ],
-      "services": [
-        "Redshift",
-        "SageMaker",
-        "Athena",
-        "Glue"
-      ],
-      "tags": [
-        "amazon redshift",
-        "aws glue",
-        "amazon athena",
-        "amazon sagemaker",
-        "redshift",
-        "sagemaker",
-        "athena",
-        "glue"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "2b58815d7b96bd90",
-      "title": "Amazon S3 Access Points for Amazon FSx are now available in additional AWS Regions",
-      "description": "You can now attach Amazon S3 Access Points to your Amazon FSx for NetApp ONTAP file systems in 4 additional AWS Regions, and to your Amazon FSx for OpenZFS file systems in 20 additional AWS Regions. With this capability, your file data in Amazon FSx is accessible for use with the broad range of artificial intelligence, machine learning, and analytics services and applications that work with S3, while your data continues to reside on your FSx file system. An S3 Access Point for Amazon FSx is an S3 endpoint that gives S3-based applications and services access to the data on your FSx file system ",
-      "descriptionHtml": "&lt;p&gt;You can now attach Amazon S3 Access Points to your Amazon FSx for NetApp ONTAP file systems in 4 additional AWS Regions, and to your Amazon FSx for OpenZFS file systems in 20 additional AWS Regions. With this capability, your file data in Amazon FSx is accessible for use with the broad range of artificial intelligence, machine learning, and analytics services and applications that work with S3, while your data continues to reside on your FSx file system.&lt;/p&gt; \n&lt;p&gt;An S3 Access Point for Amazon FSx is an S3 endpoint that gives S3-based applications and services access to the data on your FSx file system through the Amazon S3 API, without copying or moving that data. For example, you can connect generative AI applications and agents to your file data with Amazon Bedrock Knowledge Bases so they deliver relevant, contextual responses. Users can query the same data in place with Amazon Athena or transform it with AWS Glue, and you can share files with partners over SFTP, FTPS, and FTP using AWS Transfer Family. You can also access your files from serverless compute such as Amazon ECS and AWS Fargate, or from your own S3-based applications.&lt;/p&gt; \n&lt;p&gt;Amazon S3 Access Points for FSx for ONTAP and FSx for OpenZFS are now available in additional AWS Regions across North America, South America, Europe, Asia Pacific, and Africa. For the full list of AWS Regions supported for each file system, see the &lt;a href=\"https://docs.aws.amazon.com/fsx/latest/ONTAPGuide/accessing-data-via-s3-access-points.html#access-points-for-fsx-ontap-supported-regions\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;FSx for ONTAP&lt;/a&gt; and &lt;a href=\"https://docs.aws.amazon.com/fsx/latest/OpenZFSGuide/s3accesspoints-for-FSx.html#access-points-for-fsx-openzfs-supported-regions\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;FSx for OpenZFS&lt;/a&gt; user guides. Get started by creating and attaching S3 Access Points using the Amazon FSx console, the AWS Command Line Interface (AWS CLI), or the AWS Software Development Kit (AWS SDK). To learn more, visit the &lt;a href=\"https://aws.amazon.com/fsx/netapp-ontap/\"&gt;Amazon FSx for NetApp ONTAP&lt;/a&gt; and &lt;a href=\"https://aws.amazon.com/fsx/openzfs/\"&gt;Amazon FSx for OpenZFS&lt;/a&gt; product pages, the &lt;a href=\"https://aws.amazon.com/s3/features/access-points/\"&gt;Amazon S3 Access Points page&lt;/a&gt;, and the FSx for &lt;a href=\"https://docs.aws.amazon.com/fsx/latest/ONTAPGuide/accessing-data-via-s3-access-points.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;ONTAP&lt;/a&gt; and &lt;a href=\"https://docs.aws.amazon.com/fsx/latest/OpenZFSGuide/s3accesspoints-for-FSx.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;OpenZFS&lt;/a&gt; user guides.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/s3-access-points-fsx-regions/",
-      "publishedAt": "2026-11-09T08:00:00.000Z",
-      "updatedAt": "2026-11-09T08:00:00.000Z",
-      "categories": [
-        "Amazon Fsx For Openzfs",
-        "Amazon Fsx Netapp Ontap"
-      ],
-      "services": [
-        "S3",
-        "FSx"
-      ],
-      "tags": [
-        "amazon fsx for openzfs",
-        "amazon fsx netapp ontap",
-        "s3",
-        "fsx"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "5a9ee9294f7ec1ab",
-      "title": "Introducing AWS Nitro Sandboxes on Amazon EKS, ECS and EC2 for hardware isolated pods, tasks and VMs",
-      "description": "AWS Nitro Sandboxes are now available as lightweight VMs managed by the Nitro Hypervisor. You can use Nitro Sandboxes for an Amazon EKS pod, or Amazon ECS task, or lightweight Virtual Machines (VMs), including AI agents running inside them, in their own hardware-isolated virtual machine powered by the AWS Nitro System . Each workload gets the isolation boundary of a Nitro isolated virtual machine. This allows you to safely run untrusted, multi-tenant, or regulated workloads within the resources of a single instance. Nitro Sandboxes run on your EC2 instances with near-native EC2 performance and",
-      "descriptionHtml": "&lt;p&gt;AWS Nitro Sandboxes are now available as lightweight VMs managed by the Nitro Hypervisor. You can use Nitro Sandboxes for an Amazon EKS pod, or Amazon ECS task, or lightweight Virtual Machines (VMs), including AI agents running inside them, in their own hardware-isolated virtual machine powered by the &lt;a href=\"https://aws.amazon.com/ec2/nitro/\"&gt;AWS Nitro System&lt;/a&gt;. Each workload gets the isolation boundary of a Nitro isolated virtual machine. This allows you to safely run untrusted, multi-tenant, or regulated workloads within the resources of a single instance.&lt;/p&gt; \n&lt;p&gt;Nitro Sandboxes run on your EC2 instances with near-native EC2 performance and inherits Nitro-hypervisor isolation. You can also validate your workloads through cryptographic attestation, so that secrets are released only to Nitro Sandboxes that have proven their integrity. With Nitro Sandboxes, you can safely execute LLM-generated code in an isolated environment of its own all while improving utilization and lowering compute costs by securely sharing a single EC2 instance across multiple agentic workloads. You can easily enable EKS pods or ECS tasks to run on Nitro Sandboxes and each pod or task gets its own isolated environment. Enabling Nitro Sandboxes in EKS or ECS is a one-line change and each pod or task gets its own VM, with your workloads remaining fully native (Pod Identity, VPC CNI, EBS/EFS/S3 storage, and CloudWatch all work out of the box). If you want full control, run Nitro Sandboxes directly on EC2 with your own AMI, orchestration, and with virtual machine monitors (VMMs). Amazon Linux and Firecracker are natively supported, and patches for other options are available today.&lt;/p&gt; \n&lt;p&gt;AWS Nitro Sandboxes are available today on most Nitro-based EC2 instances, in all commercial regions worldwide, at no additional charge.&lt;/p&gt; \n&lt;p&gt;To learn more and get started, see the &lt;a href=\"https://docs.aws.amazon.com/eks/latest/userguide/sandboxing.html\"&gt;EKS User Guide&lt;/a&gt; or &lt;a href=\"https://docs.aws.amazon.com/AmazonECS/latest/developerguide/isolated-confidential-tasks.html\"&gt;ECS User Guide&lt;/a&gt;. For implementation details or to fully customize your Nitro Sandbox usage, see the &lt;a href=\"https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/amazon-ec2-nitro-sandboxes.html\"&gt;Nitro Sandboxes documentation&lt;/a&gt; in the EC2 user guide.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/nitro-sandboxes-eks-ecs-ec2/",
-      "publishedAt": "2026-11-09T08:00:00.000Z",
-      "updatedAt": "2026-11-09T08:00:00.000Z",
-      "categories": [
-        "Amazon Eks",
-        "Amazon Ec2",
-        "Amazon Ecs"
-      ],
-      "services": [
-        "EC2",
-        "ECS",
-        "EKS"
-      ],
-      "tags": [
-        "amazon eks",
-        "amazon ec2",
-        "amazon ecs",
-        "ec2",
-        "ecs",
-        "eks"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "8946edbb6f9730b7",
-      "title": "Amazon Route 53 Profiles now supports multiple Profiles per VPC",
-      "description": "Amazon Route 53 Profiles now lets you associate more than one Profile with a VPC. Previously, a VPC could have only one Profile, so teams that managed Route 53 configurations separately (for example, security teams managing DNS Firewall rule groups while cloud infrastructure and network admin teams manage private hosted zones and Resolver forwarding rules) all had to share a single Profile and associate their private hosted zones, Resolver rules, and DNS Firewall rule groups with it. With this launch, you can now associate multiple Profiles with the same VPC and set a priority for every Profil",
-      "descriptionHtml": "&lt;p&gt;&lt;a href=\"https://aws.amazon.com/route53/\"&gt;Amazon Route 53 Profiles&lt;/a&gt; now lets you associate more than one Profile with a VPC. Previously, a VPC could have only one Profile, so teams that managed Route 53 configurations separately (for example, security teams managing DNS Firewall rule groups while cloud infrastructure and network admin teams manage private hosted zones and Resolver forwarding rules) all had to share a single Profile and associate their private hosted zones, Resolver rules, and DNS Firewall rule groups with it.&lt;/p&gt; \n&lt;p&gt;With this launch, you can now associate multiple Profiles with the same VPC and set a priority for every Profile. Route 53 evaluates a VPC's Profiles in priority order, starting with the lowest number, so you can keep shared Route 53 configurations in one Profile and team-specific configurations in another without merging them, while assigning them the right priority. Combined with &lt;a href=\"https://aws.amazon.com/about-aws/whats-new/2026/03/amazon-route-53-profiles-granular-iam/\"&gt;the granular IAM permissions&lt;/a&gt; launched in March 2026, multiple Profiles per VPC improves security posture by letting each team own and manage its own Profile with least-privilege permissions.&lt;/p&gt; \n&lt;p&gt;This capability is available in all AWS Regions where Route 53 Profiles is available.&lt;/p&gt; \n&lt;p&gt;Each Profile-VPC association is billed at standard Route 53 Profiles pricing. For details, see &lt;a href=\"https://aws.amazon.com/route53/pricing/\"&gt;Amazon Route 53 pricing&lt;/a&gt;. To learn more, see &lt;a href=\"https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/profiles.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;Route 53 Profiles&lt;/a&gt; in the Amazon Route 53 Developer Guide.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/route-53-profiles-multiple-per-vpc/",
-      "publishedAt": "2026-11-09T08:00:00.000Z",
-      "updatedAt": "2026-11-09T08:00:00.000Z",
-      "categories": [
-        "Amazon Route 53"
-      ],
-      "services": [
-        "VPC",
-        "Route 53"
-      ],
-      "tags": [
-        "amazon route 53",
-        "vpc",
-        "route 53"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "c223ba9b0f0a03df",
-      "title": "Amazon EKS Auto Mode and Karpenter now support Dynamic Resource Allocation",
-      "description": "Amazon Elastic Kubernetes Service (Amazon EKS) now supports Dynamic Resource Allocation (DRA) for NVIDIA GPUs and Elastic Fabric Adapter (EFA) network devices when using Amazon EKS Auto Mode and Karpenter. You can now define the device attributes your Kubernetes workloads need with DRA, share GPU devices across Pods, and allocate topology-aligned GPU and EFA devices while Amazon EKS Auto Mode and Karpenter dynamically scale Amazon EC2 instances based on workload demand. With DRA, you define ResourceClaim or ResourceClaimTemplate objects that describe what GPU or EFA devices can be allocated to",
-      "descriptionHtml": "&lt;p&gt;Amazon Elastic Kubernetes Service (Amazon EKS) now supports Dynamic Resource Allocation (DRA) for NVIDIA GPUs and Elastic Fabric Adapter (EFA) network devices when using Amazon EKS Auto Mode and Karpenter. You can now define the device attributes your Kubernetes workloads need with DRA, share GPU devices across Pods, and allocate topology-aligned GPU and EFA devices while Amazon EKS Auto Mode and Karpenter dynamically scale Amazon EC2 instances based on workload demand.&lt;/p&gt; \n&lt;p&gt;With DRA, you define ResourceClaim or ResourceClaimTemplate objects that describe what GPU or EFA devices can be allocated to workloads, by model, architecture, or other attributes. When running distributed training or inference, you can define PCIe-aligned GPU and EFA devices for optimal performance. Workloads then request those DRA objects in their configuration, and Karpenter automatically launches the lowest-cost instances that match. When using Amazon EKS Auto Mode, the NVIDIA DRA driver and EFA DRA driver (DRANET) are built-in, and you simply define your DRA objects and use them in your workloads. Amazon EKS Auto Mode automatically prevents workloads using DRA and workloads using device plugins for the same device type from running on the same nodes to mitigate the risk of silent device oversubscription during migrations.&lt;/p&gt; \n&lt;p&gt;DRA support for Amazon EKS Auto Mode and Karpenter is available in all AWS Regions, except the AWS GovCloud (US) Regions and the China Regions. DRA support is available for all Kubernetes versions in Karpenter, and for Kubernetes versions 1.36 and newer in &lt;a href=\"https://aws.amazon.com/eks/auto-mode/\"&gt;Amazon EKS Auto Mode&lt;/a&gt;. To learn more, see the DRA documentation in the &lt;a href=\"https://docs.aws.amazon.com/eks/latest/userguide/device-management.html\"&gt;Amazon EKS User Guide&lt;/a&gt; and &lt;a href=\"https://karpenter.sh/docs/tasks/dra/\"&gt;Karpenter documentation&lt;/a&gt;.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-eks-auto-mode-karpenter-dra/",
-      "publishedAt": "2026-11-09T06:00:00.000Z",
-      "updatedAt": "2026-11-09T06:00:00.000Z",
-      "categories": [
-        "Containers",
-        "Amazon Eks"
-      ],
-      "services": [
-        "EKS"
-      ],
-      "tags": [
-        "containers",
-        "amazon eks",
-        "eks"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "4f8ed1a84f156a7b",
-      "title": "AWS DMS Schema Conversion expands offline source conversion to Oracle",
-      "description": "AWS Database Migration Service (DMS) Schema Conversion now supports offline source conversion for Oracle Database. You can convert Oracle schemas and code without direct connectivity to your source databases. You can extract metadata using standard database commands in your own environment, then upload it to DMS Schema Conversion for processing. This removes the need for security reviews, firewall changes, and VPN setup that delay migration projects, and delivers the same conversion results as the connected approach. Offline Source suits organizations whose security policies restrict external ",
-      "descriptionHtml": "&lt;p&gt;&lt;a href=\"https://aws.amazon.com/dms/\"&gt;AWS Database Migration Service (DMS) Schema Conversion&lt;/a&gt; now supports offline source conversion for Oracle Database. You can convert Oracle schemas and code without direct connectivity to your source databases. You can extract metadata using standard database commands in your own environment, then upload it to DMS Schema Conversion for processing. This removes the need for security reviews, firewall changes, and VPN setup that delay migration projects, and delivers the same conversion results as the connected approach.&lt;/p&gt; \n&lt;p&gt;Offline Source suits organizations whose security policies restrict external tool access to production Oracle databases. Database administrators can generate human-readable metadata files within their existing environment. Security teams can review the commands and output before upload, simplifying approval. By removing the connectivity requirement, Offline Source turns weeks of security reviews into a simple command-and-upload workflow.&lt;/p&gt; \n&lt;p&gt;Offline Source supports all DMS Schema Conversion targets at no additional conversion charge. For regional availability, see the &lt;a href=\"https://docs.aws.amazon.com/dms/latest/userguide/CHAP_SchemaConversion.html#schema-conversion-supported-regions\"&gt;Supported AWS Regions&lt;/a&gt; page. To get started, see &lt;a href=\"https://docs.aws.amazon.com/dms/latest/userguide/virtual-data-provider.html\"&gt;Using Offline Source&lt;/a&gt; in the DMS Schema Conversion documentation.&amp;nbsp;To learn how to run offline assessment and conversion with AI agents, read the launch &lt;a href=\"https://aws.amazon.com/blogs/database/offline-assessment-and-conversion-with-ai-agents-in-aws-dms/\"&gt;blog post&lt;/a&gt;.&amp;nbsp;&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-dms-schema-conversion-expands-offline-source-conversion-to-oracle/",
-      "publishedAt": "2026-11-06T23:53:00.000Z",
-      "updatedAt": "2026-11-06T23:53:00.000Z",
-      "categories": [],
-      "services": [
-        "DMS"
-      ],
-      "tags": [
-        "dms"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "9579730c1ffa66dd",
-      "title": "Kimi K3.1 Pro (Highspeed) now available on Amazon Bedrock",
-      "description": "Today, Kimi K3.1 Pro from Moonshot AI is available on Amazon Bedrock, expanding our open weight model portfolio with the security and governance that customers rely on. Customers using Amazon Bedrock can now run agentic use cases such as coding and document processing on Kimi K3.1 Pro (Highspeed), which delivers high output tokens per second (OTPS) for faster, more responsive results. According to Moonshot AI, Kimi K3.1 Pro is an open-weight, natively multimodal agentic model with a 1-million-token context window, and its most capable 3-trillion-parameter-class model to date. Moonshot AI repor",
-      "descriptionHtml": "&lt;p&gt;Today, Kimi K3.1 Pro from Moonshot AI is available on Amazon Bedrock, expanding our open weight model portfolio with the security and governance that customers rely on. Customers using Amazon Bedrock can now run agentic use cases such as coding and document processing on Kimi K3.1 Pro (Highspeed), which delivers high output tokens per second (OTPS) for faster, more responsive results.&lt;/p&gt; \n&lt;p&gt;According to Moonshot AI, Kimi K3.1 Pro is an open-weight, natively multimodal agentic model with a 1-million-token context window, and its most capable 3-trillion-parameter-class model to date. Moonshot AI reports improvements in coding, 3D creation, financial research, and other agentic work. On Amazon Bedrock, it runs within the same security boundary as proprietary models and supports &lt;a href=\"https://docs.aws.amazon.com/bedrock/latest/userguide/prompt-caching.html\"&gt;explicit prompt caching&lt;/a&gt; to reduce latency and input costs.&lt;/p&gt; \n&lt;p&gt;Kimi K3.1 Pro is available in all &lt;a href=\"https://docs.aws.amazon.com/bedrock/latest/userguide/models-region-compatibility.html\"&gt;AWS Regions&lt;/a&gt; where Amazon Bedrock is available through cross-Region inference. To get started, visit the &lt;a href=\"https://console.aws.amazon.com/bedrock/\"&gt;Amazon Bedrock console&lt;/a&gt;. To learn more, see the &lt;a href=\"https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-moonshot-ai-kimi-k3-1-highspeed.html\"&gt;Amazon Bedrock documentation&lt;/a&gt;.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/moonshot-ai-kimi-k3-1-pro-on-amazon-bedrock",
-      "publishedAt": "2026-11-06T22:47:00.000Z",
-      "updatedAt": "2026-11-06T22:47:00.000Z",
-      "categories": [
-        "Amazon Bedrock",
-        "Artificial Intelligence"
-      ],
-      "services": [
-        "Bedrock"
-      ],
-      "tags": [
-        "amazon bedrock",
-        "artificial intelligence",
-        "bedrock"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "cfb8d19793fcf4a4",
-      "title": "Agent Registry is now generally available in AWS GovCloud (US-West) Region",
-      "description": "AWS Agent Registry, available through Amazon Bedrock AgentCore, is now available in the AWS GovCloud (US-West) Region. AWS Agent Registry is a fully managed discovery service that gives your organization a central catalog for organizing, curating, and discovering resources. You can publish MCP servers, tools, agents, agent skills, and custom resources to a searchable registry, and control what becomes discoverable through an approval workflow. People and AI agents can then find the right tools and agents through hybrid search, catalog browsing, and a native MCP endpoint. With Agent Registry in",
-      "descriptionHtml": "&lt;p&gt;AWS Agent Registry, available through Amazon Bedrock AgentCore, is now available in the AWS GovCloud (US-West) Region.&lt;/p&gt; \n&lt;p&gt;AWS Agent Registry is a fully managed discovery service that gives your organization a central catalog for organizing, curating, and discovering resources. You can publish MCP servers, tools, agents, agent skills, and custom resources to a searchable registry, and control what becomes discoverable through an approval workflow. People and AI agents can then find the right tools and agents through hybrid search, catalog browsing, and a native MCP endpoint.&lt;/p&gt; \n&lt;p&gt;With Agent Registry in AWS GovCloud (US-West), public sector organizations and their partners get a single governed inventory of the agents and tools in their environment. Approval workflows and AWS CloudTrail audit logs support their compliance and oversight requirements.&lt;/p&gt; \n&lt;p&gt;To get started, see the &lt;a href=\"https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/registry.html\"&gt;AWS Agent Registry documentation&lt;/a&gt;.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-agent-registry-govcloud-us-west/",
-      "publishedAt": "2026-11-06T19:48:00.000Z",
-      "updatedAt": "2026-11-06T19:48:00.000Z",
-      "categories": [
-        "AWS Govcloud Us"
-      ],
-      "services": [],
-      "tags": [
-        "aws govcloud us"
       ],
       "isNew": false
     }
