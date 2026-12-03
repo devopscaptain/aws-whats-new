@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T19:30:21.361Z",
+  "lastUpdated": "2026-12-03T05:20:24.137Z",
   "itemCount": 500,
   "items": [
     {
@@ -232,14 +232,14 @@
     {
       "id": "107b94422231bb5c",
       "title": "AWS AI Factories now bring Anthropic and OpenAI models to customers’ own data centers",
-      "description": "AWS AI Factories now offer Anthropic Claude and OpenAI models through Amazon Bedrock, with inference running in customers’ own data centers. AWS AI Factories provide dedicated, fully managed AI infrastructure and AWS services in customers’ data centers. With this launch, customers can use Claude and OpenAI models for workloads with strict security, regulatory, and data sovereignty requirements. Each AWS AI Factory combines AI accelerators, high-performance networking, compute, storage, and a broad set of AWS services. Using familiar Amazon Bedrock APIs, customers can build advanced reasoning, ",
-      "descriptionHtml": "&lt;p&gt;AWS AI Factories now offer Anthropic Claude and OpenAI models through Amazon Bedrock, with inference running in customers’ own data centers. AWS AI Factories provide dedicated, fully managed AI infrastructure and AWS services in customers’ data centers. With this launch, customers can use Claude and OpenAI models for workloads with strict security, regulatory, and data sovereignty requirements.&lt;/p&gt; \n&lt;p&gt;Each AWS AI Factory combines AI accelerators, high-performance networking, compute, storage, and a broad set of AWS services. Using familiar Amazon Bedrock APIs, customers can build advanced reasoning, agentic, coding, and enterprise AI applications while keeping inference in customers’ data centers. The AWS Nitro System provides zero operator access for AWS Trainium and NVIDIA GPUs, enforcing restrictions designed to prevent anyone, including AWS operators and model providers, from accessing sensitive customer data.&lt;/p&gt; \n&lt;p&gt;Claude and OpenAI models are available in AWS AI Factories, with model availability varying by geography. To learn more, visit the &lt;a href=\"https://aws.amazon.com/about-aws/global-infrastructure/ai-factories\"&gt;AWS AI Factories product page&lt;/a&gt;, &lt;a href=\"https://aws.amazon.com/about-aws/global-infrastructure/ai-factories/faqs/\"&gt;FAQs&lt;/a&gt;, and the &lt;a href=\"https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents\"&gt;Anthropic&lt;/a&gt; and&amp;nbsp; &lt;a href=\"https://www.aboutamazon.com/news/aws/aws-openai-partnership-enterprise-ai\"&gt;OpenAI&lt;/a&gt; and blog posts.&lt;/p&gt;",
+      "description": "AWS AI Factories now offer Claude models from Anthropic and models from OpenAI through Amazon Bedrock, with inference running in customers’ own data centers. AWS AI Factories provide dedicated, fully managed AI infrastructure and AWS services in customers’ data centers. With this launch, customers can use Claude and OpenAI models for workloads with strict security, regulatory, and data sovereignty requirements. Each AWS AI Factory combines AI accelerators, high-performance networking, compute, storage, and a broad set of AWS services. Using familiar Amazon Bedrock APIs, customers can build adv",
+      "descriptionHtml": "&lt;p&gt;AWS AI Factories now offer&amp;nbsp;Claude models from Anthropic and models from OpenAI through Amazon Bedrock, with inference running in customers’ own data centers. AWS AI Factories provide dedicated, fully managed AI infrastructure and AWS services in customers’ data centers. With this launch, customers can use Claude and OpenAI models for workloads with strict security, regulatory, and data sovereignty requirements.&lt;/p&gt; \n&lt;p&gt;Each AWS AI Factory combines AI accelerators, high-performance networking, compute, storage, and a broad set of AWS services. Using familiar Amazon Bedrock APIs, customers can build advanced reasoning, agentic, coding, and enterprise AI applications while keeping inference in customers’ data centers. The AWS Nitro System provides zero operator access for AWS Trainium and NVIDIA GPUs, enforcing restrictions designed to prevent anyone, including AWS operators and model providers, from accessing sensitive customer data.&lt;/p&gt; \n&lt;p&gt;Claude and OpenAI models are available in AWS AI Factories, with model availability varying by geography. To learn more, visit the &lt;a href=\"https://aws.amazon.com/about-aws/global-infrastructure/ai-factories\"&gt;AWS AI Factories product page&lt;/a&gt;, &lt;a href=\"https://aws.amazon.com/about-aws/global-infrastructure/ai-factories/faqs/\"&gt;FAQs&lt;/a&gt;, and the &lt;a href=\"https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents\"&gt;Anthropic&lt;/a&gt; and&amp;nbsp; &lt;a href=\"https://www.aboutamazon.com/news/aws/aws-openai-partnership-enterprise-ai\"&gt;OpenAI&lt;/a&gt; and blog posts.&lt;/p&gt;",
       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/",
       "publishedAt": "2026-12-02T08:00:00.000Z",
       "updatedAt": "2026-12-02T08:00:00.000Z",
       "categories": [
-        "AWS Outposts",
         "Artificial Intelligence",
+        "AWS Outposts",
         "Amazon Bedrock"
       ],
       "services": [
@@ -247,11 +247,33 @@
         "Bedrock"
       ],
       "tags": [
-        "aws outposts",
         "artificial intelligence",
+        "aws outposts",
         "amazon bedrock",
         "outposts",
         "bedrock"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "a682ce6532de25ef",
+      "title": "Amazon SES introduces Global Shared Delivery for improved deliverability across AWS Regions",
+      "description": "Amazon Simple Email Service (SES) today announces Global Shared Delivery, a new capability that lets your email benefit from warmed shared IP addresses that SES operates across AWS Regions. This gives your email better inbox placement and deliverability that scales with your sending, automatically and at no additional cost. Mailbox providers such as Gmail, Yahoo, and Outlook consider the reputation of the sending IP address when deciding whether to accept a message. Until now, the shared IP addresses behind your sending were limited to the AWS Region you sent from. With Global Shared Delivery,",
+      "descriptionHtml": "&lt;p&gt;Amazon Simple Email Service (SES) today announces Global Shared Delivery, a new capability that lets your email benefit from warmed shared IP addresses that SES operates across AWS Regions. This gives your email better inbox placement and deliverability that scales with your sending, automatically and at no additional cost.&lt;/p&gt; \n&lt;p&gt;Mailbox providers such as Gmail, Yahoo, and Outlook consider the reputation of the sending IP address when deciding whether to accept a message. Until now, the shared IP addresses behind your sending were limited to the AWS Region you sent from. With Global Shared Delivery, SES prefers a shared IP address in the AWS Region that you send from. If it improves deliverability, SES might instead choose one with established sending history in another AWS Region. Your email is still accepted, processed, and logged in the AWS Region that you send from.&lt;/p&gt; \n&lt;p&gt;Global Shared Delivery is enabled by default for accounts that start using Amazon SES in an AWS Region on or after November 19, 2026. Existing customers can enable it from the Account dashboard in the SES console or with a single API call, and can also control it at the individual configuration set level. It is available today in all commercial AWS Regions where Amazon SES is offered. To learn more, see Global Shared Delivery in the &lt;a href=\"https://docs.aws.amazon.com/ses/latest/dg/global-shared-delivery.html\"&gt;Amazon SES Developer Guide&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-global-shared-delivery/",
+      "publishedAt": "2026-12-02T08:00:00.000Z",
+      "updatedAt": "2026-12-02T08:00:00.000Z",
+      "categories": [
+        "Applications",
+        "Amazon Simple Email Service"
+      ],
+      "services": [
+        "SES"
+      ],
+      "tags": [
+        "applications",
+        "amazon simple email service",
+        "ses"
       ],
       "isNew": true
     },
@@ -2004,7 +2026,7 @@
       "id": "896464808d69a4e8",
       "title": "AWS Systems Manager Cloud Extensions is now generally available",
       "description": "AWS Systems Manager Cloud Extensions is now generally available, a capability of AWS Systems Manager that runs AWS-authored logic directly in your compute environments. Cloud Extensions are lightweight components that run alongside your applications on AWS Lambda functions and any OCI-compliant container workload. Your application sends its calls for an AWS service to a local extension, which answers many of them from a local cache in microseconds instead of making a network round trip. The AWS service team that owns each AWS service builds and maintains its extension, applying best practices ",
-      "descriptionHtml": "&lt;p&gt;&lt;a href=\"https://aws.amazon.com/systems-manager/cloudextensions/\"&gt;AWS Systems Manager Cloud Extensions&lt;/a&gt; is now generally available, a capability of AWS Systems Manager that runs AWS-authored logic directly in your compute environments. Cloud Extensions are lightweight components that run alongside your applications on AWS Lambda functions and any OCI-compliant container workload. Your application sends its calls for an AWS service to a local extension, which answers many of them from a local cache in microseconds instead of making a network round trip.&lt;/p&gt; \n&lt;p&gt;The AWS service team that owns each AWS service builds and maintains its extension, applying best practices for caching, handling request limits, and maintaining static stability when the network is congested or unavailable. Use cases include local caching for AWS Parameter Store and fleet-wide secrets management with no downtime. You manage all extensions through one runtime: group extensions into profiles, approve capabilities, and choose whether extensions update automatically or stay pinned to a specific version.&lt;/p&gt; \n&lt;p&gt;You can set up Cloud Extensions in the Systems Manager console, with the AWS CLI, CloudFormation, Cloud Development Kit (CDK), or with an AI agent. There is no additional charge for Cloud Extensions; you pay only for the AWS services that your extensions call.&lt;/p&gt; \n&lt;p&gt;Cloud Extensions is supported in all AWS commercial regions. To get started, see the &lt;a href=\"https://docs.aws.amazon.com/systems-manager/latest/userguide/cloud-extensions.htm\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;AWS Systems Manager Cloud Extensions User Guide&lt;/a&gt;.&lt;/p&gt;",
+      "descriptionHtml": "&lt;p&gt;&lt;a href=\"https://aws.amazon.com/systems-manager/cloudextensions/\"&gt;AWS Systems Manager Cloud Extensions&lt;/a&gt; is now generally available, a capability of AWS Systems Manager that runs AWS-authored logic directly in your compute environments. Cloud Extensions are lightweight components that run alongside your applications on AWS Lambda functions and any OCI-compliant container workload. Your application sends its calls for an AWS service to a local extension, which answers many of them from a local cache in microseconds instead of making a network round trip.&lt;/p&gt; \n&lt;p&gt;The AWS service team that owns each AWS service builds and maintains its extension, applying best practices for caching, handling request limits, and maintaining static stability when the network is congested or unavailable. Use cases include local caching for AWS Parameter Store and fleet-wide secrets management with no downtime. You manage all extensions through one runtime: group extensions into profiles, approve capabilities, and choose whether extensions update automatically or stay pinned to a specific version.&lt;/p&gt; \n&lt;p&gt;You can set up Cloud Extensions in the Systems Manager console, with the AWS CLI, CloudFormation, Cloud Development Kit (CDK), or with an AI agent. There is no additional charge for Cloud Extensions; you pay only for the AWS services that your extensions call.&lt;/p&gt; \n&lt;p&gt;Cloud Extensions is supported in all AWS commercial regions. To get started, see the &lt;a href=\"https://docs.aws.amazon.com/systems-manager/latest/userguide/what-is-systems-manager.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;AWS Systems Manager Cloud Extensions User Guide&lt;/a&gt;.&lt;/p&gt;",
       "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/systems-manager-cloud-extensions-ga/",
       "publishedAt": "2026-11-29T08:00:00.000Z",
       "updatedAt": "2026-11-29T08:00:00.000Z",
@@ -10936,28 +10958,6 @@
         "amazon connect",
         "contact center",
         "connect"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "2abf94d855fbef04",
-      "title": "Amazon MWAA now supports DuckDB operators",
-      "description": "Amazon Managed Workflows for Apache Airflow (Amazon MWAA) now supports DuckDB operators. DuckDB is an embedded analytical database that lets customers perform data quality checks, summaries, and transformations on data from sources DuckDB supports, including Amazon S3. Native support is available for DuckDB on Amazon MWAA Provisioned environments running Apache Airflow 3.3.1. DuckDB comes preinstalled and preconfigured for AWS connections in the latest MWAA Airflow 3.3.1 update. After updating their MWAA environment to Airflow 3.3.1 and adding execution role access to their data stores, custom",
-      "descriptionHtml": "&lt;p&gt;Amazon Managed Workflows for Apache Airflow (Amazon MWAA) now supports DuckDB operators. DuckDB is an embedded analytical database that lets customers perform data quality checks, summaries, and transformations on data from sources DuckDB supports, including Amazon S3.&lt;/p&gt; \n&lt;p&gt;Native support is available for DuckDB on Amazon MWAA Provisioned environments running Apache Airflow 3.3.1. DuckDB comes preinstalled and preconfigured for AWS connections in the latest MWAA Airflow 3.3.1 update. After updating their MWAA environment to Airflow 3.3.1 and adding execution role access to their data stores, customers can start writing tasks with DuckDBExecuteQueryOperator with no additional setup.&lt;/p&gt; \n&lt;p&gt;This feature is available in all AWS Regions where Amazon MWAA is available. For more information, see the &lt;a href=\"https://docs.aws.amazon.com/mwaa/latest/userguide/get-started.html#regions\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;AWS Region table&lt;/a&gt;.&lt;/p&gt; \n&lt;p&gt;To learn more, see &lt;a href=\"https://docs.aws.amazon.com/mwaa/latest/userguide/samples-duckdb.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;Using DuckDB with Amazon MWAA&lt;/a&gt; in the Amazon MWAA User Guide.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-mwaa-supports-duckdb-operators/",
-      "publishedAt": "2026-11-09T18:00:00.000Z",
-      "updatedAt": "2026-11-09T18:00:00.000Z",
-      "categories": [
-        "Analytics",
-        "Amazon Mwaa"
-      ],
-      "services": [
-        "MWAA"
-      ],
-      "tags": [
-        "analytics",
-        "amazon mwaa",
-        "mwaa"
       ],
       "isNew": false
     }
