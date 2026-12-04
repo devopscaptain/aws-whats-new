@@ -1,7 +1,33 @@
 {
-  "lastUpdated": "2026-12-03T09:52:52.583Z",
+  "lastUpdated": "2026-12-04T16:40:44.206Z",
   "itemCount": 500,
   "items": [
+    {
+      "id": "319e4e6e090b36a6",
+      "title": "AWS Cloud WAN now supports Policy Dry Run",
+      "description": "AWS Cloud WAN now supports Policy Dry Run. You can preview the impact of a core network policy change before it goes live. As global networks grow across Regions, segments, and hybrid connections, one policy update can affect connectivity everywhere. Dry Run lets you validate changes safely, catch misconfigurations before they cause outages, and make changes to your network with confidence. Dry Run compares the routes your new policy version would produce with the routes in effect today, in every segment, network function group, and edge location. It marks each route as added, removed, modifie",
+      "descriptionHtml": "&lt;p&gt;AWS Cloud WAN now supports Policy Dry Run. You can preview the impact of a core network policy change before it goes live. As global networks grow across Regions, segments, and hybrid connections, one policy update can affect connectivity everywhere. Dry Run lets you validate changes safely, catch misconfigurations before they cause outages, and make changes to your network with confidence.&lt;/p&gt;\n&lt;p&gt;Dry Run compares the routes your new policy version would produce with the routes in effect today, in every segment, network function group, and edge location. It marks each route as added, removed, modified, or unmodified, and flags overlapping routes. For a network-wide view, you can onboard AWS Ops Agent for networking to get an impact summary of the Regions, attachments, and routes that change, broken down by segment. You can also ask Network Agent more detailed questions about your latest dry run. Dry Run is read-only. It never changes how traffic is forwarded, and it doesn't block deployment. Core network owners can run it on any policy version that's ready to deploy, using the AWS Console, AWS CLI, or AWS SDKs.&lt;/p&gt;\n&lt;p&gt;AWS Cloud WAN Policy Dry Run is available in all AWS Regions where AWS Cloud WAN is available. To learn more, see the &lt;a href=\"https://docs.aws.amazon.com/network-manager/latest/cloudwan/what-is-cloudwan.html#cloudwan-policy-dry-run-impact-summary\" target=\"_blank\"&gt;AWS Cloud WAN User Guide&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-cloud-wan-policy-dry-run/",
+      "publishedAt": "2026-12-02T20:00:00.000Z",
+      "updatedAt": "2026-12-02T20:00:00.000Z",
+      "categories": [
+        "AWS Cloud Wan",
+        "Amazon Vpc",
+        "Networking And Content Delivery",
+        "Networking"
+      ],
+      "services": [
+        "VPC"
+      ],
+      "tags": [
+        "aws cloud wan",
+        "amazon vpc",
+        "networking and content delivery",
+        "networking",
+        "vpc"
+      ],
+      "isNew": true
+    },
     {
       "id": "d4f2624e8a254391",
       "title": "AWS Ops Agent code change risk analysis is now generally available",
@@ -2026,21 +2052,21 @@
       "id": "896464808d69a4e8",
       "title": "AWS Systems Manager Cloud Extensions is now generally available",
       "description": "AWS Systems Manager Cloud Extensions is now generally available, a capability of AWS Systems Manager that runs AWS-authored logic directly in your compute environments. Cloud Extensions are lightweight components that run alongside your applications on AWS Lambda functions and any OCI-compliant container workload. Your application sends its calls for an AWS service to a local extension, which answers many of them from a local cache in microseconds instead of making a network round trip. The AWS service team that owns each AWS service builds and maintains its extension, applying best practices ",
-      "descriptionHtml": "&lt;p&gt;&lt;a href=\"https://aws.amazon.com/systems-manager/cloudextensions/\"&gt;AWS Systems Manager Cloud Extensions&lt;/a&gt; is now generally available, a capability of AWS Systems Manager that runs AWS-authored logic directly in your compute environments. Cloud Extensions are lightweight components that run alongside your applications on AWS Lambda functions and any OCI-compliant container workload. Your application sends its calls for an AWS service to a local extension, which answers many of them from a local cache in microseconds instead of making a network round trip.&lt;/p&gt; \n&lt;p&gt;The AWS service team that owns each AWS service builds and maintains its extension, applying best practices for caching, handling request limits, and maintaining static stability when the network is congested or unavailable. Use cases include local caching for AWS Parameter Store and fleet-wide secrets management with no downtime. You manage all extensions through one runtime: group extensions into profiles, approve capabilities, and choose whether extensions update automatically or stay pinned to a specific version.&lt;/p&gt; \n&lt;p&gt;You can set up Cloud Extensions in the Systems Manager console, with the AWS CLI, CloudFormation, Cloud Development Kit (CDK), or with an AI agent. There is no additional charge for Cloud Extensions; you pay only for the AWS services that your extensions call.&lt;/p&gt; \n&lt;p&gt;Cloud Extensions is supported in all AWS commercial regions. To get started, see the &lt;a href=\"https://docs.aws.amazon.com/systems-manager/latest/userguide/what-is-systems-manager.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;AWS Systems Manager Cloud Extensions User Guide&lt;/a&gt;.&lt;/p&gt;",
+      "descriptionHtml": "&lt;p&gt;&lt;a href=\"https://aws.amazon.com/systems-manager/cloudextensions/\"&gt;AWS Systems Manager Cloud Extensions&lt;/a&gt; is now generally available, a capability of AWS Systems Manager that runs AWS-authored logic directly in your compute environments. Cloud Extensions are lightweight components that run alongside your applications on AWS Lambda functions and any OCI-compliant container workload. Your application sends its calls for an AWS service to a local extension, which answers many of them from a local cache in microseconds instead of making a network round trip.&lt;/p&gt; \n&lt;p&gt;The AWS service team that owns each AWS service builds and maintains its extension, applying best practices for caching, handling request limits, and maintaining static stability when the network is congested or unavailable. Use cases include local caching for AWS Parameter Store and fleet-wide secrets management with no downtime. You manage all extensions through one runtime: group extensions into profiles, approve capabilities, and choose whether extensions update automatically or stay pinned to a specific version.&lt;/p&gt; \n&lt;p&gt;You can set up Cloud Extensions in the Systems Manager console, with the AWS CLI, CloudFormation, Cloud Development Kit (CDK), or with an AI agent. There is no additional charge for Cloud Extensions; you pay only for the AWS services that your extensions call.&lt;/p&gt; \n&lt;p&gt;Cloud Extensions is supported in all AWS commercial regions. To get started, see the &lt;a href=\"https://docs.aws.amazon.com/systems-manager/latest/userguide/cloud-extensions.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;AWS Systems Manager Cloud Extensions User Guide&lt;/a&gt;.&lt;/p&gt;",
       "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/systems-manager-cloud-extensions-ga/",
       "publishedAt": "2026-11-29T08:00:00.000Z",
       "updatedAt": "2026-11-29T08:00:00.000Z",
       "categories": [
-        "AWS Systems Manager",
-        "AWS Lambda"
+        "AWS Lambda",
+        "AWS Systems Manager"
       ],
       "services": [
         "Lambda",
         "Systems Manager"
       ],
       "tags": [
-        "aws systems manager",
         "aws lambda",
+        "aws systems manager",
         "lambda",
         "systems manager"
       ],
@@ -10936,28 +10962,6 @@
         "amazon bedrock",
         "bedrock",
         "claude"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "a011f71e32ab58ed",
-      "title": "Amazon Connect Customer launches evaluation form templates",
-      "description": "Amazon Connect Customer now provides evaluation form templates so managers don't have to build forms from scratch, reducing the time to deploy automated evaluations of human and AI agent performance. These templates cover typical customer interaction scenarios: customer service, inbound sales, and self-service. Each template assesses human and AI agent behaviors. For example, the customer service template includes questions such as \"Did the agent show empathy toward the customer's issue?\" Templates also include questions that assess business outcomes such as customer satisfaction and attrition",
-      "descriptionHtml": "&lt;p&gt;Amazon Connect Customer now provides evaluation form templates so managers don't have to build forms from scratch, reducing the time to deploy automated evaluations of human and AI agent performance. These templates cover typical customer interaction scenarios: customer service, inbound sales, and self-service. Each template assesses human and AI agent behaviors. For example, the customer service template includes questions such as \"Did the agent show empathy toward the customer's issue?\" Templates also include questions that assess business outcomes such as customer satisfaction and attrition risk, so managers can see how agent behaviors relate to outcomes. Managers can use the templates as-is or customize them before deploying.&lt;/p&gt; \n&lt;p&gt;This feature is available in the following AWS Regions: US East (N. Virginia), US West (Oregon), Canada (Central), Europe (Frankfurt), Europe (London), Asia Pacific (Singapore), Asia Pacific (Sydney), and Asia Pacific (Tokyo). To learn more, visit our &lt;a href=\"https://docs.aws.amazon.com/connect/latest/adminguide/create-evaluation-forms.html#step-title\"&gt;documentation&lt;/a&gt; and our &lt;a href=\"https://aws.amazon.com/products/connect/customer/conversational-analytics/\"&gt;webpage&lt;/a&gt;. For Amazon Connect Customer pricing, visit our &lt;a href=\"https://aws.amazon.com/products/connect/customer/pricing/?trk=758059ab-77e5-44fc-8a4a-1be845ee42b9&amp;amp;sc_channel=ps&amp;amp;ef_id=Cj0KCQiA-8XXBhDaARIsADnEOrC6AcGdc359ptTkUc4LUTvbjzEeQ5z7gYhB7FnoadVenwtyW0c3VoAaApRdEALw_wcB:G:s&amp;amp;gclid=Cj0KCQiA-8XXBhDaARIsADnEOrC6AcGdc359ptTkUc4LUTvbjzEeQ5z7gYhB7FnoadVenwtyW0c3VoAaApRdEALw_wcB\"&gt;pricing&lt;/a&gt; page.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-connect-customer-evaluation-form-templates/",
-      "publishedAt": "2026-11-09T18:00:00.000Z",
-      "updatedAt": "2026-11-09T18:00:00.000Z",
-      "categories": [
-        "Amazon Connect",
-        "Contact Center"
-      ],
-      "services": [
-        "Connect"
-      ],
-      "tags": [
-        "amazon connect",
-        "contact center",
-        "connect"
       ],
       "isNew": false
     }
