@@ -1,7 +1,33 @@
 {
-  "lastUpdated": "2026-12-07T21:28:34.174Z",
+  "lastUpdated": "2026-12-08T20:03:36.967Z",
   "itemCount": 500,
   "items": [
+    {
+      "id": "0f0e9f4ab63e39ad",
+      "title": "Amazon MSK Express brokers now support Apache Kafka DeleteRecords API",
+      "description": "Amazon Managed Streaming for Apache Kafka ( Amazon MSK ) now supports the DeleteRecords API on Express brokers. DeleteRecords API allows applications to delete records before a specified offset in a topic partition. This allows customers to reduce storage costs by removing data that has been consumed by downstream applications. MSK Express Brokers are designed to deliver up to 3x more throughput per broker, scale up to 20x faster, and reduce recovery time by 90% compared to Standard Brokers running Apache Kafka. With this launch, customers can now use Kafka Streams applications on Express to p",
+      "descriptionHtml": "&lt;p&gt;Amazon Managed Streaming for Apache Kafka (&lt;a href=\"https://aws.amazon.com/msk/features/express-brokers-for-amazon-msk/\"&gt;Amazon MSK&lt;/a&gt;) now supports the DeleteRecords API on Express brokers. DeleteRecords API allows applications to delete records before a specified offset in a topic partition. This allows customers to reduce storage costs by removing data that has been consumed by downstream applications.&lt;/p&gt; \n&lt;p&gt;MSK Express Brokers are designed to deliver up to 3x more throughput per broker, scale up to 20x faster, and reduce recovery time by 90% compared to Standard Brokers running Apache Kafka. With this launch, customers can now use Kafka Streams applications on Express to purge processed data from repartition topics. These applications can clean up that data as required, preventing unnecessary data accumulation and storage charges.&lt;/p&gt; \n&lt;p&gt;DeleteRecords API support is available for new and existing clusters in all &lt;a href=\"https://aws.amazon.com/about-aws/global-infrastructure/regional-product-services/\"&gt;AWS Regions&lt;/a&gt; where Express brokers are available, at no additional cost. You can use the API through existing Kafka tools, including kafka-delete-records.sh. To learn more, see the &lt;a href=\"https://docs.aws.amazon.com/msk/latest/developerguide/what-is-msk.html\"&gt;Amazon MSK Developer Guide&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/msk-express-deleterecords-api/",
+      "publishedAt": "2026-12-07T22:21:00.000Z",
+      "updatedAt": "2026-12-07T22:21:00.000Z",
+      "categories": [
+        "AWS Govcloud Us",
+        "Amazon Msk",
+        "Analytics"
+      ],
+      "services": [
+        "MSK",
+        "Kafka"
+      ],
+      "tags": [
+        "aws govcloud us",
+        "amazon msk",
+        "analytics",
+        "msk",
+        "kafka"
+      ],
+      "isNew": true
+    },
     {
       "id": "a2d2b6ee3612802a",
       "title": "AWS Direct Connect announces new location near Columbus, Ohio",
@@ -198,6 +224,100 @@
         "aws govcloud us",
         "amazon connect",
         "connect"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "ffd245f74a98c607",
+      "title": "AWS Free Tier adds new ways to earn credits with AWS Amplify and Amazon DynamoDB",
+      "description": "New AWS customers can now earn AWS Free Tier credits with two new activities: deploying a full-stack web app with AWS Amplify and creating a table with Amazon DynamoDB. Each activity guides you step by step from the AWS Console Home so you can get hands-on with AWS services. With seven activities available, choose any five and earn USD $20 for each, up to USD $100 in additional credits, on top of the USD $100 you receive when you sign up.. In the Amplify activity, you launch a React, Next.js, Astro, or Nuxt app with a managed database and user sign-in. You can deploy from Git, from a zip file,",
+      "descriptionHtml": "&lt;p&gt;New AWS customers can now earn AWS Free Tier credits with two new activities: deploying a full-stack web app with AWS Amplify and creating a table with Amazon DynamoDB. Each activity guides you step by step from the AWS Console Home so you can get hands-on with AWS services. With seven activities available, choose any five and earn USD $20 for each, up to USD $100 in additional credits, on top of the USD $100 you receive when you sign up..&lt;/p&gt;\n&lt;p&gt;In the Amplify activity, you launch a React, Next.js, Astro, or Nuxt app with a managed database and user sign-in. You can deploy from Git, from a zip file, or with an AI agent, and Amplify builds and hosts the app with no servers to manage. In the DynamoDB activity, you create a table and learn the essential settings for a serverless, fully managed NoSQL database.&lt;/p&gt;\n&lt;p&gt;The activities are available to new customers on the Free account plan and the Paid account plan. You can find them in the Explore AWS widget on the AWS Console Home dashboard.&lt;/p&gt;\n&lt;p&gt;To learn more, see &lt;a href=\"https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/free-tier-plans-activities.html\" target=\"_blank\"&gt;Earning additional credits&lt;/a&gt; in the AWS Billing User Guide, or visit &lt;a href=\"https://aws.amazon.com/free/\"&gt;AWS Free Tier&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/free-tier-credits-amplify-dynamodb/",
+      "publishedAt": "2026-12-07T08:00:00.000Z",
+      "updatedAt": "2026-12-07T08:00:00.000Z",
+      "categories": [
+        "Amazon Dynamodb",
+        "Free Tier",
+        "AWS Amplify",
+        "AWS Account Billing"
+      ],
+      "services": [
+        "DynamoDB",
+        "Amplify"
+      ],
+      "tags": [
+        "amazon dynamodb",
+        "free tier",
+        "aws amplify",
+        "aws account billing",
+        "dynamodb",
+        "amplify"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "e5b1ea2a2cdb9072",
+      "title": "AWS IoT Core now supports custom domain names for the AWS IoT credential provider",
+      "description": "AWS IoT Core now enables you to use configurable endpoints , including custom domain names, when your devices request temporary credentials from the AWS IoT credential provider to securely call other AWS services. Your devices can now use domains you own for both messaging and credentials, and hence AWS endpoint names need not be hard coded into device firmware. This makes it easier to manage, migrate, and scale your device fleet. The AWS IoT credential provider lets devices exchange their X.509 certificates for temporary credentials from AWS Security Token Service (AWS STS). Devices then use ",
+      "descriptionHtml": "&lt;p&gt;&lt;a href=\"https://aws.amazon.com/iot-core/\"&gt;AWS IoT Core&lt;/a&gt; now enables you to use &lt;a href=\"https://docs.aws.amazon.com/iot/latest/developerguide/iot-custom-endpoints-configurable.html\" target=\"_blank\"&gt;configurable endpoints&lt;/a&gt;, including custom domain names, when your devices request temporary credentials from the &lt;a href=\"https://docs.aws.amazon.com/iot/latest/developerguide/authorizing-direct-aws.html\" target=\"_blank\"&gt;AWS IoT credential provider&lt;/a&gt; to securely call other AWS services. Your devices can now use domains you own for both messaging and credentials, and hence AWS endpoint names need not be hard coded into device firmware. This makes it easier to manage, migrate, and scale your device fleet.&lt;/p&gt; \n&lt;p&gt;The AWS IoT credential provider lets devices exchange their X.509 certificates for temporary credentials from &lt;a href=\"https://docs.aws.amazon.com/STS/latest/APIReference/Welcome.html\" target=\"_blank\"&gt;AWS Security Token Service&lt;/a&gt; (AWS STS). Devices then use these credentials to call AWS services such as &lt;a href=\"https://aws.amazon.com/kinesis/video-streams/\"&gt;Amazon Kinesis Video Streams&lt;/a&gt;&amp;nbsp;and &lt;a href=\"https://aws.amazon.com/s3/\"&gt;Amazon Simple Storage Service&lt;/a&gt;. With the new launch, devices can use your own custom domain names to get credentials, the same way they already do for IoT messaging. This keeps your branding consistent and reduces the number of endpoints you configure on each device.&lt;/p&gt; \n&lt;p&gt;Configurable endpoint support for AWS IoT credential provider endpoint is available in all AWS Regions where AWS IoT Core is available. AWS IoT credential provider endpoints are supported at no additional charge. For more information, refer to the &lt;a href=\"https://docs.aws.amazon.com/iot/latest/developerguide/iot-domain-configuration-what-is.html\" target=\"_blank\"&gt;AWS IoT Core developer guide&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iot-custom-domain-credentials/",
+      "publishedAt": "2026-12-07T08:00:00.000Z",
+      "updatedAt": "2026-12-07T08:00:00.000Z",
+      "categories": [
+        "Internet Of Things"
+      ],
+      "services": [
+        "IoT Core"
+      ],
+      "tags": [
+        "internet of things",
+        "iot core"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "779e01715ff76977",
+      "title": "Amazon EC2 High Memory U7i instances now available in AWS Asia Pacific (New Zealand) region",
+      "description": "Amazon EC2 High Memory U7in-16TB instances (u7in-16tb.224xlarge) are now available in the AWS Asia Pacific (New Zealand) region. U7i instances are part of the AWS 7th generation and are powered by custom fourth generation Intel Xeon Scalable processors (Sapphire Rapids). U7in-16TB instances offer 16 TiB of DDR5 memory, enabling customers to scale transaction processing throughput in a fast growing data environment. U7in-16TB instances provide 896 vCPUs, up to 100 Gbps of Amazon EBS bandwidth for faster data loading and backups, and 200 Gbps of network bandwidth with support for ENA Express. U7",
+      "descriptionHtml": "&lt;p&gt;Amazon EC2 High Memory U7in-16TB instances (u7in-16tb.224xlarge) are now available in the AWS Asia Pacific (New Zealand) region. U7i instances are part of the AWS 7th generation and are powered by custom fourth generation Intel Xeon Scalable processors (Sapphire Rapids). U7in-16TB instances offer 16 TiB of DDR5 memory, enabling customers to scale transaction processing throughput in a fast growing data environment.&lt;/p&gt; \n&lt;p&gt;U7in-16TB instances provide 896 vCPUs, up to 100 Gbps of Amazon EBS bandwidth for faster data loading and backups, and 200 Gbps of network bandwidth with support for ENA Express. U7i instances are well suited for customers running mission critical in-memory databases such as SAP HANA, Oracle, and SQL Server.&lt;/p&gt; \n&lt;p&gt;To learn more about U7i instances, visit the &lt;a href=\"https://aws.amazon.com/ec2/instance-types/u7i/\" target=\"_blank\"&gt;Amazon EC2 U7i instances page&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-u7i-instances-new-zealand/",
+      "publishedAt": "2026-12-07T08:00:00.000Z",
+      "updatedAt": "2026-12-07T08:00:00.000Z",
+      "categories": [
+        "Compute",
+        "Amazon Ec2"
+      ],
+      "services": [
+        "EC2"
+      ],
+      "tags": [
+        "compute",
+        "amazon ec2",
+        "ec2"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "ed2aa8f9a79045b7",
+      "title": "Claude Sonnet 5.5 on Amazon Bedrock cross-Region inference is now available in Japan",
+      "description": "Anthropic's Claude Sonnet 5.5 is now available on Amazon Bedrock with Japan cross-Region inference. Customers in Asia Pacific (Tokyo) and Asia Pacific (Osaka) can now use Claude Sonnet 5.5 while keeping inference processing within Japan. With the Japan geographic inference profile, Amazon Bedrock routes requests between the Tokyo and Osaka Regions to help maintain throughput and availability during peak demand, while customer data stays within Japan. This helps organizations with data residency requirements, including those in financial services, healthcare, and the public sector, adopt Claude",
+      "descriptionHtml": "&lt;p&gt;Anthropic's Claude Sonnet 5.5 is now available on Amazon Bedrock with Japan cross-Region inference. Customers in Asia Pacific (Tokyo) and Asia Pacific (Osaka) can now use Claude Sonnet 5.5 while keeping inference processing within Japan.&lt;/p&gt;\n&lt;p&gt;With the Japan geographic inference profile, Amazon Bedrock routes requests between the Tokyo and Osaka Regions to help maintain throughput and availability during peak demand, while customer data stays within Japan. This helps organizations with data residency requirements, including those in financial services, healthcare, and the public sector, adopt Claude Sonnet 5.5 for coding, agentic workflows, and knowledge work. Claude Sonnet 5.5 is also available with Global cross-Region inference for workloads that need the highest throughput without geographic constraints.&lt;/p&gt;\n&lt;p&gt;To get started, use the inference profile ID jp.anthropic.claude-sonnet-5-5 from Asia Pacific (Tokyo) or Asia Pacific (Osaka). To learn more, see the Claude Sonnet 5.5 &lt;a href=\"https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-sonnet-5-5.html\" target=\"_blank\"&gt;model card&lt;/a&gt; and &lt;a href=\"https://docs.aws.amazon.com/bedrock/latest/userguide/models-region-compatibility.html\" target=\"_blank\"&gt;regional availability&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-5-5-japan-cris/",
+      "publishedAt": "2026-12-07T08:00:00.000Z",
+      "updatedAt": "2026-12-07T08:00:00.000Z",
+      "categories": [
+        "Artificial Intelligence",
+        "Amazon Bedrock"
+      ],
+      "services": [
+        "Bedrock",
+        "Claude"
+      ],
+      "tags": [
+        "artificial intelligence",
+        "amazon bedrock",
+        "bedrock",
+        "claude"
       ],
       "isNew": true
     },
@@ -601,7 +721,7 @@
         "artificial intelligence",
         "bedrock"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "d5d0ef7aee388591",
@@ -614,7 +734,7 @@
       "categories": [],
       "services": [],
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "77a8cbec03e0a22c",
@@ -633,7 +753,7 @@
         "developer tools",
         "security identity and compliance"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "5b9d2076e10515ab",
@@ -653,7 +773,7 @@
         "artificial intelligence",
         "bedrock"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "b6e1545864d990fc",
@@ -675,7 +795,7 @@
         "amazon bedrock",
         "bedrock"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "57fa81eabeb05306",
@@ -697,7 +817,7 @@
         "artificial intelligence",
         "bedrock"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "da25ec5d30737415",
@@ -719,7 +839,7 @@
         "amazon bedrock",
         "bedrock"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "a525dece854aa9c1",
@@ -743,7 +863,7 @@
         "bedrock",
         "claude"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "4b92bb4efab76047",
@@ -765,7 +885,7 @@
         "artificial intelligence",
         "bedrock"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "3bd1d8ed3e58284d",
@@ -787,7 +907,7 @@
         "amazon bedrock",
         "bedrock"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "82868a1554fbd3a5",
@@ -811,7 +931,7 @@
         "aws private certificate authority",
         "iam"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "8c4ac9f46756d409",
@@ -833,7 +953,7 @@
         "analytics",
         "athena"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "8d764a346300dd6f",
@@ -863,7 +983,7 @@
         "aws reinvent",
         "redshift"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "471385322166ed43",
@@ -887,7 +1007,7 @@
         "aws reinvent",
         "redshift"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "48e6f89559bbd565",
@@ -904,7 +1024,7 @@
       "tags": [
         "cost management"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "f2ef5213975f8c70",
@@ -925,7 +1045,7 @@
         "artificial intelligence",
         "security identity and compliance"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "29b11b4c825e5258",
@@ -947,7 +1067,7 @@
         "compute",
         "ec2"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "7fe584db041416e5",
@@ -966,7 +1086,7 @@
         "business productivity",
         "artificial intelligence"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "a2e05472b4086a9b",
@@ -979,7 +1099,7 @@
       "categories": [],
       "services": [],
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "81ff1631c83f428e",
@@ -1009,7 +1129,7 @@
         "bedrock",
         "glue"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "245bdc74fb0d8971",
@@ -1031,7 +1151,7 @@
         "artificial intelligence",
         "bedrock"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "ac3028e97a674292",
@@ -1059,7 +1179,7 @@
         "eks",
         "iam"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "8ad749092f044061",
@@ -1078,7 +1198,7 @@
         "aws security hub",
         "security identity and compliance"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "8260d09fd018cab5",
@@ -1097,7 +1217,7 @@
         "developer tools",
         "security identity and compliance"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "b2a7019bf0c31da3",
@@ -1117,7 +1237,7 @@
         "amazon ec2",
         "ec2"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "2b3a5bba44c39d5a",
@@ -1141,7 +1261,7 @@
         "amazon ec2",
         "ec2"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "403eb1f0e712c8a6",
@@ -1173,7 +1293,7 @@
         "iam",
         "bedrock"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "935f1677a27f9c81",
@@ -1201,7 +1321,7 @@
         "cloudtrail",
         "config"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "93eaca8a131a7efa",
@@ -1227,7 +1347,7 @@
         "storage",
         "ec2"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "185c2d40e5c3678f",
@@ -1248,7 +1368,7 @@
         "security identity and compliance",
         "developer tools"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "85aa9b144cc34285",
@@ -1272,7 +1392,7 @@
         "security identity and compliance",
         "iam"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "efda143af55960fd",
@@ -1298,7 +1418,7 @@
         "elastic fabric adapter",
         "ec2"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "2cd33ed19623cee3",
@@ -1320,7 +1440,7 @@
         "amazon ec2",
         "ec2"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "a469918909436a50",
@@ -1346,7 +1466,7 @@
         "developer tools",
         "cloudwatch"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "a0104beaab15d994",
@@ -10831,108 +10951,6 @@
         "databases",
         "amazon rds",
         "rds"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "4d7ea72d9134411b",
-      "title": "AWS Partner Central now provides an improved business planning experience",
-      "description": "AWS Partner Central now offers a new business planning experience in the AWS Console. AWS Partners can initiate plans for growing their AWS business or collaborate on plans initiated by AWS teams. Partners can collaborate with AWS partner development, technology, marketing, and specialist teams to define plan narratives, goals, and initiatives. AI-assisted plan readiness scores help partners identify areas to improve, while real-time tracking shows progress against goals. Partners can also add attachments and export plans to prepare for business reviews. Partners can use application programmin",
-      "descriptionHtml": "&lt;p&gt;AWS Partner Central now offers a new business planning experience in the AWS Console. AWS Partners can initiate plans for growing their AWS business or collaborate on plans initiated by AWS teams.&lt;/p&gt; \n&lt;p&gt;Partners can collaborate with AWS partner development, technology, marketing, and specialist teams to define plan narratives, goals, and initiatives. AI-assisted plan readiness scores help partners identify areas to improve, while real-time tracking shows progress against goals. Partners can also add attachments and export plans to prepare for business reviews.&lt;/p&gt; \n&lt;p&gt;Partners can use application programming interfaces (APIs) and software development kits (SDKs) to integrate business planning into their workflows. Programmatic notifications are also available.&lt;/p&gt; \n&lt;p&gt;Business planning is available to AWS Partners who are actively engaged with AWS Partner management teams. AWS Partner Central is available in the US East (N. Virginia) Region. To get started, sign in to &lt;a href=\"https://us-east-1.console.aws.amazon.com/partnercentral/dashboard\"&gt;AWS Partner Central&lt;/a&gt; and choose Business Plan.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/partner-central-business-planning/",
-      "publishedAt": "2026-11-10T16:00:00.000Z",
-      "updatedAt": "2026-11-10T16:00:00.000Z",
-      "categories": [
-        "Partner Network",
-        "AWS Marketplace"
-      ],
-      "services": [],
-      "tags": [
-        "partner network",
-        "aws marketplace"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "8cf6295a2f8c37b7",
-      "title": "Amazon S3 Access Grants now support listing grants across multiple AWS accounts",
-      "description": "Amazon S3 Access Grants can now discover and list all your grants across multiple AWS accounts with a single API call, eliminating the need to query each account separately. A single ListCallerAccessGrants call returns grants from your own S3 Access Grants instance and every instance shared with you, giving you a complete view of the S3 data you can access. By setting the new InstanceScope parameter to ALL in your ListCallerAccessGrants request, S3 Access Grants queries every instance shared with you through AWS Resource Access Manager (AWS RAM) and returns all the grants in one combined respo",
-      "descriptionHtml": "&lt;p&gt;Amazon S3 Access Grants can now discover and list all your grants across multiple AWS accounts with a single API call, eliminating the need to query each account separately. A single &lt;i&gt;ListCallerAccessGrants&lt;/i&gt; call returns grants from your own S3 Access Grants instance and every instance shared with you, giving you a complete view of the S3 data you can access.&lt;/p&gt; \n&lt;p&gt;By setting the new &lt;i&gt;InstanceScope&lt;/i&gt; parameter to &lt;i&gt;ALL&lt;/i&gt; in your &lt;i&gt;ListCallerAccessGrants&lt;/i&gt; request, S3 Access Grants queries every instance shared with you through AWS Resource Access Manager (AWS RAM) and returns all the grants in one combined response, each identifying the account that owns it. Additionally, when you request credentials with &lt;i&gt;GetDataAccess&lt;/i&gt; for an S3 path and set &lt;i&gt;InstanceScope&lt;/i&gt; to &lt;i&gt;ALL&lt;/i&gt;, S3 Access Grants locates the owning account for you, routes the request to its instance, and returns credentials for the matching grant.&lt;/p&gt; \n&lt;p&gt;This capability is now available in all AWS Regions where S3 Access Grants is available, at no additional cost. You can use the AWS SDK, API, or CLI to list and access grants across accounts. To learn more, visit the &lt;a href=\"https://aws.amazon.com/s3/features/access-grants/\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;S3 Access Grants overview page&lt;/a&gt; and the &lt;a href=\"https://docs.aws.amazon.com/AmazonS3/latest/userguide/access-grants-list-grants.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;S3 documentation&lt;/a&gt;.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-access-grants-list-across-regions/",
-      "publishedAt": "2026-11-10T14:00:00.000Z",
-      "updatedAt": "2026-11-10T14:00:00.000Z",
-      "categories": [
-        "Storage",
-        "Amazon S3"
-      ],
-      "services": [
-        "S3"
-      ],
-      "tags": [
-        "storage",
-        "amazon s3",
-        "s3"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "571dbac2a0599700",
-      "title": "Amazon Bedrock adds bedrock-runtime endpoint support for Daybreak models",
-      "description": "Eligible customers can now access OpenAI’s specialized cybersecurity models Daybreak Red: GPT-5.6 Cyber and Daybreak Blue: GPT-5.6 Sol through the bedrock-runtime endpoint on Amazon Bedrock. Daybreak Blue is the starting point for most security teams across defensive workflows, including vulnerability discovery, detection engineering, and incident response. Daybreak Red is designed for advanced, authorized tasks such as vulnerability research, exploit reproduction, and mitigation development. For these tasks, a lower refusal threshold, matched by stronger identity verification, monitoring, and",
-      "descriptionHtml": "&lt;p&gt;Eligible customers can now access OpenAI’s specialized cybersecurity models Daybreak Red: GPT-5.6 Cyber and Daybreak Blue: GPT-5.6 Sol through the bedrock-runtime endpoint on Amazon Bedrock.&lt;br&gt; &lt;br&gt; Daybreak Blue is the starting point for most security teams across defensive workflows, including vulnerability discovery, detection engineering, and incident response. Daybreak Red is designed for advanced, authorized tasks such as vulnerability research, exploit reproduction, and mitigation development. For these tasks, a lower refusal threshold, matched by stronger identity verification, monitoring, and access controls, improves the speed and depth of an investigation. Your inference data is not used for model training, and neither model requires you to opt in to sharing your data with OpenAI.&lt;br&gt; &lt;br&gt; On the bedrock-runtime endpoint, the models are available through US and Global cross-Region inference (CRIS) profiles. Access to the models requires enrollment in &lt;a href=\"https://openai.com/form/enterprise-trusted-access-for-cyber/\"&gt;Daybreak access&lt;/a&gt; from OpenAI. To enroll, contact OpenAI or reach out to your AWS account team for guidance on eligibility. Once approved, work with your account team to request access on AWS. For regional availability through the bedrock-mantle endpoint and more information, view the&lt;a href=\"https://docs.aws.amazon.com/bedrock/latest/userguide/model-cards-openai.html\"&gt; documentation.&lt;/a&gt;&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/openai-gpt-daybreak-on-amazon-bedrock-runtime/",
-      "publishedAt": "2026-11-10T10:14:00.000Z",
-      "updatedAt": "2026-11-10T10:14:00.000Z",
-      "categories": [
-        "Artificial Intelligence",
-        "Amazon Bedrock"
-      ],
-      "services": [
-        "Bedrock"
-      ],
-      "tags": [
-        "artificial intelligence",
-        "amazon bedrock",
-        "bedrock"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "5c830fbc22a937a3",
-      "title": "Amazon S3 Tables now support S3 server access logging",
-      "description": "Amazon S3 Tables now support server access logging, providing you detailed records of the requests made to your table buckets. You can now track table operations, namespace management, and data access to support security audits, access analysis, and cost attribution. Log delivery is available at no additional cost, and you pay only for the storage of the log files. When you enable server access logging on a table bucket, S3 delivers logs for requests to all tables and namespaces in that bucket to a general purpose bucket in the same account and Region. Each record captures the requester, opera",
-      "descriptionHtml": "&lt;p&gt;Amazon S3 Tables now support server access logging, providing you detailed records of the requests made to your table buckets. You can now track table operations, namespace management, and data access to support security audits, access analysis, and cost attribution. Log delivery is available at no additional cost, and you pay only for the storage of the log files.&lt;/p&gt; \n&lt;p&gt;When you enable server access logging on a table bucket, S3 delivers logs for requests to all tables and namespaces in that bucket to a general purpose bucket in the same account and Region. Each record captures the requester, operation, table name, namespace, response status, and request timing, using the same space-delimited format as S3 server access logs for general purpose buckets. This lets you reuse your existing log analysis workflows to query S3 Table logs with any query engine of your choice such as Amazon Athena and DuckDB.&lt;/p&gt; \n&lt;p&gt;Server access logging for S3 Tables is available in all &lt;a href=\"https://docs.aws.amazon.com/AmazonS3/latest/userguide/s3-tables-regions-quotas.html#s3-tables-regions\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;AWS Regions&lt;/a&gt; where S3 Tables are available. You can enable it using the AWS Management Console, AWS CLI, AWS SDKs, or AWS CloudFormation. To learn more, visit the &lt;a href=\"https://aws.amazon.com/s3/features/tables/\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;S3 Tables overview page&lt;/a&gt; and &lt;a href=\"https://docs.aws.amazon.com/AmazonS3/latest/userguide/s3-tables-server-logs\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;S3 Tables server access logging&lt;/a&gt; in the Amazon S3 User Guide.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-tables-server-access-logging/",
-      "publishedAt": "2026-11-10T08:00:00.000Z",
-      "updatedAt": "2026-11-10T08:00:00.000Z",
-      "categories": [
-        "Storage",
-        "Amazon Simple Storage Service"
-      ],
-      "services": [
-        "S3"
-      ],
-      "tags": [
-        "storage",
-        "amazon simple storage service",
-        "s3"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "c9a9a80017154832",
-      "title": "AWS Marketplace SaaS free trials now convert automatically to paid subscriptions",
-      "description": "Today, AWS Marketplace announces that free trials of usage-based software as a service (SaaS) products can now convert automatically to paid subscriptions. When a free trial ends, the buyer's subscription continues at the seller's usage-based pricing, so buyers pay only for what they use after the trial. This helps sellers turn more trial users into paying customers. Buyers get a simple way to evaluate software before they buy, with no new subscription and no interruption in access. Sellers can offer a free trial of 7 to 90 days that converts to a paid subscription at the price they set. For e",
-      "descriptionHtml": "&lt;p&gt;Today,&amp;nbsp;&lt;a href=\"https://aws.amazon.com/marketplace\"&gt;AWS Marketplace&lt;/a&gt; announces that free trials of usage-based software as a service (SaaS) products can now convert automatically to paid subscriptions. When a free trial ends, the buyer's subscription continues at the seller's usage-based pricing, so buyers pay only for what they use after the trial. This helps sellers turn more trial users into paying customers. Buyers get a simple way to evaluate software before they buy, with no new subscription and no interruption in access.&lt;/p&gt; \n&lt;p&gt;Sellers can offer a free trial of 7 to 90 days that converts to a paid subscription at the price they set. For example, a data team can try an analytics product for 30 days and, if it meets their needs, keep using it after the trial ends. Buyers see the trial length, conversion date, and pricing before they subscribe. They receive reminder emails before the trial converts and can cancel at any time before conversion at no charge.&lt;/p&gt; \n&lt;p&gt;Sellers can create a free trial in AWS Partner Central, or update an existing free trial offer to convert automatically. This capability is available for public offers in all AWS Regions where AWS Marketplace is available.&lt;/p&gt; \n&lt;p&gt;To learn more, see the&amp;nbsp;&lt;a href=\"https://docs.aws.amazon.com/marketplace/latest/userguide/saas-free-trials.html\"&gt;AWS Marketplace Seller Guide&lt;/a&gt; and the &lt;a href=\"https://docs.aws.amazon.com/marketplace/latest/buyerguide/saas-free-trials.html\"&gt;AWS Marketplace Buyer Guide&lt;/a&gt;.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-marketplace-free-trial-conversion/",
-      "publishedAt": "2026-11-10T08:00:00.000Z",
-      "updatedAt": "2026-11-10T08:00:00.000Z",
-      "categories": [
-        "AWS Marketplace"
-      ],
-      "services": [],
-      "tags": [
-        "aws marketplace"
       ],
       "isNew": false
     }
