@@ -1,7 +1,160 @@
 {
-  "lastUpdated": "2026-12-11T01:11:12.508Z",
+  "lastUpdated": "2026-12-12T01:13:10.666Z",
   "itemCount": 500,
   "items": [
+    {
+      "id": "c2dff0e6c705d555",
+      "title": "OpenAI GPT-6.3 Astra is generally available on Amazon Bedrock",
+      "description": "Today, AWS announces the general availability of OpenAI GPT-6.3 Astra, the new flagship model for complex coding, visual design, and professional work, on Amazon Bedrock. The successor to GPT-6.2 Astra, it's smarter, faster, and designed to carry context across revisions, collaborate with less direction, and complete more challenging professional work across coding, visual design, engineering, finance, legal, tax, and data analysis workflows. Use GPT-6.3 Astra for demanding projects that require sustained reasoning and expert judgment, such as investigating complex codebases, reconciling compe",
+      "descriptionHtml": "&lt;p&gt;Today, AWS announces the general availability of OpenAI GPT-6.3 Astra, the new flagship model for complex coding, visual design, and professional work, on Amazon Bedrock. The successor to GPT-6.2 Astra, it's smarter, faster, and designed to carry context across revisions, collaborate with less direction, and complete more challenging professional work across coding, visual design, engineering, finance, legal, tax, and data analysis workflows. &lt;/p&gt; \n&lt;p&gt;Use GPT-6.3 Astra for demanding projects that require sustained reasoning and expert judgment, such as investigating complex codebases, reconciling competing inputs, analyzing documents and data, and creating professional deliverables. The model is designed to produce useful results with fewer detailed instructions and iterations, improving token efficiency and helping lower cost per task. With Amazon Bedrock, customers can use AWS capabilities to secure workloads, govern access, monitor usage, and audit model invocation activity. &lt;/p&gt; \n&lt;p&gt;You can get started in the Amazon Bedrock console or programmatically through supported Amazon Bedrock APIs. For information about supported AWS Regions, endpoints, APIs, features, inference profiles refer to the &lt;a href=\"https://docs.aws.amazon.com/bedrock/latest/userguide/model-cards-openai.html\"&gt;Amazon Bedrock documentation.&lt;/a&gt; For pricing information, see &lt;a href=\"https://aws.amazon.com/bedrock/pricing/\"&gt;Amazon Bedrock pricing.&lt;/a&gt;&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-gpt-6-3-astra-on-amazon-bedrock/",
+      "publishedAt": "2026-12-11T18:54:00.000Z",
+      "updatedAt": "2026-12-11T18:54:00.000Z",
+      "categories": [
+        "Amazon Bedrock",
+        "Artificial Intelligence"
+      ],
+      "services": [
+        "Bedrock"
+      ],
+      "tags": [
+        "amazon bedrock",
+        "artificial intelligence",
+        "bedrock"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "6422829fecfc574a",
+      "title": "Amazon Aurora DSQL now supports AWS CloudFormation for CDC streams",
+      "description": "Amazon Aurora DSQL now supports AWS CloudFormation for change data capture (CDC) streams. With the new AWS::DSQL::Stream resource, you can manage CDC streams as code, in the same stack as your cluster and its Kinesis target. A CDC stream delivers committed changes to a Kinesis data stream in your account, as one JSON record for each row with a net change. Using a CloudFormation template, you can pass the Aurora DSQL stream ARN and ID to other resources or stack outputs. You can update a stream's tags in place, and on a multi-Region cluster, a single stream in any one Region captures the change",
+      "descriptionHtml": "&lt;p&gt;&lt;a href=\"https://aws.amazon.com/rds/aurora/dsql/\"&gt;Amazon Aurora DSQL&lt;/a&gt; now supports AWS CloudFormation for change data capture (CDC) streams. With the new AWS::DSQL::Stream resource, you can manage CDC streams as code, in the same stack as your cluster and its Kinesis target.&lt;/p&gt; \n&lt;p&gt;A CDC stream delivers committed changes to a Kinesis data stream in your account, as one JSON record for each row with a net change. Using a CloudFormation template, you can pass the Aurora DSQL stream ARN and ID to other resources or stack outputs. You can update a stream's tags in place, and on a multi-Region cluster, a single stream in any one Region captures the changes committed in every Region of the cluster. The Aurora DSQL User Guide includes an example template that creates the Kinesis data stream, the IAM role, and the CDC stream for an existing cluster.&lt;/p&gt; \n&lt;p&gt;CloudFormation support for CDC streams is available in all &lt;a href=\"https://aws.amazon.com/about-aws/global-infrastructure/regional-product-services/\"&gt;AWS Regions&lt;/a&gt; where Aurora DSQL is available. Standard &lt;a href=\"https://aws.amazon.com/rds/aurora/dsql/pricing/\"&gt;Aurora DSQL&lt;/a&gt; and Amazon Kinesis Data Streams charges apply. To learn more, see &lt;a href=\"https://docs.aws.amazon.com/aurora-dsql/latest/userguide/cdc-setup-cfn.html\"&gt;Configuring Aurora DSQL CDC streams using AWS CloudFormation&lt;/a&gt; in the Aurora DSQL User Guide and &lt;a href=\"https://docs.aws.amazon.com/AWSCloudFormation/latest/TemplateReference/aws-resource-dsql-stream.html\"&gt;AWS::DSQL::Stream&lt;/a&gt; in the AWS CloudFormation Template Reference.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-cloudformation-cdc-streams/",
+      "publishedAt": "2026-12-11T16:56:00.000Z",
+      "updatedAt": "2026-12-11T16:56:00.000Z",
+      "categories": [
+        "Databases"
+      ],
+      "services": [
+        "Aurora",
+        "CloudFormation"
+      ],
+      "tags": [
+        "databases",
+        "aurora",
+        "cloudformation"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "3e47f191cb7d0ee4",
+      "title": "Amazon RDS for SQL Server and Oracle now support cross-Region automated backups on additional storage volumes",
+      "description": "Amazon RDS for SQL Server and Amazon RDS for Oracle now support cross-Region automated backups for DB instances that use additional storage volumes . Cross-Region automated backups provide an additional mechanism for disaster recovery on Amazon RDS databases. Additional storage volumes allow you to add up to three additional volumes to increase your storage capacity up to 256 TiB. With cross-Region automated backup, you set up backup replication between your source and target AWS Region with a few steps. RDS then copies your automated snapshots and transaction logs to the target Region as soon",
+      "descriptionHtml": "&lt;p&gt;&lt;a href=\"https://aws.amazon.com/rds/sqlserver/\" target=\"_blank\"&gt;&lt;u&gt;Amazon RDS for SQL Server&lt;/u&gt;&lt;/a&gt; and &lt;a href=\"https://aws.amazon.com/rds/oracle/\" target=\"_blank\"&gt;&lt;u&gt;Amazon RDS for Oracle&lt;/u&gt;&lt;/a&gt; now support cross-Region automated backups for DB instances that use &lt;a href=\"https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_PIOPS.ModifyingExisting.AdditionalVolumes.html\" target=\"_blank\"&gt;&lt;u&gt;additional storage volumes&lt;/u&gt;&lt;/a&gt;. Cross-Region automated backups provide an additional mechanism for disaster recovery on Amazon RDS databases.&lt;/p&gt; \n&lt;p&gt;Additional storage volumes allow you to add up to three additional volumes to increase your storage capacity up to 256 TiB. With cross-Region automated backup, you set up backup replication between your source and target AWS Region with a few steps. RDS then copies your automated snapshots and transaction logs to the target Region as soon as they are ready, so there is no copy process for you to manage. As transaction logs are uploaded to the target AWS Region frequently, you can achieve a Recovery Point Objective (RPO) of within the last few minutes. In the event of a disaster such as a source Region failure, you can perform a point-in-time-restore within minutes and recover the instance in the target Region with minimal data loss.&lt;/p&gt; \n&lt;p&gt;This feature is available for Amazon RDS for SQL Server and Amazon RDS for Oracle in all commercial AWS Regions and the AWS GovCloud (US) Regions where cross-Region automated backup is supported. To learn more on how to set up cross-Region automated backup as well as supported Region pairs, please visit the &lt;a href=\"https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_ReplicateBackups.html\" target=\"_blank\"&gt;Amazon RDS user guide&lt;/a&gt;.&amp;nbsp;&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-additional-storage-volumes-cross-region-automated-backup/",
+      "publishedAt": "2026-12-11T15:58:00.000Z",
+      "updatedAt": "2026-12-11T15:58:00.000Z",
+      "categories": [
+        "Databases",
+        "Amazon Rds"
+      ],
+      "services": [
+        "RDS"
+      ],
+      "tags": [
+        "databases",
+        "amazon rds",
+        "rds"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "7b22c9709350255a",
+      "title": "Amazon S3 Vectors now supports server access logging",
+      "description": "Amazon S3 Vectors now supports server access logging, providing you detailed records of the requests made to your vector buckets. You can track requests to your vector buckets and indexes, including vector writes and queries, to support security audits, access analysis, and cost attribution. Log delivery is available at no additional cost, and you pay only for the storage of the log files. When you enable server access logging on a vector bucket, S3 delivers logs for requests to all vector indexes in that bucket to a general purpose bucket in the same account and AWS Region. Each record captur",
+      "descriptionHtml": "&lt;p&gt;Amazon S3 Vectors now supports server access logging, providing you detailed records of the requests made to your vector buckets. You can track requests to your vector buckets and indexes, including vector writes and queries, to support security audits, access analysis, and cost attribution. Log delivery is available at no additional cost, and you pay only for the storage of the log files.&lt;/p&gt; \n&lt;p&gt;When you enable server access logging on a vector bucket, S3 delivers logs for requests to all vector indexes in that bucket to a general purpose bucket in the same account and AWS Region. Each record captures the requester, operation, vector bucket, vector index, response status, and request timing, using the same space-delimited format as S3 server access logs for general purpose buckets. Records for query requests also show whether the request included a query vector, query text, a metadata filter, or a pagination token. This lets you reuse your existing log analysis workflows to query S3 Vectors logs with any query engine of your choice such as Amazon Athena or DuckDB.&lt;/p&gt; \n&lt;p&gt;Server access logging for S3 Vectors is available in all AWS Regions except for AWS GovCloud (US) Regions. You can enable it using the AWS Management Console, AWS CLI, or the S3 Vectors API. To learn more, visit the &lt;a href=\"https://aws.amazon.com/s3/features/vectors/\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;S3 Vectors overview page&lt;/a&gt; and &lt;a href=\"https://docs.aws.amazon.com/AmazonS3/latest/userguide/s3-vectors-server-logs.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;S3 Vectors server access logging&lt;/a&gt; in the Amazon S3 User Guide.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-vectors-server-access-logging/",
+      "publishedAt": "2026-12-11T14:00:00.000Z",
+      "updatedAt": "2026-12-11T14:00:00.000Z",
+      "categories": [
+        "Storage",
+        "Amazon S3"
+      ],
+      "services": [
+        "S3"
+      ],
+      "tags": [
+        "storage",
+        "amazon s3",
+        "s3"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "4067968b891924be",
+      "title": "AWS Network Load Balancer now supports QUIC Connection ID Encryption",
+      "description": "AWS Network Load Balancer (NLB) now supports QUIC Connection ID (CID) Encryption, which protects session privacy by encrypting the routing information carried in QUIC Connection IDs. This capability builds on NLB's QUIC passthrough support and prevents external observers from tracking connections or mapping your backend infrastructure. When you enable CID Encryption, NLB generates encryption keys, and stores them in an ELB-managed secret in AWS Secrets Manager. Your targets use these keys to encrypt the Connection ID following the IETF QUIC-LB specification, so only NLB can decode the routing ",
+      "descriptionHtml": "&lt;p&gt;AWS Network Load Balancer (NLB) now supports QUIC Connection ID (CID) Encryption, which protects session privacy by encrypting the routing information carried in QUIC Connection IDs. This capability builds on NLB's QUIC passthrough support and prevents external observers from tracking connections or mapping your backend infrastructure.&lt;/p&gt; \n&lt;p&gt;When you enable CID Encryption, NLB generates encryption keys, and stores them in an ELB-managed secret in AWS Secrets Manager. Your targets use these keys to encrypt the Connection ID following the IETF QUIC-LB specification, so only NLB can decode the routing information it needs to maintain session stickiness. Observers on the network see only opaque CID values.&lt;/p&gt; \n&lt;p&gt;Keys rotate automatically every 7 days by default, and you can adjust the schedule in Secrets Manager or rotate on demand. Up to six keys can be active at once, and the oldest key is retired automatically at each rotation. Targets can retrieve keys through Secrets Manager APIs, the Secrets Manager Agent, the Amazon EKS Secrets Store CSI Driver, or Secrets Manager caching libraries.You enable CID Encryption when you create a target group.&lt;/p&gt; \n&lt;p&gt;QUIC CID Encryption is available at no additional charge in all AWS commercial, AWS GovCloud (US) and China Regions where NLB supports QUIC. &lt;a href=\"https://aws.amazon.com/secrets-manager/pricing/\"&gt;Standard Secrets Manager pricing&lt;/a&gt; applies. To learn more, see the &lt;a href=\"https://docs.aws.amazon.com/elasticloadbalancing/latest/network/quic-cid-encryption.html\"&gt;NLB User Guide.&lt;/a&gt;&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/nlb-supports-quic-cid-encryption/",
+      "publishedAt": "2026-12-11T08:00:00.000Z",
+      "updatedAt": "2026-12-11T08:00:00.000Z",
+      "categories": [
+        "Networking And Content Delivery",
+        "Amazon Elastic Load Balancing"
+      ],
+      "services": [],
+      "tags": [
+        "networking and content delivery",
+        "amazon elastic load balancing"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "6677bb09b543052b",
+      "title": "AWS Sign-In now supports interface VPC endpoints in AWS GovCloud (US) Regions",
+      "description": "AWS Sign-In now supports interface VPC endpoints in the AWS GovCloud (US-East) and AWS GovCloud (US-West) Regions. You can access AWS Sign-In endpoints from your Amazon VPC or connected on-premises network without sending sign-in traffic over the public internet. You can use VPC endpoint policies to control access through the AWS Sign-In interface VPC endpoints. This helps you meet network isolation and access-control requirements for sign-in and authorization workflows that use AWS Sign-In endpoints. AWS Sign-In interface VPC endpoints are already available in all commercial AWS Regions and a",
+      "descriptionHtml": "&lt;p&gt;AWS Sign-In now supports interface VPC endpoints in the AWS GovCloud (US-East) and AWS GovCloud (US-West) Regions. You can access AWS Sign-In endpoints from your Amazon VPC or connected on-premises network without sending sign-in traffic over the public internet.&lt;/p&gt; \n&lt;p&gt;You can use VPC endpoint policies to control access through the AWS Sign-In interface VPC endpoints. This helps you meet network isolation and access-control requirements for sign-in and authorization workflows that use AWS Sign-In endpoints.&lt;/p&gt; \n&lt;p&gt;AWS Sign-In interface VPC endpoints are already available in all commercial AWS Regions and are now available in both AWS GovCloud (US) Regions. There is no additional charge beyond standard &lt;a href=\"https://aws.amazon.com/privatelink/pricing/\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;AWS PrivateLink pricing&lt;/a&gt;. To learn more, see the &lt;a href=\"https://docs.aws.amazon.com/signin/latest/userguide/what-is-sign-in.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;AWS Sign-In User Guide&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-sign-in-vpc-govcloud-us/",
+      "publishedAt": "2026-12-11T08:00:00.000Z",
+      "updatedAt": "2026-12-11T08:00:00.000Z",
+      "categories": [
+        "AWS Identity And Access Management",
+        "Security Identity And Compliance"
+      ],
+      "services": [
+        "VPC"
+      ],
+      "tags": [
+        "aws identity and access management",
+        "security identity and compliance",
+        "vpc"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "6bd71504f51cfe55",
+      "title": "AWS IAM extends the no-cost unused access analyzer to all accounts that disable role manager",
+      "description": "Starting today, AWS Identity and Access Management (IAM) provides every account that disables role manager with a no-cost unused access analyzer in IAM Access Analyzer for 120 days, once per account. Previously, the no-cost period was 90 days, and only accounts created using the new AWS experience, where role manager is enabled by default, received the no-cost analyzer. The analyzer reports unused permissions without changing any roles or permissions, so you can scope down your roles toward least privilege. If your account already has a no-cost analyzer, its no-cost period extends from 90 days",
+      "descriptionHtml": "&lt;p&gt;Starting today, AWS Identity and Access Management (IAM) provides every account that disables role manager with a &lt;a href=\"https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_create_role-manager_least-privilege.html#id_roles_create_role-manager_least-privilege_no-cost\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;no-cost unused access analyzer&lt;/a&gt; in IAM Access Analyzer for 120 days, once per account. Previously, the no-cost period was 90 days, and only accounts created using the new AWS experience, where role manager is enabled by default, received the no-cost analyzer. The analyzer reports unused permissions without changing any roles or permissions, so you can scope down your roles toward least privilege.&lt;/p&gt; \n&lt;p&gt;If your account already has a no-cost analyzer, its no-cost period extends from 90 days to 120 days, counted from the date AWS created the analyzer. If your account disabled role manager before this launch and has not received a no-cost analyzer, AWS provides one the next time you disable role manager.&lt;/p&gt; \n&lt;p&gt;After the no-cost period ends, AWS removes the no-cost analyzer and its findings. The removal does not change your roles, permissions, or charges. If your account has no other unused access analyzer and you want to keep getting findings, you can create one at standard &lt;a href=\"https://aws.amazon.com/iam/access-analyzer/pricing/\"&gt;IAM Access Analyzer pricing&lt;/a&gt;.&lt;/p&gt; \n&lt;p&gt;This capability is available in all commercial AWS Regions. To learn more, see the &lt;a href=\"https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_create_role-manager.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;IAM User Guide&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/iam-extends-no-cost-analyzer/",
+      "publishedAt": "2026-12-11T08:00:00.000Z",
+      "updatedAt": "2026-12-11T08:00:00.000Z",
+      "categories": [
+        "AWS Iam",
+        "Security Identity And Compliance",
+        "Management Tools"
+      ],
+      "services": [
+        "IAM"
+      ],
+      "tags": [
+        "aws iam",
+        "security identity and compliance",
+        "management tools",
+        "iam"
+      ],
+      "isNew": true
+    },
     {
       "id": "51ea8ac2b55d746a",
       "title": "Amazon OpenSearch Service supports intelligent ingestion of structured data from Amazon S3",
@@ -132,6 +285,19 @@
       "isNew": true
     },
     {
+      "id": "5ae3406c766d8f15",
+      "title": "Amazon Location Service increases default quotas for Routes, Places, and Maps APIs",
+      "description": "Amazon Location Service now has higher default service quotas for nine Routes, Places, and Maps APIs, with default request rates up to 20 times higher than before. These are the APIs for which customers most often request quota increases. Amazon Location Service is a fully managed service that lets developers add features such as maps, places, routes, geofences, and trackers to their applications. With today's increase, customers running high-throughput workloads such as fleet dispatch, route planning, address geocoding, and map display can scale without first requesting a quota increase, redu",
+      "descriptionHtml": "&lt;p&gt;Amazon Location Service now has higher default service quotas for nine Routes, Places, and Maps APIs, with default request rates up to 20 times higher than before. These are the APIs for which customers most often request quota increases.&lt;/p&gt; \n&lt;p&gt;Amazon Location Service is a fully managed service that lets developers add features such as maps, places, routes, geofences, and trackers to their applications. With today's increase, customers running high-throughput workloads such as fleet dispatch, route planning, address geocoding, and map display can scale without first requesting a quota increase, reducing friction when they are onboard new workloads or grow existing ones.&lt;/p&gt; \n&lt;p&gt;The new default quotas are:&lt;/p&gt; \n&lt;ul&gt; \n &lt;li&gt;&lt;p&gt;Routes: The Enhanced CalculateRoutes and CalculateRouteMatrix APIs now default to 100 requests per second (previously 20 and 5). The previous version CalculateRoute and CalculateRouteMatrix APIs now default to 50 requests per second (previously 10 and 5).&lt;/p&gt; &lt;/li&gt; \n&lt;/ul&gt; \n&lt;ul&gt; \n &lt;li&gt;&lt;p&gt;Places: The Enhanced Geocode and ReverseGeocode APIs now default to 200 requests per second (previously 100), as does the SearchPlaceIndexForPosition API.&lt;/p&gt; &lt;/li&gt; \n&lt;/ul&gt; \n&lt;ul&gt; \n &lt;li&gt;&lt;p&gt;Maps: The Enhanced GetTile API now defaults to 5,000 requests per second (previously 2,000), and the Enhanced GetStaticMap API now defaults to 500 requests per second (previously 50).&lt;/p&gt; &lt;/li&gt; \n&lt;/ul&gt; \n&lt;p&gt;The new default quotas apply automatically. To go beyond them, request an increase in the &lt;a href=\"https://console.aws.amazon.com/servicequotas/home/services/geo/quotas\"&gt;Service Quotas console&lt;/a&gt;. To learn more, see the Amazon Location Service &lt;a href=\"https://docs.aws.amazon.com/general/latest/gr/location.html\"&gt;endpoints and quotas documentation&lt;/a&gt; and the &lt;a href=\"https://docs.aws.amazon.com/location/latest/developerguide/what-is.html\"&gt;Amazon Location Service Developer Guide&lt;/a&gt;.&lt;/p&gt; \n&lt;p&gt;The higher default quotas apply in all &lt;a href=\"https://docs.aws.amazon.com/location/latest/developerguide/location-regions.html\"&gt;AWS Regions where Amazon Location Service is available&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-location-service-api-default-quota-increase/",
+      "publishedAt": "2026-12-10T15:07:00.000Z",
+      "updatedAt": "2026-12-10T15:07:00.000Z",
+      "categories": [],
+      "services": [],
+      "tags": [],
+      "isNew": true
+    },
+    {
       "id": "6c1df66d6e8c0b95",
       "title": "AWS Marketplace now supports Tax collection and self-service tax management for sellers in Colombia",
       "description": "AWS Marketplace now collects Colombian value added tax (IVA) on professional services purchases between buyers and sellers in Colombia. When buyers and sellers transact through AWS Marketplace, applicable Colombia VAT is calculated at the time of purchase and included on the commercial invoice. To apply the correct tax treatment, buyers in Colombia upload their tax ID and Taxpayer Registry Certificate ( Registro Único Tributario or RUT ) document in Tax Settings i n the AWS Billing and Cost Management console . Buyers receive one commercial invoice per seller tax ID, which identifies the selle",
@@ -205,6 +371,47 @@
       "isNew": true
     },
     {
+      "id": "81ddb7513491ab68",
+      "title": "Amazon Aurora DSQL now supports point-in-time recovery",
+      "description": "Amazon Aurora DSQL is a serverless, distributed SQL database built for the highest levels of availability and virtually unlimited scale. With point-in-time recovery (PITR), you can now restore your Aurora DSQL cluster to any nanosecond within a configurable retention window of up to 35 days. PITR provides continuous backups with sub-second granularity. Previously, periodic snapshots meant data written between backups could not be recovered, leaving gaps in recovery coverage. Now, customers can recover from unwanted data changes caused by human or application errors by specifying a date and tim",
+      "descriptionHtml": "&lt;p&gt;&lt;a href=\"https://aws.amazon.com/rds/aurora/dsql/?refid=f1097432-a884-4027-abe8-3dbd6d9c5cdc\"&gt;Amazon Aurora DSQL&lt;/a&gt; is a serverless, distributed SQL database built for the highest levels of availability and virtually unlimited scale. With point-in-time recovery (PITR), you can now restore your Aurora DSQL cluster to any nanosecond within a configurable retention window of up to 35 days. PITR provides continuous backups with sub-second granularity. Previously, periodic snapshots meant data written between backups could not be recovered, leaving gaps in recovery coverage. Now, customers can recover from unwanted data changes caused by human or application errors by specifying a date and time, and Aurora DSQL creates a new cluster with the data as it existed at that exact moment.&lt;/p&gt;\n&lt;p&gt;Customers configure a retention window of 1 to 35 days using the Aurora DSQL console, AWS CLI, or AWS SDKs.&lt;/p&gt;\n&lt;p&gt;PITR is available in all &lt;a href=\"https://aws.amazon.com/about-aws/global-infrastructure/regional-product-services/\"&gt;AWS Regions&lt;/a&gt; where Aurora DSQL is available. PITR incurs charges for storage based on average cluster size plus journal writes retained within the configured retention window, and charges for restore operations. For pricing information, see &lt;a href=\"https://aws.amazon.com/rds/aurora/dsql/pricing/\"&gt;Aurora DSQL pricing&lt;/a&gt;. To learn more, see &lt;a href=\"https://docs.aws.amazon.com/aurora-dsql/latest/userguide/point-in-time-recovery.html\" target=\"_blank\"&gt;point-in-time recovery&lt;/a&gt; in the Aurora DSQL User Guide.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-point-in-time-recovery/",
+      "publishedAt": "2026-12-10T08:00:00.000Z",
+      "updatedAt": "2026-12-10T08:00:00.000Z",
+      "categories": [
+        "Databases"
+      ],
+      "services": [
+        "Aurora"
+      ],
+      "tags": [
+        "databases",
+        "aurora"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "1728e8434bf49788",
+      "title": "AWS HealthOmics now supports G7 and G7e instances",
+      "description": "AWS HealthOmics now supports G7 and G7e instances, powered by NVIDIA RTX PRO 4500 and RTX PRO 6000 Blackwell Server Edition GPUs, respectively. Compared with G6 instances, G7 instances provide more GPU memory and higher memory bandwidth, so you can run larger biological foundation models and process larger inputs. AWS HealthOmics is a HIPAA-eligible service that helps healthcare and life sciences customers accelerate scientific breakthroughs at scale with fully managed bioinformatics workflows. You can use G7 and G7e instances to run GPU-accelerated bioinformatics tools. G7 instances deliver u",
+      "descriptionHtml": "&lt;p&gt;AWS HealthOmics now supports G7 and G7e instances, powered by NVIDIA RTX PRO 4500 and RTX PRO 6000 Blackwell Server Edition GPUs, respectively. Compared with G6 instances, G7 instances provide more GPU memory and higher memory bandwidth, so you can run larger biological foundation models and process larger inputs. &lt;a href=\"https://aws.amazon.com/healthomics/\"&gt;AWS HealthOmics&lt;/a&gt; is a HIPAA-eligible service that helps healthcare and life sciences customers accelerate scientific breakthroughs at scale with fully managed bioinformatics workflows.&lt;/p&gt; \n&lt;p&gt;You can use G7 and G7e instances to run GPU-accelerated bioinformatics tools. G7 instances deliver up to 4.6x the AI inference performance of G6 instances, and G7e instances deliver up to 2.3x the inference performance of G6e instances. G7 instances provide 32 GB of GPU memory per GPU and up to 7.6 TB of local NVMe SSD storage. G7e instances provide 96 GB of GDDR7 GPU memory and nearly 1.6 TB/s of memory bandwidth per GPU, and up to 15.2 TB of local NVMe SSD storage. To run tasks on G7 and G7e instances, you can specify the accelerator types in your workflow definition.&lt;/p&gt; \n&lt;p&gt;G7 and G7e support is available in the following AWS Regions: US East (N. Virginia, Ohio), US West (Oregon), and Europe (Frankfurt, London). For pricing, visit the &lt;a href=\"https://aws.amazon.com/healthomics/pricing/\"&gt;AWS HealthOmics pricing page&lt;/a&gt;. To learn more, visit &lt;a href=\"https://docs.aws.amazon.com/omics/latest/dev/task-accelerators.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;Task accelerators in a HealthOmics workflow&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/healthomics-g7-g7e-instances/",
+      "publishedAt": "2026-12-10T08:00:00.000Z",
+      "updatedAt": "2026-12-10T08:00:00.000Z",
+      "categories": [
+        "Life Sciences",
+        "Compute",
+        "Amazon Omics"
+      ],
+      "services": [],
+      "tags": [
+        "life sciences",
+        "compute",
+        "amazon omics"
+      ],
+      "isNew": true
+    },
+    {
       "id": "45f5611a3e292c69",
       "title": "Amazon CloudFront VPC origins now support NLBs with TLS listeners",
       "description": "Amazon CloudFront now supports Network Load Balancers (NLBs) with TLS listeners as Amazon Virtual Private Cloud (Amazon VPC) origins. You can keep TLS-terminating NLBs in private subnets and connect them to CloudFront without exposing them to the internet. This extends VPC origins to applications that terminate TLS at Layer 4, so your NLB handles certificate management and decryption instead of your backend targets. Previously, VPC origins supported only NLBs with TCP listeners. To terminate TLS at your NLB, you had to place it in a public subnet and restrict access with security groups, acces",
@@ -225,6 +432,26 @@
         "networking and content delivery",
         "vpc",
         "cloudfront"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "3730a636051b8eb3",
+      "title": "AWS CloudFormation now supports organization-wide private type sharing",
+      "description": "AWS CloudFormation now lets you register a private resource type once and share it with accounts across your organization in AWS Organizations, without registering it again in each account. CloudFormation is an infrastructure as code service that lets you model and provision AWS and third-party resources. Previously, using a private resource type in multiple accounts meant registering it separately in each one, which added operational overhead and led to version drift across teams. With organization sharing, platform teams can publish a single, approved version of a custom resource type and ma",
+      "descriptionHtml": "&lt;p&gt;AWS CloudFormation now lets you register a private resource type once and share it with accounts across your organization in AWS Organizations, without registering it again in each account. CloudFormation is an infrastructure as code service that lets you model and provision AWS and third-party resources. Previously, using a private resource type in multiple accounts meant registering it separately in each one, which added operational overhead and led to version drift across teams.&lt;/p&gt; \n&lt;p&gt;With organization sharing, platform teams can publish a single, approved version of a custom resource type and make it available to every account that needs it. For example, a central platform team that builds a resource type for internal or AWS services can share it from the management account so application teams in all member accounts deploy the same vetted version.&lt;/p&gt; \n&lt;p&gt;This capability is available in all commercial AWS Regions and the AWS GovCloud (US) Regions.&lt;/p&gt; \n&lt;p&gt;To learn more, see &lt;a href=\"https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/registry-org-shared.html\"&gt;Sharing Private Resource Types&lt;/a&gt; in the AWS CloudFormation User Guide, or visit the &lt;a href=\"https://aws.amazon.com/cloudformation/\"&gt;AWS CloudFormation product page&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/cloudformation-registry-org-sharing/",
+      "publishedAt": "2026-12-09T19:53:00.000Z",
+      "updatedAt": "2026-12-09T19:53:00.000Z",
+      "categories": [
+        "AWS Cloudformation"
+      ],
+      "services": [
+        "CloudFormation"
+      ],
+      "tags": [
+        "aws cloudformation",
+        "cloudformation"
       ],
       "isNew": true
     },
@@ -1007,7 +1234,7 @@
         "networking and content delivery",
         "connect"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "442b4bda3dbcae5a",
@@ -1029,7 +1256,7 @@
         "amazon bedrock",
         "bedrock"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "319e4e6e090b36a6",
@@ -10676,249 +10903,6 @@
         "aws govcloud us",
         "batch",
         "eks"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "7d2dd5f9b3c87c86",
-      "title": "AWS Secrets Manager now supports cross-account replication",
-      "description": "AWS Secrets Manager now supports cross-account replication, enabling you to maintain a synchronized copy of a primary secret in a secondary AWS account for cross-account access, backup, and disaster recovery. Cross-account replication extends the existing multi-Region replication capability across account boundaries. With cross-account replication, platform or security teams can own and rotate a secret centrally, and each consuming account gets a local, always-current copy without any shared KMS keys or cross-account secret policies. The replica secret is a full, independent resource, encrypte",
-      "descriptionHtml": "&lt;p&gt;AWS Secrets Manager now supports cross-account replication, enabling you to maintain a synchronized copy of a primary secret in a secondary AWS account for cross-account access, backup, and disaster recovery. Cross-account replication extends the existing multi-Region replication capability across account boundaries.&lt;/p&gt; \n&lt;p&gt;With cross-account replication, platform or security teams can own and rotate a secret centrally, and each consuming account gets a local, always-current copy without any shared KMS keys or cross-account secret policies. The replica secret is a full, independent resource, encrypted with a customer managed KMS key owned by the replica account. Secrets Manager updates it automatically whenever the primary secret's value changes, including rotations.&lt;/p&gt; \n&lt;p&gt;You can keep a live copy of critical secrets in a dedicated recovery or failover account, isolated from ransomware or a compromised primary account. If needed, the replica can be promoted to a standalone secret.&lt;/p&gt; \n&lt;p&gt;Cross-account replication is available in all AWS Regions where Secrets Manager is available. For a list of regions where Secrets Manager is available, see the &lt;a href=\"https://aws.amazon.com/about-aws/global-infrastructure/regional-product-services/\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;AWS Region table&lt;/a&gt;.&lt;/p&gt; \n&lt;p&gt;To learn more, see &lt;a href=\"https://docs.aws.amazon.com/secretsmanager/latest/userguide/cross-account-replicate-secrets.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;Replicate secrets across AWS accounts in the Secrets Manager User Guide&lt;/a&gt; and the &lt;a href=\"https://docs.aws.amazon.com/secretsmanager/latest/apireference/API_AssociateCrossAccountReplica.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;AssociateCrossAccountReplica API reference&lt;/a&gt;. For pricing details, see &lt;a href=\"https://aws.amazon.com/secrets-manager/pricing/\"&gt;AWS Secrets Manager pricing&lt;/a&gt;.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/secrets-manager-cross-account/",
-      "publishedAt": "2026-11-13T08:00:00.000Z",
-      "updatedAt": "2026-11-13T08:00:00.000Z",
-      "categories": [
-        "Security Identity And Compliance",
-        "Disaster Recovery",
-        "AWS Secrets Manager"
-      ],
-      "services": [
-        "Secrets Manager"
-      ],
-      "tags": [
-        "security identity and compliance",
-        "disaster recovery",
-        "aws secrets manager",
-        "secrets manager"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "6846f8359699b5ce",
-      "title": "Amazon SageMaker Unified Studio now supports layout customization for designations",
-      "description": "Amazon SageMaker Unified Studio now supports layout customization, a new capability that gives domain administrators control over which tools and left navigation items project members see based on their designation. Organizations with data engineering, analytics, and machine learning teams on a single platform can configure a layout within each designation definition, and that layout applies across every project in the domain without per-project configuration. Previously, all project members saw the same interface regardless of their role, creating confusion and potential governance issues. Wi",
-      "descriptionHtml": "&lt;p&gt;Amazon SageMaker Unified Studio now supports layout customization, a new capability that gives domain administrators control over which tools and left navigation items project members see based on their designation. Organizations with data engineering, analytics, and machine learning teams on a single platform can configure a layout within each designation definition, and that layout applies across every project in the domain without per-project configuration.&lt;/p&gt; \n&lt;p&gt;Previously, all project members saw the same interface regardless of their role, creating confusion and potential governance issues. With layout customization, administrators define a layout as part of a designation that specifies which left navigation items are visible for project members assigned to that designation. When a project member opens a project, SageMaker Unified Studio resolves the member's designation and renders only the tools included in their designation's layout. For example, a SQL analyst designation can be configured to show only the Query Editor, while an ML engineer designation shows notebooks, training jobs, and model endpoints. Navigation items are configurable across categories including Data Analytics, artificial intelligence and machine learning (AI/ML), Generative AI, and IDEs. If a project member navigates directly to a hidden page, they see an access-denied page. For members with multiple designations, visible tools are the union of all their designations' layouts. New navigation items added to SageMaker Unified Studio remain hidden for designations with a configured layout until an administrator adds them.&lt;/p&gt; \n&lt;p&gt;This feature is available in all &lt;a href=\"https://docs.aws.amazon.com/sagemaker-unified-studio/latest/adminguide/supported-regions.html\"&gt;AWS Regions&lt;/a&gt; where Amazon SageMaker Unified Studio is available. To learn more, visit the &lt;a href=\"https://docs.aws.amazon.com/sagemaker-unified-studio/latest/adminguide/designations.html\"&gt;Designations&lt;/a&gt; documentation.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/sagemaker-studio-layout-customization/",
-      "publishedAt": "2026-11-13T08:00:00.000Z",
-      "updatedAt": "2026-11-13T08:00:00.000Z",
-      "categories": [
-        "Amazon Sagemaker"
-      ],
-      "services": [
-        "SageMaker"
-      ],
-      "tags": [
-        "amazon sagemaker",
-        "sagemaker"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "8a620803cf34eaab",
-      "title": "AWS Marketplace now supports VAT credit notes for deemed supply refunds",
-      "description": "AWS Marketplace sellers can now submit Value Added Tax (VAT) credit notes for refunded deemed supply transactions through a self-service experience in AWS Partner Central. Previously, VAT was disbursed to sellers for eligible transactions, and when a buyer was later refunded, sellers had to contact AWS to submit the corresponding credit note. This launch simplifies post-refund VAT documentation for sellers. Sellers can view eligible refund line items in the VAT on deemed supply section, select the refunds covered by a credit note, upload a PDF or the applicable electronic invoice format, and t",
-      "descriptionHtml": "&lt;p&gt;AWS Marketplace sellers can now submit Value Added Tax (VAT) credit notes for refunded deemed supply transactions through a self-service experience in AWS Partner Central. Previously, VAT was disbursed to sellers for eligible transactions, and when a buyer was later refunded, sellers had to contact AWS to submit the corresponding credit note. This launch simplifies post-refund VAT documentation for sellers.&lt;/p&gt;\n&lt;p&gt;Sellers can view eligible refund line items in the VAT on deemed supply section, select the refunds covered by a credit note, upload a PDF or the applicable electronic invoice format, and track the submission status. Sellers can consolidate multiple eligible refunds into a single credit note where applicable and review the associated financial adjustment in the Seller Insights reporting.&lt;/p&gt;\n&lt;p&gt;These capabilities are available for eligible AWS Marketplace transactions, including Channel Partner Private Offer (CPPO) transactions, in supported EU member states, Norway, and the United Kingdom. Country-specific invoicing and electronic-invoicing requirements continue to apply.&lt;/p&gt;\n&lt;p&gt;To get started, sign in to AWS Partner Central and go to Settings → Tax information → VAT on deemed supply. To learn more, visit the &lt;a href=\"https://docs.aws.amazon.com/marketplace/latest/userguide/vat-on-deemed-supply.html\" target=\"_blank\"&gt;AWS Marketplace Seller Guide&lt;/a&gt; or &lt;a href=\"https://docs.aws.amazon.com/marketplace/latest/userguide/vat-deemed-supply-faq.html\" target=\"_blank\"&gt;Deemed Supply FAQs&lt;/a&gt;.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-marketplace-vat-credit-notes/",
-      "publishedAt": "2026-11-13T08:00:00.000Z",
-      "updatedAt": "2026-11-13T08:00:00.000Z",
-      "categories": [
-        "AWS Marketplace",
-        "Partner Network"
-      ],
-      "services": [],
-      "tags": [
-        "aws marketplace",
-        "partner network"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "a7f36f312d592ec7",
-      "title": "AWS Systems Manager simplifies onboarding of Google Cloud VMs for centralized management",
-      "description": "AWS Systems Manager Cloud Connector now extends simplified multicloud onboarding support to Google Cloud, making it easy to connect your existing Google Cloud VMs to Systems Manager for centralized management alongside AWS, on-premises, and Azure resources without manual agent installation. Previously, managing virtual machines across multiple cloud providers often required coordinating and setting up configurations separately in each environment. With Cloud Connector for Google Cloud, you can automatically deploy the SSM Agent to Google Cloud VMs at scale. Once connected, Google Cloud VMs app",
-      "descriptionHtml": "&lt;p&gt;AWS Systems Manager Cloud Connector now extends simplified multicloud onboarding support to Google Cloud, making it easy to connect your existing Google Cloud VMs to Systems Manager for centralized management alongside AWS, on-premises, and Azure resources without manual agent installation. Previously, managing virtual machines across multiple cloud providers often required coordinating and setting up configurations separately in each environment.&lt;/p&gt; \n&lt;p&gt;With Cloud Connector for Google Cloud, you can automatically deploy the SSM Agent to Google Cloud VMs at scale. Once connected, Google Cloud VMs appear alongside EC2 instances, on-premises servers, and other multicloud resources in a unified view, enabling you to use Session Manager, Automation runbooks, Run Command, State Manager, Patch Manager, and Inventory across AWS, on-premises, Azure, and Google Cloud from a single workflow. This simplifies operations for teams managing infrastructure across multiple clouds, enabling them to standardize management practices and reduce operational complexity.&lt;/p&gt; \n&lt;p&gt;Cloud Connector for Google Cloud is available in Africa (Cape Town), Asia Pacific (Hong Kong, Hyderabad, Jakarta, Malaysia, Melbourne, Mumbai, New Zealand, Osaka, Seoul, Singapore, Sydney, Taipei, Thailand, Tokyo), Canada (Central, Calgary), Europe (Frankfurt, Ireland, London, Milan, Paris, Spain, Stockholm, Zurich), Israel (Tel Aviv), Mexico (Central), South America (Sao Paulo), US East (N. Virginia, Ohio), and US West (N. California, Oregon).&lt;/p&gt; \n&lt;p&gt;To learn more, visit the AWS Systems Manager documentation.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/systems-manager-google-cloud-support/",
-      "publishedAt": "2026-11-13T08:00:00.000Z",
-      "updatedAt": "2026-11-13T08:00:00.000Z",
-      "categories": [
-        "Compute",
-        "Management And Governance",
-        "AWS Systems Manager"
-      ],
-      "services": [
-        "Systems Manager"
-      ],
-      "tags": [
-        "compute",
-        "management and governance",
-        "aws systems manager",
-        "systems manager"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "317db2d05b4bd26c",
-      "title": "Amazon Cognito now supports OAuth 2.0 token exchange",
-      "description": "Amazon Cognito now supports OAuth 2.0 token exchange (RFC 8693). Amazon Cognito helps you add sign-up, sign-in, and access control to your web applications, mobile applications, and AI agents. With token exchange, a service or AI agent acting on a user's behalf can exchange the user's token for a new token scoped to a specific downstream service. Previously, a service that called another service on a user's behalf had to forward the user's original token or build and maintain its own token minting logic. With token exchange, you can issue a new token that has a narrower scope than the original",
-      "descriptionHtml": "&lt;p&gt;&lt;a href=\"https://aws.amazon.com/cognito/\"&gt;Amazon Cognito&lt;/a&gt; now supports OAuth 2.0 token exchange (RFC 8693). Amazon Cognito helps you add sign-up, sign-in, and access control to your web applications, mobile applications, and AI agents. With token exchange, a service or AI agent acting on a user's behalf can exchange the user's token for a new token scoped to a specific downstream service. Previously, a service that called another service on a user's behalf had to forward the user's original token or build and maintain its own token minting logic.&lt;/p&gt; \n&lt;p&gt;With token exchange, you can issue a new token that has a narrower scope than the original token, is bound to a single audience, and comes without a refresh token. When you include an actor token, Cognito adds an act claim that identifies the intermediary, so downstream services can tell a request that an agent made on a user's behalf from one the user made directly. For example, a Model Context Protocol (MCP) server can exchange a user's token for a narrowly scoped token to call a backend API, with the act&amp;nbsp;claim recording the MCP server as the actor.&lt;/p&gt; \n&lt;p&gt;You can exchange tokens through the token endpoint or with the new &lt;a href=\"https://docs.aws.amazon.com/cognito-user-identity-pools/latest/APIReference/API_GetDerivedToken.html\"&gt;GetDerivedToken API&lt;/a&gt;. Token exchange is available on the Essentials and Plus feature plans in all &lt;a href=\"https://aws.amazon.com/about-aws/global-infrastructure/regional-product-services/\"&gt;AWS Regions&lt;/a&gt; where Amazon Cognito is available. To learn more, see &lt;a href=\"https://docs.aws.amazon.com/cognito/latest/developerguide/cognito-user-pools-token-exchange.html\"&gt;exchanging tokens for downstream services&lt;/a&gt; in the Amazon Cognito Developer Guide.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/cognito-token-exchange/",
-      "publishedAt": "2026-11-12T22:00:00.000Z",
-      "updatedAt": "2026-11-12T22:00:00.000Z",
-      "categories": [
-        "Amazon Cognito",
-        "Security Identity And Compliance"
-      ],
-      "services": [
-        "Cognito"
-      ],
-      "tags": [
-        "amazon cognito",
-        "security identity and compliance",
-        "cognito"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "f59010185a0ffa7d",
-      "title": "Amazon Aurora and RDS now support Graviton5-based R9g database instances",
-      "description": "AWS Graviton5-based R9g database instances are now generally available for Amazon Aurora with PostgreSQL compatibility and MySQL compatibility, and for Amazon RDS for PostgreSQL, MySQL, and MariaDB. Graviton5-based R9g instances provide up to a 30% performance improvement and up to a 22% price-performance improvement for on-demand pricing over Graviton4-based instances of equivalent sizes on Amazon Aurora, depending on database engine, version, and workload. Built on the AWS Nitro System, R9g instances are available in nine sizes, from large to 48xlarge. They deliver up to 192 vCPUs, an 8:1 ra",
-      "descriptionHtml": "&lt;p&gt;AWS Graviton5-based R9g database instances are now generally available for Amazon Aurora with PostgreSQL compatibility and MySQL compatibility, and for Amazon RDS for PostgreSQL, MySQL, and MariaDB.&lt;br&gt; &amp;nbsp;&lt;br&gt; Graviton5-based R9g instances provide up to a 30% performance improvement and up to a 22% price-performance improvement for on-demand pricing over Graviton4-based instances of equivalent sizes on Amazon Aurora, depending on database engine, version, and workload. Built on the AWS Nitro System, R9g instances are available in nine sizes, from large to 48xlarge. They deliver up to 192 vCPUs, an 8:1 ratio of memory to vCPU, up to 100 Gbps of networking bandwidth, and up to 72 Gbps of bandwidth to Amazon Elastic Block Store (Amazon EBS).&amp;nbsp;&lt;/p&gt; \n&lt;p&gt;You can get started using the R9g database instances through the &lt;a href=\"https://console.aws.amazon.com/rds/home?refid=35100cff-4aaa-46ac-bc1d-71576bef47be\"&gt;Amazon RDS Management Console&lt;/a&gt; or by using the &lt;a href=\"https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/Aurora.CreateInstance.html?refid=35100cff-4aaa-46ac-bc1d-71576bef47be#Aurora.CreateInstance.Creating\"&gt;AWS Command Line Interface &lt;/a&gt;(CLI). The instances are available in US East (N. Virginia, Ohio), US West (Oregon), and Europe (Frankfurt) regions. For the specific engine versions that support these instance classes, see the &lt;a href=\"https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/Concepts.DBInstanceClass.SupportAurora.html?refid=35100cff-4aaa-46ac-bc1d-71576bef47be\"&gt;Aurora&lt;/a&gt; and &lt;a href=\"https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Concepts.DBInstanceClass.Support.html?refid=35100cff-4aaa-46ac-bc1d-71576bef47be\"&gt;RDS&lt;/a&gt; documentation. For pricing, see &lt;a href=\"https://aws.amazon.com/rds/aurora/pricing/\"&gt;Amazon Aurora pricing&lt;/a&gt; and &lt;a href=\"https://aws.amazon.com/rds/pricing/\"&gt;Amazon RDS pricing&lt;/a&gt;.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-aurora-rds-postgresql-mysql-mariadb-r9g-instances/",
-      "publishedAt": "2026-11-12T19:02:00.000Z",
-      "updatedAt": "2026-11-12T19:02:00.000Z",
-      "categories": [],
-      "services": [
-        "RDS",
-        "Aurora"
-      ],
-      "tags": [
-        "rds",
-        "aurora"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "0cc835dd792227a0",
-      "title": "Amazon MWAA now supports fine-grained access control with IAM Identity Center and multi-team environments",
-      "description": "Amazon Managed Workflows for Apache Airflow (Amazon MWAA) now supports fine-grained access control, giving administrators precise control over who can access which workflows and resources in an Apache Airflow environment. Fine-grained access control is delivered through two new capabilities: IAM Identity Center integration and multi-team environments. With IAM Identity Center integration, users sign in to the Apache Airflow UI with their corporate identity provider. Authorization is evaluated per request using IAM policies attached to IAM Identity Center Permission Sets, with condition keys th",
-      "descriptionHtml": "&lt;p&gt;Amazon Managed Workflows for Apache Airflow (Amazon MWAA) now supports fine-grained access control, giving administrators precise control over who can access which workflows and resources in an Apache Airflow environment. Fine-grained access control is delivered through two new capabilities: IAM Identity Center integration and multi-team environments.&lt;/p&gt;\n&lt;p&gt;With IAM Identity Center integration, users sign in to the Apache Airflow UI with their corporate identity provider. Authorization is evaluated per request using IAM policies attached to IAM Identity Center Permission Sets, with condition keys that scope access by resource type (DAGs, connections, variables, pools, and more), action, and specific resource ID.&lt;/p&gt;\n&lt;p&gt;With multi-team environments, several teams can share a single MWAA environment. Each team gets its own DAG folder in Amazon S3, and users see only shared DAGs plus their own teams' DAGs based on IAM Identity Center group membership. Teams reduce cost through shared infrastructure and simplify management by configuring environment settings once. Multi-team environments are based on the Apache Airflow multi-team feature, which is currently in preview.&lt;/p&gt;\n&lt;p&gt;These features are available in all &lt;a href=\"https://docs.aws.amazon.com/mwaa/latest/userguide/get-started.html#regions\" target=\"_blank\"&gt;AWS Regions&lt;/a&gt; where Amazon MWAA is available.&lt;/p&gt;\n&lt;p&gt;To learn more, visit the &lt;a href=\"https://docs.aws.amazon.com/mwaa/latest/userguide/identity-center-integration.html\" target=\"_blank\"&gt;IAM Identity Center integration documentation&lt;/a&gt; and the &lt;a href=\"https://docs.aws.amazon.com/mwaa/latest/userguide/multi-team-environments.html\" target=\"_blank\"&gt;multi-team environments documentation&lt;/a&gt;.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/mwaa-fine-grained-access-control/",
-      "publishedAt": "2026-11-12T18:00:00.000Z",
-      "updatedAt": "2026-11-12T18:00:00.000Z",
-      "categories": [
-        "Amazon Mwaa",
-        "Analytics"
-      ],
-      "services": [
-        "IAM",
-        "IAM Identity Center",
-        "MWAA"
-      ],
-      "tags": [
-        "amazon mwaa",
-        "analytics",
-        "iam",
-        "iam identity center",
-        "mwaa"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "323014b554567573",
-      "title": "Apache Airflow UI available in Amazon MWAA Serverless",
-      "description": "Amazon MWAA Serverless provides the native Apache Airflow UI for your workflows. You can browse workflows, inspect workflow runs and task instances, read task logs, view a workflow's source and versions, and start a workflow run. The UI uses the permissions of the IAM identity that opens it and shows only what that identity can read, so read-only access is possible. AWS CloudTrail records the calls the UI makes under your identity. You can open the Airflow UI from the Amazon MWAA console, the AWS CLI, or the API. Teams already familiar with Airflow can use the interface they know to work with ",
-      "descriptionHtml": "&lt;p&gt;Amazon MWAA Serverless provides the native Apache Airflow UI for your workflows. You can browse workflows, inspect workflow runs and task instances, read task logs, view a workflow's source and versions, and start a workflow run. The UI uses the permissions of the IAM identity that opens it and shows only what that identity can read, so read-only access is possible. AWS CloudTrail records the calls the UI makes under your identity.&lt;/p&gt;\n&lt;p&gt;You can open the Airflow UI from the Amazon MWAA console, the AWS CLI, or the API. Teams already familiar with Airflow can use the interface they know to work with their workflows.&lt;/p&gt;\n&lt;p&gt;This feature is available in all AWS Regions where Amazon MWAA Serverless is available. For more information, see the &lt;a href=\"https://docs.aws.amazon.com/mwaa/latest/mwaa-serverless-userguide/what-is-mwaa-serverless.html#regions\" target=\"_blank\"&gt;AWS Region table&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;To get started, see &lt;a href=\"https://docs.aws.amazon.com/mwaa/latest/mwaa-serverless-userguide/workflows-airflow-ui.html\" target=\"_blank\"&gt;Access the Airflow UI&lt;/a&gt;. Apache Airflow is a trademark of the &lt;a href=\"https://www.apache.org/\" target=\"_blank\"&gt;Apache Software Foundation&lt;/a&gt;.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/airflow-ui-for-mwaa-serverless/",
-      "publishedAt": "2026-11-12T18:00:00.000Z",
-      "updatedAt": "2026-11-12T18:00:00.000Z",
-      "categories": [
-        "Analytics",
-        "Amazon Mwaa"
-      ],
-      "services": [
-        "MWAA"
-      ],
-      "tags": [
-        "analytics",
-        "amazon mwaa",
-        "mwaa"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "f8d9ade2fd23b1a8",
-      "title": "Amazon Connect Customer supports merging and linking related cases in the agent workspace",
-      "description": "Amazon Connect Customer now lets agents merge and link related cases in the agent workspace, so they can resolve customer issues faster and respond consistently. When a customer contacts a business about the same issue more than once, or on different channels, the history can end up split across several cases. Agents can merge those cases into one case with a single, consolidated history. For example, an agent can merge the chat and email cases a customer opened about a delayed shipment. Agents can also link related cases, such as cases from different customers affected by the same issue, so t",
-      "descriptionHtml": "&lt;p&gt;Amazon Connect Customer now lets agents merge and link related cases in the agent workspace, so they can resolve customer issues faster and respond consistently. When a customer contacts a business about the same issue more than once, or on different channels, the history can end up split across several cases. Agents can merge those cases into one case with a single, consolidated history. For example, an agent can merge the chat and email cases a customer opened about a delayed shipment.&lt;/p&gt; \n&lt;p&gt;Agents can also link related cases, such as cases from different customers affected by the same issue, so they can coordinate one consistent response for every affected customer.&lt;/p&gt; \n&lt;p&gt;Cases is available in the following AWS regions: US East (N. Virginia), US West (Oregon), Canada (Central), Europe (Frankfurt), Europe (London), Asia Pacific (Seoul), Asia Pacific (Singapore), Asia Pacific (Sydney), Asia Pacific (Tokyo), and Africa (Cape Town). To learn more and get started, visit the Cases &lt;a href=\"https://aws.amazon.com/products/connect/customer/cases/\" target=\"_blank\"&gt;webpage&lt;/a&gt; and &lt;a href=\"https://docs.aws.amazon.com/connect/latest/adminguide/cases.html\" target=\"_blank\"&gt;documentation&lt;/a&gt;.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-connect-cases-merge-link/",
-      "publishedAt": "2026-11-12T17:00:00.000Z",
-      "updatedAt": "2026-11-12T17:00:00.000Z",
-      "categories": [
-        "Amazon Connect",
-        "Messaging",
-        "Contact Center",
-        "Business Productivity"
-      ],
-      "services": [
-        "Connect"
-      ],
-      "tags": [
-        "amazon connect",
-        "messaging",
-        "contact center",
-        "business productivity",
-        "connect"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "a17abfa2f9dbd733",
-      "title": "Amazon SNS now supports push notifications in four additional AWS Regions",
-      "description": "Amazon Simple Notification Service (Amazon SNS) now supports sending push notifications in the Asia Pacific (Hyderabad), Asia Pacific (Melbourne), Europe (Zurich), and AWS GovCloud (US-East) Regions. Amazon SNS is a fully managed pub/sub service that provides message delivery to multiple endpoints, including AWS Lambda, Amazon SQS, Amazon Data Firehose, HTTP, SMS (via AWS End User Messaging), push notifications, and email. With this launch, customers in these four additional Regions can use Amazon SNS to send push notifications to the following supported push notification services: Amazon Devi",
-      "descriptionHtml": "&lt;p&gt;&lt;a href=\"https://aws.amazon.com/sns/\"&gt;Amazon Simple Notification Service (Amazon SNS)&lt;/a&gt; now supports sending push notifications in the Asia Pacific (Hyderabad), Asia Pacific (Melbourne), Europe (Zurich), and AWS GovCloud (US-East) Regions.&lt;/p&gt; \n&lt;p&gt;Amazon SNS is a fully managed pub/sub service that provides message delivery to multiple endpoints, including AWS Lambda, Amazon SQS, Amazon Data Firehose, HTTP, SMS (via AWS End User Messaging), push notifications, and email. With this launch, customers in these four additional Regions can use Amazon SNS to send push notifications to the following supported push notification services: Amazon Device Messaging (ADM), Apple Push Notification Service (APNs), Baidu Cloud Push (Baidu), Firebase Cloud Messaging (FCM), and Windows Push Notification Services (WNS).&lt;/p&gt; \n&lt;p&gt;For the full list of Regions from which you can send push notifications, see &lt;a href=\"https://docs.aws.amazon.com/sns/latest/dg/sns-mobile-push-supported-regions.html\"&gt;Supported Regions and Countries&lt;/a&gt; in the Amazon SNS Developer Guide. For more information, see the &lt;a href=\"https://docs.aws.amazon.com/sns/latest/dg/sns-mobile-application-as-subscriber.html\"&gt;Amazon SNS push notifications documentation&lt;/a&gt;.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-sns-push-four-regions/",
-      "publishedAt": "2026-11-12T16:00:00.000Z",
-      "updatedAt": "2026-11-12T16:00:00.000Z",
-      "categories": [
-        "Serverless",
-        "AWS Govcloud Us",
-        "Amazon Sns"
-      ],
-      "services": [
-        "SNS"
-      ],
-      "tags": [
-        "serverless",
-        "aws govcloud us",
-        "amazon sns",
-        "sns"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "8dbbab512d1530fc",
-      "title": "AWS Quick enhances granular governance with the ability to restrict structured data sources",
-      "description": "Today, AWS Quick is announcing the general availability of structured data connector restrictions through custom permissions. This capability gives administrators granular control over which types of data sources users can create, update, or share, helping organizations enforce data governance requirements while enabling self-service analytics. With this feature, administrators can configure custom permissions profiles in Enterprise edition through the Quick UI, APIs, or AWS Command Line Interface. For example, an organization can allow users to create Amazon Redshift data sources while restri",
-      "descriptionHtml": "&lt;p&gt;Today, AWS Quick is announcing the general availability of structured data connector restrictions through custom permissions. This capability gives administrators granular control over which types of data sources users can create, update, or share, helping organizations enforce data governance requirements while enabling self-service analytics.&lt;br&gt; &lt;br&gt; With this feature, administrators can configure &lt;a href=\"https://docs.aws.amazon.com/quick/latest/userguide/custom-permissions.html\"&gt;custom permissions profiles&lt;/a&gt; in Enterprise edition through the Quick UI, APIs, or AWS Command Line Interface. For example, an organization can allow users to create Amazon Redshift data sources while restricting the creation of file-upload data sources. Administrators can also prevent users from sharing data sources for a particular connector. Create, update, and share restrictions can be configured independently, providing more precise controls than restrictions that apply to all data source types.&lt;br&gt; &lt;br&gt; This feature is now available in all supported AWS Quick Regions listed &lt;a href=\"https://docs.aws.amazon.com/quick/latest/userguide/regions.html\"&gt;here&lt;/a&gt;. To learn more, check our documentation &lt;a href=\"https://docs.aws.amazon.com/quick/latest/userguide/custom-permissions.html\"&gt;here&lt;/a&gt;.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-structured-data-source-restrictions/",
-      "publishedAt": "2026-11-12T09:00:00.000Z",
-      "updatedAt": "2026-11-12T09:00:00.000Z",
-      "categories": [
-        "Artificial Intelligence"
-      ],
-      "services": [],
-      "tags": [
-        "artificial intelligence"
       ],
       "isNew": true
     }
