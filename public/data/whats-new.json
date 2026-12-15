@@ -1,7 +1,291 @@
 {
-  "lastUpdated": "2026-12-13T23:31:01.543Z",
+  "lastUpdated": "2026-12-15T04:35:02.481Z",
   "itemCount": 500,
   "items": [
+    {
+      "id": "5bbf9a55ae6e0505",
+      "title": "Amazon Managed Service for Apache Flink reduces downtime during application updates, maintenance, and scaling by 70%",
+      "description": "Applications running Apache Flink 2.2 and later on Amazon Managed Service for Apache Flink now have at least 70% less downtime during updates, maintenance, and scaling, compared with open-source Apache Flink. As a result, downstream systems see less processing lag. Each of these operations now runs as a blue/green deployment in Amazon Managed Service for Apache Flink. A new job is prepared on new infrastructure while your current job keeps processing data. Your current job then stops and hands its state to the new job, which picks up where the current job left off with the same processing sema",
+      "descriptionHtml": "&lt;p&gt;Applications running Apache Flink 2.2 and later on Amazon Managed Service for Apache Flink now have at least 70% less downtime during updates, maintenance, and scaling, compared with open-source Apache Flink. As a result, downstream systems see less processing lag. Each of these operations now runs as a blue/green deployment in Amazon Managed Service for Apache Flink. A new job is prepared on new infrastructure while your current job keeps processing data. Your current job then stops and hands its state to the new job, which picks up where the current job left off with the same processing semantics, including exactly-once.&lt;/p&gt; \n&lt;p&gt;The reduced downtime applies automatically to applications running Flink version 2.2 and later on Amazon Managed Service for Apache Flink, and requires no changes to your application code or configuration. It is available in all AWS Regions where Amazon Managed Service for Apache Flink is available.&lt;/p&gt; \n&lt;p&gt;To learn more, see the Amazon Managed Service for Apache Flink &lt;a href=\"https://docs.aws.amazon.com/managed-flink/latest/java/what-is.html\"&gt;Developer Guide&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/managed-flink-reduces-downtime/",
+      "publishedAt": "2026-12-14T22:31:00.000Z",
+      "updatedAt": "2026-12-14T22:31:00.000Z",
+      "categories": [
+        "Amazon Managed Service For Apache Flink",
+        "Analytics"
+      ],
+      "services": [],
+      "tags": [
+        "amazon managed service for apache flink",
+        "analytics"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "cccdb3e6db320f58",
+      "title": "Amazon Cognito launches version 10 of the Identity SDK for JavaScript",
+      "description": "Amazon Cognito now provides version 10 of the Amazon Cognito Identity SDK for JavaScript. With it, you can add sign-up, sign-in, and session management to browser, server, and edge applications with a single library. Amazon Cognito helps you implement secure sign-in and access control for users, AI agents, and microservices. Previously, you had to choose between an older version of the SDK, which doesn't support recent Amazon Cognito features, the AWS SDK, which requires you to call each API operation and manage tokens yourself, or AWS Amplify, which requires the Amplify framework. Version 10 ",
+      "descriptionHtml": "&lt;p&gt;&lt;a href=\"https://aws.amazon.com/cognito/\"&gt;Amazon Cognito&lt;/a&gt; now provides version 10 of the Amazon Cognito Identity SDK for JavaScript. With it, you can add sign-up, sign-in, and session management to browser, server, and edge applications with a single library. Amazon Cognito helps you implement secure sign-in and access control for users, AI agents, and microservices. Previously, you had to choose between an older version of the SDK, which doesn't support recent Amazon Cognito features, the AWS SDK, which requires you to call each API operation and manage tokens yourself, or AWS Amplify, which requires the Amplify framework.&lt;/p&gt; \n&lt;p&gt;Version 10 supports passkeys, choice-based authentication, email one-time passwords, multi-factor authentication with authenticator apps, and failover between multi-Region replicas. It also runs on servers with app clients that use a client secret, so a server-rendered web app can sign users in and keep their sessions in secure cookies.&lt;/p&gt; \n&lt;p&gt;When you upgrade from version 6, your users stay signed in because the new SDK reads the sessions that version 6 stored. The new SDK has no dependency on the AWS SDK or Amplify, and its method names follow Amplify JavaScript v6, which makes it easier to move code written for Amplify. You can install the SDK from npm and use it with user pools in all &lt;a href=\"https://aws.amazon.com/about-aws/global-infrastructure/regional-product-services/\"&gt;AWS Regions&lt;/a&gt; where Amazon Cognito is available. To learn more, see &lt;a href=\"https://github.com/aws/amazon-cognito-identity-js\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;Amazon Cognito Identity SDK for JavaScript&lt;/a&gt; on GitHub.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/cognito-js-sdk-v10/",
+      "publishedAt": "2026-12-14T19:00:00.000Z",
+      "updatedAt": "2026-12-14T19:00:00.000Z",
+      "categories": [
+        "Amazon Cognito",
+        "Security Identity And Compliance"
+      ],
+      "services": [
+        "Cognito"
+      ],
+      "tags": [
+        "amazon cognito",
+        "security identity and compliance",
+        "cognito"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "01dc32d3369a2975",
+      "title": "AWS announces general availability of Policy-Based Routing on AWS Transit Gateway",
+      "description": "AWS Transit Gateway now supports Policy-Based Routing (PBR), giving network administrators granular control over how traffic is forwarded across their AWS network. With PBR, forwarding decisions can be based on a combination of packet attributes including source and destination IP addresses, ports, and protocol rather than destination IP address alone. Previously, customers needing traffic steering or workload isolation had to build multi-VPC architectures with additional routing hops, adding complexity and operational overhead. PBR eliminates this by extending Transit Gateway's native routing",
+      "descriptionHtml": "&lt;p&gt;AWS Transit Gateway now supports Policy-Based Routing (PBR), giving network administrators granular control over how traffic is forwarded across their AWS network. With PBR, forwarding decisions can be based on a combination of packet attributes including source and destination IP addresses, ports, and protocol rather than destination IP address alone.&lt;br&gt; &lt;br&gt; Previously, customers needing traffic steering or workload isolation had to build multi-VPC architectures with additional routing hops, adding complexity and operational overhead. PBR eliminates this by extending Transit Gateway's native routing capabilities, enabling security architects and enterprise network teams to classify and direct traffic inline without extra infrastructure. Customers associate a policy table with a Transit Gateway attachment and define an ordered set of rules. Each rule classifies traffic and directs matching packets to a specified route table using first-match-wins logic. This supports use cases such as steering sensitive workloads through AWS Network Firewall or third-party inspection appliances, routing application traffic over AWS Direct Connect or AWS VPN paths based on source, port, or protocol, and isolating production and development environments into separate routing domains to limit lateral movement.&lt;br&gt; &lt;br&gt; Policy-Based Routing for AWS Transit Gateway is now available in AWS GovCloud (US-East), AWS GovCloud (US-West). You can configure PBR using the AWS Management Console, AWS Command Line Interface (CLI), and the AWS Software Development Kit (SDK). PBR incurs no additional charge beyond standard Transit Gateway fees. To learn more about Transit Gateway Policy-Based Routing, visit the &lt;a href=\"https://aws.amazon.com/transit-gateway/\"&gt;&lt;u&gt;AWS Transit Gateway product page&lt;/u&gt;&lt;/a&gt;. For detailed configuration instructions, refer to the &lt;a href=\"https://docs.aws.amazon.com/vpc/latest/tgw/\"&gt;&lt;u&gt;AWS Transit Gateway documentation&lt;/u&gt;&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-transit-gateway-policy-based-routing/",
+      "publishedAt": "2026-12-14T18:23:00.000Z",
+      "updatedAt": "2026-12-14T18:23:00.000Z",
+      "categories": [
+        "Networking And Content Delivery",
+        "AWS Govcloud Us",
+        "Amazon Vpc",
+        "AWS Transit Gateway"
+      ],
+      "services": [
+        "VPC",
+        "Transit Gateway"
+      ],
+      "tags": [
+        "networking and content delivery",
+        "aws govcloud us",
+        "amazon vpc",
+        "aws transit gateway",
+        "vpc",
+        "transit gateway"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "18d18ae73233f2ae",
+      "title": "AWS Network Firewall now detects Agentic Offensive Frameworks",
+      "description": "AWS Network Firewall active threat defense managed rule groups now include indicators of compromise (IoCs) for numerous Agentic Offensive Frameworks (AOFs), including ARTEX, Cairn, CyberStrike, CyberStrike AI, HexStrike, PentAGI, RedAmon, RedCell, ScopeWeaver, Strix, and Xalgorix. Active threat defense managed rule groups provides automated, intelligence-driven protection against dynamic, ongoing threat activities observed across AWS infrastructure. AWS adds these IoCs to the Active threat defense managed rule group for you, so you don't need to update any rules. Threat actors are using AOFs t",
+      "descriptionHtml": "&lt;p&gt;AWS Network Firewall active threat defense managed rule groups now include indicators of compromise (IoCs) for numerous Agentic Offensive Frameworks (AOFs), including ARTEX, Cairn, CyberStrike, CyberStrike AI, HexStrike, PentAGI, RedAmon, RedCell, ScopeWeaver, Strix, and Xalgorix. Active threat defense managed rule groups provides automated, intelligence-driven protection against dynamic, ongoing threat activities observed across AWS infrastructure. AWS adds these IoCs to the Active threat defense managed rule group for you, so you don't need to update any rules.&lt;/p&gt; \n&lt;p&gt;Threat actors are using AOFs to automate reconnaissance, find vulnerabilities, and run attacks faster and at larger scale. If you already use active threat defense managed rule groups, your firewalls now block traffic to and from infrastructure tied to these frameworks, with no action needed. Your security team can respond to these agentic threats right away without researching, writing, or maintaining its own rules.&lt;/p&gt; \n&lt;p&gt;Active threat defense managed rule groups are turned on by default in Network Firewall policies, and it's included in the recommended policy for automated internet firewall mode.&lt;/p&gt; \n&lt;p&gt;To get started with AWS Network Firewall with active threat defense managed rule groups, visit the AWS Network Firewall console or refer to our &lt;a href=\"https://docs.aws.amazon.com/network-firewall/latest/developerguide/aws-managed-rule-groups-atd.html\" target=\"_blank\"&gt;&lt;u&gt;documentation&lt;/u&gt;&lt;/a&gt;. This feature is supported in all &lt;a href=\"https://aws.amazon.com/about-aws/global-infrastructure/regional-product-services/\" target=\"_blank\"&gt;&lt;u&gt;AWS Regions&lt;/u&gt;&lt;/a&gt; where AWS Network Firewall is available today, including the AWS GovCloud (US) Regions and China Regions. For more information about AWS Network Firewall and its features, please visit the AWS Network Firewall &lt;a href=\"https://aws.amazon.com/network-firewall/\" target=\"_blank\"&gt;product page&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-network-firewall-agentic-offensive-frameworks",
+      "publishedAt": "2026-12-14T18:00:00.000Z",
+      "updatedAt": "2026-12-14T18:00:00.000Z",
+      "categories": [
+        "AWS Network Firewall",
+        "Security Identity And Compliance"
+      ],
+      "services": [
+        "AWS Network Firewall"
+      ],
+      "tags": [
+        "aws network firewall",
+        "security identity and compliance"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "5f66358cc6f391a8",
+      "title": "Amazon DynamoDB global tables with multi-Region strong consistency now support converting single-Region tables with data",
+      "description": "Amazon DynamoDB now supports converting an existing single-Region table that contains data into a global table with multi-Region strong consistency (MRSC). DynamoDB copies the existing data to the new replicas while the original table continues serving reads and writes, so you can adopt MRSC for an existing application without creating a replacement table, building a data migration pipeline, or moving application traffic. After the conversion completes, MRSC provides strongly consistent reads across Regions and a recovery point objective (RPO) of zero for acknowledged writes. This supports app",
+      "descriptionHtml": "&lt;p&gt;&lt;a href=\"https://docs.aws.amazon.com/dynamodb/\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;Amazon DynamoDB&lt;/a&gt; now supports converting an existing single-Region table that contains data into a global table with multi-Region strong consistency (MRSC). DynamoDB copies the existing data to the new replicas while the original table continues serving reads and writes, so you can adopt MRSC for an existing application without creating a replacement table, building a data migration pipeline, or moving application traffic.&lt;/p&gt; \n&lt;p&gt;After the conversion completes, MRSC provides strongly consistent reads across Regions and a recovery point objective (RPO) of zero for acknowledged writes. This supports applications such as user profile management, inventory tracking, and order state management that require strong consistency and high availability across Regions. When a conversion begins, the table starts operating with the higher write and strongly consistent read latency of an MRSC global table, so you can validate your application against the MRSC latency profile before conversion completes.&lt;/p&gt; \n&lt;p&gt;This capability is available in all 15 commercial AWS Regions where MRSC is supported, including US East (N. Virginia, Ohio), US West (Oregon), Canada (Central), Europe (Ireland, London, Paris, Frankfurt, Stockholm, Spain), and Asia Pacific (Tokyo, Seoul, Osaka, Mumbai, Singapore).&lt;/p&gt; \n&lt;p&gt;To get started, use the AWS Management Console, AWS CLI, or DynamoDB API. For prerequisites, conversion steps, and latency considerations, see &lt;a href=\"https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/global-tables-mrsc.html#global-tables-mrsc.conversion\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;Converting a single-Region table to MRSC&lt;/a&gt; in the Amazon DynamoDB Developer Guide.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/dynamodb-mrsc-convert-tables-data/",
+      "publishedAt": "2026-12-14T17:00:00.000Z",
+      "updatedAt": "2026-12-14T17:00:00.000Z",
+      "categories": [
+        "Amazon Dynamodb"
+      ],
+      "services": [
+        "DynamoDB"
+      ],
+      "tags": [
+        "amazon dynamodb",
+        "dynamodb"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "229122740097442e",
+      "title": "AWS CodeBuild now supports Lambda MicroVM compute",
+      "description": "AWS CodeBuild is a fully managed continuous integration service that compiles source code, runs tests, and produces software packages that are ready to deploy. AWS CodeBuild customers can now use Lambda MicroVMs to build and test their software packages. Builds on Lambda MicroVM offer customers fast startup times, Docker support, and build timeouts of up to 8 hours. Each build gets its own MicroVM, providing high isolation. CodeBuild on Lambda MicroVM compute configurations provide up to 32 GB memory, 16 vCPUs, and 128 GB of disk space. With the MicroVM pricing model, you pay per second for th",
+      "descriptionHtml": "&lt;p&gt;AWS CodeBuild is a fully managed continuous integration service that compiles source code, runs tests, and produces software packages that are ready to deploy. AWS CodeBuild customers can now use Lambda MicroVMs to build and test their software packages. Builds on Lambda MicroVM offer customers fast startup times, Docker support, and build timeouts of up to 8 hours. Each build gets its own MicroVM, providing high isolation.&lt;/p&gt; \n&lt;p&gt;CodeBuild on Lambda MicroVM compute configurations provide up to 32 GB memory, 16 vCPUs, and 128 GB of disk space. With the MicroVM pricing model, you pay per second for the base resources, and additionally only for the extra resources allocated on top. To learn more, see the &lt;a href=\"https://aws.amazon.com/codebuild/pricing\"&gt;AWS CodeBuild pricing page&lt;/a&gt;. This new compute option is ideal for teams building containerized applications, using self-hosted runners, or executing frequent build jobs that benefit from rapid initialization. Existing buildspec files work unchanged.&lt;/p&gt; \n&lt;p&gt;CodeBuild on Lambda MicroVM compute is now available in US East (Ohio, N. Virginia), US West (N. California, Oregon), Canada (Central), South America (Sao Paulo), Europe (Frankfurt, Ireland, London, Paris, Stockholm, Spain), Asia Pacific (Hong Kong, Tokyo, Seoul, Osaka, Singapore, Sydney, Malaysia, Thailand, Mumbai). For more information about the AWS Regions where CodeBuild is available, see the &lt;a href=\"https://aws.amazon.com/about-aws/global-infrastructure/regional-product-services/\"&gt;AWS Regions page&lt;/a&gt;.&lt;/p&gt; \n&lt;p&gt;To learn more, visit the &lt;a href=\"https://aws.amazon.com/codebuild/\"&gt;AWS CodeBuild product page&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/codebuild-lambda-microvm-support/",
+      "publishedAt": "2026-12-14T16:10:00.000Z",
+      "updatedAt": "2026-12-14T16:10:00.000Z",
+      "categories": [
+        "AWS Codebuild"
+      ],
+      "services": [
+        "Lambda",
+        "CodeBuild"
+      ],
+      "tags": [
+        "aws codebuild",
+        "lambda",
+        "codebuild"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "e5b5c2704894d2c8",
+      "title": "Amazon MSK Express brokers, including data delivery to streaming tables for Apache Iceberg, are now available in the AWS European Sovereign Cloud (Germany) region",
+      "description": "You can now create provisioned Amazon Managed Streaming for Apache Kafka (Amazon MSK) clusters with Express brokers in the AWS European Sovereign Cloud (Germany) region, on both M7g and AWS Graviton4-based M8g instances. You can also use Express brokers to deliver data to streaming tables for Apache Iceberg on Amazon S3 Tables. Express brokers are a broker type for Amazon MSK Provisioned designed to deliver up to 3x more throughput per broker, scale up to 20x faster, and reduce recovery time by 90% compared to Standard brokers running Apache Kafka. Express brokers come pre-configured with Kafk",
+      "descriptionHtml": "&lt;p&gt;You can now create provisioned Amazon Managed Streaming for Apache Kafka (Amazon MSK) clusters with Express brokers in the AWS European Sovereign Cloud (Germany) region, on both M7g and AWS Graviton4-based M8g instances. You can also use Express brokers to deliver data to streaming tables for Apache Iceberg on Amazon S3 Tables.&lt;/p&gt; \n&lt;p&gt;Express brokers are a broker type for Amazon MSK Provisioned designed to deliver up to 3x more throughput per broker, scale up to 20x faster, and reduce recovery time by 90% compared to Standard brokers running Apache Kafka. Express brokers come pre-configured with Kafka best practices by default, support all Kafka APIs, and provide the same low-latency performance that Amazon MSK customers expect, so you can continue using existing client applications without any changes. Express brokers on AWS Graviton4-based M8g deliver 15% lower compute costs, up to 45% lower P99 produce latency, and 2x faster catch-up for consumers that fall behind, compared to Express brokers on M7g instances.&lt;/p&gt; \n&lt;p&gt;With data delivery to streaming tables, Express brokers continuously materialize Apache Kafka topics as Apache Iceberg tables on Amazon S3 Tables, so you can unify real-time data with your analytics without operating custom pipelines. Intelligent inline compaction keeps query performance predictable without sacrificing data freshness, and you can query or transform the data with the engine of your choice, including Apache Spark, Trino, or Apache Flink. Compared to self-managed deployments, this capability can reduce the cost of ingesting and delivering Kafka data into Amazon S3 Tables by up to 60% and reduce downstream query costs by up to 30%.&lt;/p&gt; \n&lt;p&gt;To get started, create a new cluster with Express brokers through the AWS Management Console or the AWS CLI, then enable data delivery to streaming tables on your Express cluster in the Amazon MSK console or with the MSK APIs. To learn more, see the &lt;a href=\"https://docs.aws.amazon.com/msk/latest/developerguide/msk-broker-types-express.html\"&gt;Amazon MSK Developer Guide&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-msk-express-streaming-tables-for-apache-iceberg-additional-regions",
+      "publishedAt": "2026-12-14T16:00:00.000Z",
+      "updatedAt": "2026-12-14T16:00:00.000Z",
+      "categories": [
+        "Amazon Msk",
+        "Analytics"
+      ],
+      "services": [
+        "MSK"
+      ],
+      "tags": [
+        "amazon msk",
+        "analytics",
+        "msk"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "6c0f68de6d43aff1",
+      "title": "The AWS assistant now provides general guidance to AWS Management Console users without IAM permissions",
+      "description": "Starting today, the AWS assistant provides guidance based on public AWS knowledge to all AWS Management Console users, without requiring them to set up AWS Identity and Access Management (IAM) permissions. There's no additional cost, and administrators don't need to take any action. Users who already have full assistant permissions see no change. For users without IAM permissions, the assistant doesn't access account resources or store conversation history on the server. For example, a user can ask \"How do I enable versioning on an Amazon S3 bucket?\" and get an answer with links to the relevan",
+      "descriptionHtml": "&lt;p&gt;Starting today, the AWS assistant provides guidance based on public AWS knowledge to all AWS Management Console users, without requiring them to set up AWS Identity and Access Management (IAM) permissions. There's no additional cost, and administrators don't need to take any action. Users who already have full assistant permissions see no change.&lt;/p&gt; \n&lt;p&gt;For users without IAM permissions, the assistant doesn't access account resources or store conversation history on the server. For example, a user can ask \"How do I enable versioning on an Amazon S3 bucket?\" and get an answer with links to the relevant documentation and console page. However, if a user asks about their own resources, such as \"List my S3 buckets\", the assistant explains that it can't access account resources and gives steps so the user can find the answer themselves. To get full functionality, users can follow the \"Add permission\" link in the AWS assistant settings to set up permissions, or choose \"Copy request to admin\" to send a request to their administrator.&lt;/p&gt; \n&lt;p&gt;This capability is available to Management Console users in &lt;a href=\"https://docs.aws.amazon.com/assistant/latest/userguide/regions.html\"&gt;all regions where the AWS assistant is available&lt;/a&gt;. Prompts from users without IAM permissions are &lt;a href=\"https://docs.aws.amazon.com/assistant/latest/userguide/cross-region-processing.html\"&gt;processed in the US East (N. Virginia) Region&lt;/a&gt;. To learn more about AWS assistant permissions, see &lt;a href=\"https://docs.aws.amazon.com/assistant/latest/userguide/permissions-reference.html\"&gt;Permissions reference for the AWS assistant&lt;/a&gt;. To get started, see &lt;a href=\"https://docs.aws.amazon.com/assistant/latest/userguide/getting-started.html\"&gt;Getting Started with the AWS assistant&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-assistant-without-iam-permissions/",
+      "publishedAt": "2026-12-14T08:00:00.000Z",
+      "updatedAt": "2026-12-14T08:00:00.000Z",
+      "categories": [
+        "AWS Management Console"
+      ],
+      "services": [
+        "IAM"
+      ],
+      "tags": [
+        "aws management console",
+        "iam"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "fc48d8eee35d8ae9",
+      "title": "Amazon Bedrock adds Claude Sonnet 5.5 and Claude Haiku 5.5 in-region support in the UK (London)",
+      "description": "Amazon Bedrock now adds in-region inference support for Claude Sonnet 5.5 and Claude Haiku 5.5 in the UK (London) Region. Customers in regulated industries, including financial services, healthcare, and the public sector, can now use more of the latest Claude models while keeping inference within the United Kingdom. With this launch, UK customers can choose the Claude model that best fits each workload, from Claude Opus 5.5 for complex reasoning to Claude Haiku 5.5 for fast, cost-efficient tasks, all with in-region inference in London (eu-west-2). Amazon Bedrock processes inference requests an",
+      "descriptionHtml": "&lt;p&gt;Amazon Bedrock now adds in-region inference support for Claude Sonnet 5.5 and Claude Haiku 5.5 in the UK (London) Region. Customers in regulated industries, including financial services, healthcare, and the public sector, can now use more of the latest Claude models while keeping inference within the United Kingdom.&lt;/p&gt;\n&lt;p&gt;With this launch, UK customers can choose the Claude model that best fits each workload, from Claude Opus 5.5 for complex reasoning to Claude Haiku 5.5 for fast, cost-efficient tasks, all with in-region inference in London (eu-west-2). Amazon Bedrock processes inference requests and data within the Region you call, so teams can build with the latest Claude models while keeping processing in the UK.&lt;/p&gt;\n&lt;p&gt;To learn more, see the &lt;a href=\"https://docs.aws.amazon.com/bedrock/latest/userguide/\" target=\"_blank\"&gt;Amazon Bedrock User Guide&lt;/a&gt; and &lt;a href=\"https://docs.aws.amazon.com/bedrock/latest/userguide/models-region-compatibility.html\" target=\"_blank\"&gt;Regional availability by models&lt;/a&gt;. To get started with Claude models on Amazon Bedrock, visit the &lt;a href=\"https://console.aws.amazon.com/bedrock/\" target=\"_blank\"&gt;Amazon Bedrock console&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-claude-55-uk-london/",
+      "publishedAt": "2026-12-14T08:00:00.000Z",
+      "updatedAt": "2026-12-14T08:00:00.000Z",
+      "categories": [
+        "Amazon Bedrock",
+        "Artificial Intelligence"
+      ],
+      "services": [
+        "Bedrock",
+        "Claude"
+      ],
+      "tags": [
+        "amazon bedrock",
+        "artificial intelligence",
+        "bedrock",
+        "claude"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "eebb4281387f4ed0",
+      "title": "AWS Quick expands Generate Analysis to edit existing analyses with natural language",
+      "description": "AWS Quick Sight Dashboard authors can now edit analyses with natural language in AWS Quick, eliminating repetitive clicks through menus, sheets, and formulas. This expansion of Generate Analysis makes dashboard authoring easier. Both editing and generating analyses now happen in the same chat where you describe what you want and AWS Quick updates the analysis for you. To edit an analysis, open the chat inside any analysis built on datasets and describe the change, such as adding a sheet, changing a chart type, applying a filter to every sheet, or moving KPIs to the top. You can also add, chang",
+      "descriptionHtml": "&lt;p&gt;AWS Quick Sight Dashboard authors can now edit analyses with natural language in AWS Quick, eliminating repetitive clicks through menus, sheets, and formulas. This expansion of &lt;a href=\"https://aws.amazon.com/about-aws/whats-new/2026/09/generate-sheet-and-generate-analysis-from-an-image/\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;Generate Analysis&lt;/a&gt; makes dashboard authoring easier. Both editing and generating analyses now happen in the same chat where you describe what you want and AWS Quick updates the analysis for you.&lt;/p&gt; \n&lt;p&gt;To edit an analysis, open the chat inside any analysis built on datasets and describe the change, such as adding a sheet, changing a chart type, applying a filter to every sheet, or moving KPIs to the top. You can also add, change, rename, and delete calculated fields by describing the metric you want. AWS Quick writes the expression and checks it before saving. When you need a chart type that isn't available natively, such as a Pareto, bullet, or sunburst chart, describe it and AWS Quick builds it with Highcharts.&lt;/p&gt; \n&lt;p&gt;Editing analyses with natural language is available for Enterprise users in the &lt;a href=\"https://docs.aws.amazon.com/quick/latest/userguide/regions.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;AWS Regions&lt;/a&gt; where AWS Quick is available. To learn more, see &lt;a href=\"https://docs.aws.amazon.com/quick/latest/userguide/editing-analysis-with-chat.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;Editing an analysis with chat&lt;/a&gt; in the AWS Quick User Guide. To get started, open an analysis and choose the chat icon.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/quick-edit-analysis/",
+      "publishedAt": "2026-12-14T08:00:00.000Z",
+      "updatedAt": "2026-12-14T08:00:00.000Z",
+      "categories": [
+        "Artificial Intelligence"
+      ],
+      "services": [],
+      "tags": [
+        "artificial intelligence"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "42d5e581aec042ba",
+      "title": "AWS Network Firewall adds logical operators for container attribute filters",
+      "description": "AWS Network Firewall now supports logical operators (OR and NOT) in container attribute-based inspection filters for Amazon Elastic Kubernetes Service (Amazon EKS) and Amazon Elastic Container Service (Amazon ECS). Until now, filters treated every condition as a strict AND, so you needed a separate container association for each label combination. With OR and NOT, you can put several conditions in one container association. Logical operators let you write rules the way you think about your workloads. For example, `app=payments OR app=checkout` applies one policy to two related applications, an",
+      "descriptionHtml": "&lt;p&gt;AWS Network Firewall now supports logical operators (OR and NOT) in container attribute-based inspection filters for Amazon Elastic Kubernetes Service (Amazon EKS) and Amazon Elastic Container Service (Amazon ECS). Until now, filters treated every condition as a strict AND, so you needed a separate container association for each label combination. With OR and NOT, you can put several conditions in one container association.&lt;/p&gt; \n&lt;p&gt;Logical operators let you write rules the way you think about your workloads. For example, `app=payments OR app=checkout` applies one policy to two related applications, and `!sys:cluster` excludes system workloads from a rule. This means you need far fewer container associations, firewall policies are simpler to manage, and coverage stays consistent as your container environments grow. You can also use logical operators with wildcard patterns, such as `app=payments-*`, to cover even more workloads with a single filter.&lt;/p&gt; \n&lt;p&gt;Logical operators for container attribute filters are available in all AWS Regions where AWS Network Firewall supports container attribute-based inspection. For a full list of supported Regions, see the &lt;a href=\"https://aws.amazon.com/about-aws/global-infrastructure/regional-product-services/\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;AWS Region Table&lt;/a&gt;.&lt;/p&gt; \n&lt;p&gt;To learn more, see the &lt;a href=\"https://docs.aws.amazon.com/network-firewall/latest/developerguide/container-associations.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;AWS Network Firewall Developer Guide&lt;/a&gt; and the &lt;a href=\"https://aws.amazon.com/network-firewall/\" target=\"_blank\"&gt;AWS Network Firewall product page&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/network-firewall-logical-operators/",
+      "publishedAt": "2026-12-14T08:00:00.000Z",
+      "updatedAt": "2026-12-14T08:00:00.000Z",
+      "categories": [
+        "Amazon Ecs",
+        "AWS Network Firewall",
+        "Amazon Eks"
+      ],
+      "services": [
+        "ECS",
+        "EKS",
+        "AWS Network Firewall"
+      ],
+      "tags": [
+        "amazon ecs",
+        "aws network firewall",
+        "amazon eks",
+        "ecs",
+        "eks"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "c343f8863b7869bf",
+      "title": "Amazon S3 Express One Zone is now available in 6 additional AWS Regions",
+      "description": "The Amazon S3 Express One Zone storage class is now available in 6 additional AWS Regions: Asia Pacific (Osaka), Europe (Milan), Israel (Tel Aviv), Asia Pacific (Hyderabad), Asia Pacific (Melbourne), and Asia Pacific (Thailand). Amazon S3 Express One Zone is a high-performance, single-Availability Zone storage class purpose-built to deliver consistent single-digit millisecond data access for your most frequently accessed data and latency-sensitive applications. S3 Express One Zone delivers data access speed up to 10x faster and request costs up to 80% lower than S3 Standard. It enables workloa",
+      "descriptionHtml": "&lt;p&gt;The Amazon S3 Express One Zone storage class is now available in 6 additional AWS Regions: Asia Pacific (Osaka), Europe (Milan), Israel (Tel Aviv), Asia Pacific (Hyderabad), Asia Pacific (Melbourne), and Asia Pacific (Thailand).&lt;/p&gt; \n&lt;p&gt;Amazon S3 Express One Zone is a high-performance, single-Availability Zone storage class purpose-built to deliver consistent single-digit millisecond data access for your most frequently accessed data and latency-sensitive applications. S3 Express One Zone delivers data access speed up to 10x faster and request costs up to 80% lower than S3 Standard. It enables workloads such as machine learning training, interactive analytics, and key-value caching in AI search engines to achieve fast data access with high durability and availability.&lt;/p&gt; \n&lt;p&gt;With this expansion, S3 Express One Zone is now available in &lt;a href=\"https://docs.aws.amazon.com/AmazonS3/latest/userguide/s3-express-Endpoints.html\" target=\"_blank\"&gt;25 AWS Regions&lt;/a&gt;. For pricing details, visit the &lt;a href=\"https://aws.amazon.com/s3/pricing/\" target=\"_blank\"&gt;S3 pricing page&lt;/a&gt;. To learn more, visit the &lt;a href=\"https://aws.amazon.com/s3/storage-classes/express-one-zone/\" target=\"_blank\"&gt;product page&lt;/a&gt; and &lt;a href=\"https://docs.aws.amazon.com/AmazonS3/latest/userguide/s3-express-getting-started.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;documentation&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/s3-express-one-zone-6-additional-regions/",
+      "publishedAt": "2026-12-14T08:00:00.000Z",
+      "updatedAt": "2026-12-14T08:00:00.000Z",
+      "categories": [
+        "Storage",
+        "Amazon S3"
+      ],
+      "services": [
+        "S3"
+      ],
+      "tags": [
+        "storage",
+        "amazon s3",
+        "s3"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "c1c0af01362d26c1",
+      "title": "Amazon Aurora DSQL now supports multi-Region clusters in three additional regions",
+      "description": "Amazon Aurora DSQL now supports Multi-Region peering between Melbourne and Sydney. Aurora DSQL is a serverless, distributed relational database optimized for transactional workloads with an active-active, highly available architecture. Customers building distributed applications can now choose these two Asia Pacific Regions as peer or witness Regions when creating multi-Region clusters. Multi-Region peered clusters in Aurora DSQL provide active Regional endpoints that present a single logical database for concurrent read and write operations with strong data consistency. Customers can now crea",
+      "descriptionHtml": "&lt;p&gt;&lt;a href=\"https://aws.amazon.com/rds/aurora/dsql/?refid=f1097432-a884-4027-abe8-3dbd6d9c5cdc\"&gt;Amazon Aurora DSQL&lt;/a&gt;&amp;nbsp;now supports Multi-Region peering between Melbourne and Sydney. Aurora DSQL is a serverless, distributed relational database optimized for transactional workloads with an active-active, highly available architecture. Customers building distributed applications can now choose these two Asia Pacific Regions as peer or witness Regions when creating multi-Region clusters.&lt;/p&gt; \n&lt;p&gt;Multi-Region peered clusters in Aurora DSQL provide active Regional endpoints that present a single logical database for concurrent read and write operations with strong data consistency. Customers can now create multi-Region clusters using any two of the available regions for peer clusters and select any other region from the list as the witness region..&lt;/p&gt; \n&lt;p&gt;These new regions are now available for multi-Region clusters. For more information, see the &lt;a href=\"https://docs.aws.amazon.com/aurora-dsql/latest/userguide/what-is-aurora-dsql.html#aurora-dsql-multi-region-availability\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;Aurora DSQL User Guide&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-expands-to-three-regions/",
+      "publishedAt": "2026-12-14T08:00:00.000Z",
+      "updatedAt": "2026-12-14T08:00:00.000Z",
+      "categories": [
+        "Databases"
+      ],
+      "services": [
+        "Aurora"
+      ],
+      "tags": [
+        "databases",
+        "aurora"
+      ],
+      "isNew": true
+    },
     {
       "id": "c2dff0e6c705d555",
       "title": "OpenAI GPT-6.3 Astra is generally available on Amazon Bedrock",
@@ -919,7 +1203,7 @@
         "msk",
         "kafka"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "a2d2b6ee3612802a",
@@ -943,7 +1227,7 @@
         "direct connect",
         "connect"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "c94746a8fca14468",
@@ -964,7 +1248,7 @@
         "business productivity",
         "aiml"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "22e7d782d3f88dbb",
@@ -981,7 +1265,7 @@
       "tags": [
         "artificial intelligence"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "5a1722be08c267bd",
@@ -998,7 +1282,7 @@
       "tags": [
         "artificial intelligence"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "c213349587b42cac",
@@ -1018,7 +1302,7 @@
         "artificial intelligence",
         "s3"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "c219f20ae3f08a43",
@@ -1035,7 +1319,7 @@
       "tags": [
         "bedrock"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "cc946d5da96a6baa",
@@ -1052,7 +1336,7 @@
       "tags": [
         "bedrock"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "d078ac7d8aa671d6",
@@ -1074,7 +1358,7 @@
         "amazon elasticache",
         "elasticache"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "920ae7ce640110c8",
@@ -1096,7 +1380,7 @@
         "amazon connect",
         "connect"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "302b29c6534ed8d5",
@@ -1118,7 +1402,7 @@
         "amazon connect",
         "connect"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "ffd245f74a98c607",
@@ -1146,7 +1430,7 @@
         "dynamodb",
         "amplify"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "e5b1ea2a2cdb9072",
@@ -1166,7 +1450,7 @@
         "internet of things",
         "iot core"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "779e01715ff76977",
@@ -1188,7 +1472,7 @@
         "amazon ec2",
         "ec2"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "ed2aa8f9a79045b7",
@@ -1212,7 +1496,7 @@
         "bedrock",
         "claude"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "272d2e6050b55276",
@@ -10595,314 +10879,6 @@
         "storage",
         "backup",
         "rds"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "fdf1d8c8b3ea58b3",
-      "title": "AWS WAF advanced rate-based rules are now available in AWS GovCloud (US), Thailand, and Mexico",
-      "description": "AWS WAF advanced rate-based rules are now available in the Asia Pacific (Thailand), Mexico (Central), AWS GovCloud (US-East), and AWS GovCloud (US-West) Regions. Customers in these Regions can now aggregate requests using custom keys and choose a 1 or 2 minute evaluation window in addition to the existing 5 and 10 minute options, the same capabilities already available in other AWS Regions. A rate-based rule counts requests and applies an action, such as Block or CAPTCHA, when the request rate exceeds a limit you set. Previously, rate-based rules in these Regions could aggregate requests only ",
-      "descriptionHtml": "&lt;p&gt;AWS WAF advanced rate-based rules are now available in the Asia Pacific (Thailand), Mexico (Central), AWS GovCloud (US-East), and AWS GovCloud (US-West) Regions. Customers in these Regions can now aggregate requests using custom keys and choose a 1 or 2 minute evaluation window in addition to the existing 5 and 10 minute options, the same capabilities already available in other AWS Regions.&lt;/p&gt;\n&lt;p&gt;A rate-based rule counts requests and applies an action, such as Block or CAPTCHA, when the request rate exceeds a limit you set. Previously, rate-based rules in these Regions could aggregate requests only by IP address and used a 5 or 10 minute evaluation window. Now you can aggregate by request components such as HTTP headers, cookies, query strings, URI paths, HTTP methods, and label namespaces, and combine up to five of them into a composite key. For example, you can limit login attempts per IP address and User-Agent pair, or per session cookie, which helps against attacks spread across many IP addresses. A shorter evaluation window detects request floods sooner, and a longer window catches slower, sustained attacks.&lt;/p&gt;\n&lt;p&gt;You can configure these options in the AWS WAF console, the AWS CLI and SDKs, and AWS CloudFormation. There is no additional charge for these capabilities, and standard AWS WAF pricing applies. Advanced rate-based rules are now available in all commercial AWS Regions where AWS WAF is available and in the AWS GovCloud (US) Regions. To learn more, see &lt;a href=\"https://docs.aws.amazon.com/waf/latest/developerguide/waf-rule-statement-type-rate-based.html\" target=\"_blank\"&gt;Using rate-based rule statements&lt;/a&gt; in the AWS WAF Developer Guide.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/waf-advanced-rate-rules-available/",
-      "publishedAt": "2026-11-16T08:00:00.000Z",
-      "updatedAt": "2026-11-16T08:00:00.000Z",
-      "categories": [
-        "Security Identity And Compliance",
-        "AWS Waf"
-      ],
-      "services": [
-        "WAF"
-      ],
-      "tags": [
-        "security identity and compliance",
-        "aws waf",
-        "waf"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "eadd33356bbfb9d6",
-      "title": "AWS announces Networking Flexible Cost Allocation for Amazon VPC",
-      "description": "Amazon Virtual Private Cloud (VPC) now supports Networking Flexible Cost Allocation (FCA), which splits shared networking costs by the resources that actually drive them, so you can see what each team or application used. Until now, AWS Cost and Usage Report (CUR), including CUR 2.0 in AWS Data Exports, showed networking usage as a single item, and most customers split it across teams with custom scripts and manual estimates. FCA splits this line item by the resources that generated it. It supports NAT gateway data processing and data transfer, including traffic to the internet, and in-Region ",
-      "descriptionHtml": "&lt;p&gt;Amazon Virtual Private Cloud (VPC) now supports Networking Flexible Cost Allocation (FCA), which splits shared networking costs by the resources that actually drive them, so you can see what each team or application used. Until now, &lt;a href=\"https://aws.amazon.com/aws-cost-management/aws-cost-and-usage-reporting/\"&gt;AWS Cost and Usage Report&lt;/a&gt; (CUR), including CUR 2.0 in AWS Data Exports, showed networking usage as a single item, and most customers split it across teams with custom scripts and manual estimates. FCA splits this line item by the resources that generated it. It supports NAT gateway data processing and data transfer, including traffic to the internet, and in-Region Amazon Elastic Compute Cloud (Amazon EC2) and VPC peering data transfer.&lt;/p&gt;\n&lt;p&gt;Today, when several teams share a resource such as a NAT gateway, the account that owns it pays the full cost and can't see which team or application drove it. To work around this, some customers built custom scripts to analyze VPC Flow Logs, which takes ongoing engineering effort. Others used fixed-percentage splits, which overcharge some teams and undercharge others. FCA breaks down usage based on traffic sources, helping you accurately track financial metrics based on applications and teams. To get started, attach a cost allocation policy to a NAT gateway, VPC peering connection, or Amazon EC2 instance, then select Networking flexible cost allocation under split cost allocation data in the AWS Billing and Cost Management console. Allocated line items appear in your CUR within 24 hours. FCA changes only how costs are shown in your reports. Your bill and total charges stay the same.&lt;/p&gt;\n&lt;p&gt;FCA is available at no additional charge. It's supported in all AWS commercial Regions except Middle East (Bahrain) and Middle East (UAE). It's also available in the China Regions. It is not available in the AWS GovCloud (US) Regions. To learn more, visit the &lt;a href=\"https://docs.aws.amazon.com/vpc/latest/userguide/networking-flexible-cost-allocation.html\" target=\"_blank\"&gt;Networking FCA product page&lt;/a&gt;.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/networking-flexible-cost-allocation/",
-      "publishedAt": "2026-11-16T08:00:00.000Z",
-      "updatedAt": "2026-11-16T08:00:00.000Z",
-      "categories": [
-        "Networking And Content Delivery",
-        "Amazon Vpc",
-        "Cost Management"
-      ],
-      "services": [
-        "VPC"
-      ],
-      "tags": [
-        "networking and content delivery",
-        "amazon vpc",
-        "cost management",
-        "vpc"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "848784f3aac1dffb",
-      "title": "AWS IAM Identity Center now supports ForceAuthn in SAML requests",
-      "description": "AWS IAM Identity Center now gives you the option to require workforce users to re-authenticate with your external identity provider (IdP) each time their user interactive session expires. By default, when a user's session expires, IAM Identity Center renews it through the user's existing IdP session, and the user isn't prompted to sign in again. For organizations with strict security or compliance requirements that mandate explicit user verification at regular intervals, this automatic renewal may not meet policy requirements. When you set user re-authentication to Required and a user's user i",
-      "descriptionHtml": "&lt;p&gt;AWS IAM Identity Center now gives you the option to require workforce users to re-authenticate with your external identity provider (IdP) each time their user interactive session expires. By default, when a user's session expires, IAM Identity Center renews it through the user's existing IdP session, and the user isn't prompted to sign in again. For organizations with strict security or compliance requirements that mandate explicit user verification at regular intervals, this automatic renewal may not meet policy requirements.&lt;/p&gt; \n&lt;p&gt;When you set user re-authentication to Required and a user's user interactive session expires, IAM Identity Center prompts the user to re-authenticate with your external IdP. This helps you enforce stronger sign-in controls for regulated workloads. IAM Identity Center implements this by adding the SAML 2.0 ForceAuthn attribute to the SAML request sent to your IdP.&lt;/p&gt; \n&lt;p&gt;You can configure user re-authentication for any IAM Identity Center instance (organization or account) that's connected to an external IdP as its identity source. The setting applies only to service provider initiated sign-ins, where users sign in through your AWS access portal URL. Changes to the user re-authentication setting are logged in AWS CloudTrail, so you can audit when it was turned on or off.&lt;/p&gt; \n&lt;p&gt;User re-authentication is available in all AWS Regions where IAM Identity Center is available at no additional cost. To learn more, see &lt;a href=\"https://docs.aws.amazon.com/singlesignon/latest/userguide/require-user-reauthentication.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;Require user re-authentication&lt;/a&gt; in the AWS IAM Identity Center User Guide.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/iam-identity-center-reauth/",
-      "publishedAt": "2026-11-16T08:00:00.000Z",
-      "updatedAt": "2026-11-16T08:00:00.000Z",
-      "categories": [
-        "AWS Iam Identity Center",
-        "Security Identity And Compliance"
-      ],
-      "services": [
-        "IAM",
-        "IAM Identity Center"
-      ],
-      "tags": [
-        "aws iam identity center",
-        "security identity and compliance",
-        "iam",
-        "iam identity center"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "46ae89c4a39c888b",
-      "title": "AWS Network Firewall now supports context-aware rules with AWS Transit Gateway-attached firewalls",
-      "description": "AWS Network Firewall attached to AWS Transit Gateway now allows you to use context-aware rules in your firewall policy. Network Firewall is a managed firewall and intrusion prevention service that inspects and filters traffic across your virtual private clouds (VPCs). With context-aware rules, you write rules that reference context from VPC resources instead of IP addresses. This makes it easier to apply consistent security controls as your organization grows. Existing rules automatically cover new workloads, so you don't need to update rules manually. Context-aware rules match traffic using V",
-      "descriptionHtml": "&lt;p&gt;AWS Network Firewall attached to AWS Transit Gateway now allows you to use context-aware rules in your firewall policy. Network Firewall is a managed firewall and intrusion prevention service that inspects and filters traffic across your virtual private clouds (VPCs). With context-aware rules, you write rules that reference context from VPC resources instead of IP addresses. This makes it easier to apply consistent security controls as your organization grows. Existing rules automatically cover new workloads, so you don't need to update rules manually.&lt;/p&gt; \n&lt;p&gt;Context-aware rules match traffic using VPCs, subnets, security groups, and Transit Gateway attachment identifiers, collectively known as context identifiers. You can reference context identifiers in a rule's source for any protocol, and in its destination for TCP-based protocols such as HTTP, TLS, and SSH. Flow and alert logs include context identifiers, so you can investigate activity based on context.&lt;/p&gt; \n&lt;p&gt;Context-aware rules are available at no additional charge in all commercial and AWS GovCloud (US) Regions. For a full list of supported Regions, see the &lt;a href=\"https://builder.aws.com/build/capabilities/explore?f=eJxVirEKg0AQBX9FXq1FWiGFjZAmRVKkcC0uusji4cneqYj477lcEUg3b94c8Gy5C9w_eBA3eZRoCIsv2PhQXAgt8l9TrUaseYuVsMewmvbsT-WY1c2sYa_FBtbYHIRAKJs2J8wRCE4JcQxfG98xSc-6Sse3Pn0uuWviNXH1emZ3DpvTMatFeTPWEs72xPkBR_VAow&amp;amp;tab=service-feature&amp;amp;refid=d08148e0-c462-4c19-ae34-467de69e31c6\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;AWS Capabilities by Region page&lt;/a&gt;.&lt;/p&gt; \n&lt;p&gt;To learn more, see the AWS Network Firewall &lt;a href=\"https://aws.amazon.com/network-firewall/\"&gt;product page&lt;/a&gt; and &lt;a href=\"https://docs.aws.amazon.com/network-firewall/latest/developerguide/context-aware-rules.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;documentation&lt;/a&gt;.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/network-firewall-context-aware-rules/",
-      "publishedAt": "2026-11-16T08:00:00.000Z",
-      "updatedAt": "2026-11-16T08:00:00.000Z",
-      "categories": [
-        "AWS Transit Gateway",
-        "AWS Network Firewall"
-      ],
-      "services": [
-        "Transit Gateway",
-        "AWS Network Firewall"
-      ],
-      "tags": [
-        "aws transit gateway",
-        "aws network firewall",
-        "transit gateway"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "6d4b8ff795660384",
-      "title": "AWS Security Hub now detects when vulnerable software is running on Amazon EC2 instances",
-      "description": "AWS Security Hub now detects when software with a known vulnerability is actively running on your Amazon EC2 instances. Exposure findings now include a new trait, *The EC2 instance is running software with a known vulnerability*. These findings get a higher severity rating than findings for the same vulnerability where the software isn't running. This helps your security team focus on the vulnerabilities that pose the greatest risk, without investing time and resources to investigate if the software is actually in use. Security teams managing thousands of instances can now prioritize patching ",
-      "descriptionHtml": "&lt;p&gt;AWS Security Hub now detects when software with a known vulnerability is actively running on your Amazon EC2 instances. Exposure findings now include a new trait, *The EC2 instance is running software with a known vulnerability*. These findings get a higher severity rating than findings for the same vulnerability where the software isn't running. This helps your security team focus on the vulnerabilities that pose the greatest risk,&amp;nbsp;without investing time and resources to investigate if the software is actually in use.&lt;/p&gt; \n&lt;p&gt;Security teams managing thousands of instances can now prioritize patching based on actual runtime risk.&amp;nbsp; Security Hub correlates data from Amazon GuardDuty Runtime Monitoring and Amazon Inspector VM Scanner to detect running vulnerable software. It then combines this with other signals to generate exposure findings for EC2 resources that may be at risk, so you can prioritize response and remediation.&lt;/p&gt; \n&lt;p&gt;This capability is available at no additional cost with the AWS Security Hub Essentials plan in all AWS Regions where Security Hub is available . To learn more, see the &lt;a href=\"https://docs.aws.amazon.com/securityhub/latest/userguide/what-is-securityhub-v2.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;AWS Security Hub User Guide&lt;/a&gt;, the exposure definition in &lt;a href=\"https://docs.aws.amazon.com/securityhub/latest/userguide/exposure-ec2-instance.html#vulnerable-software-currently-running\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;Remediating exposures for EC2&lt;/a&gt;, the &lt;a href=\"https://aws.amazon.com/security-hub/\"&gt;AWS Security Hub product page&lt;/a&gt;, the &lt;a href=\"https://docs.aws.amazon.com/guardduty/latest/ug/runtime-monitoring.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;GuardDuty Runtime Monitoring User Guide&lt;/a&gt;, and the &lt;a href=\"https://docs.aws.amazon.com/inspector/latest/user/inspector-vm-scanner.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;Amazon Inspector VM Scanner User Guide&lt;/a&gt;. For the full list of Regions, see the &lt;a href=\"https://aws.amazon.com/about-aws/global-infrastructure/regional-product-services/\"&gt;AWS Regional Services List&lt;/a&gt;.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/security-hub-detects-vulnerable-software/",
-      "publishedAt": "2026-11-16T08:00:00.000Z",
-      "updatedAt": "2026-11-16T08:00:00.000Z",
-      "categories": [
-        "Amazon Inspector",
-        "AWS Security Hub",
-        "Amazon Guardduty",
-        "Amazon Ec2",
-        "Security Identity And Compliance"
-      ],
-      "services": [
-        "EC2",
-        "GuardDuty",
-        "Inspector",
-        "Security Hub"
-      ],
-      "tags": [
-        "amazon inspector",
-        "aws security hub",
-        "amazon guardduty",
-        "amazon ec2",
-        "security identity and compliance",
-        "ec2",
-        "guardduty",
-        "inspector",
-        "security hub"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "17db122bdbacd05b",
-      "title": "AWS Security Hub Network Scanning now supports scanning Amazon Relational Database Service (Amazon RDS) database instances",
-      "description": "AWS Security Hub Network Scanning now scans Amazon RDS DB instances to identify those that are reachable from the internet. Network Scanning automatically discovers existing and new RDS DB instances in your accounts and scans each instance that has Public Access configured. For each reachable port associated with a DB instance, Security Hub creates a finding with details about the instance and the reachable port. RDS scanning gives you more visibility into which resources in your environment are reachable from the internet. You can then investigate and update their access settings as needed. R",
-      "descriptionHtml": "&lt;p&gt;AWS Security Hub Network Scanning now scans Amazon RDS DB instances to identify those that are reachable from the internet. Network Scanning automatically discovers existing and new RDS DB instances in your accounts and scans each instance that has Public Access configured. For each reachable port associated with a DB instance, Security Hub creates a finding with details about the instance and the reachable port.&lt;/p&gt;\n&lt;p&gt;RDS scanning gives you more visibility into which resources in your environment are reachable from the internet. You can then investigate and update their access settings as needed. RDS scanning is turned on automatically for all customers who already have Network Scanning enabled.&lt;/p&gt;\n&lt;p&gt;Network Scanning probes your resources from the internet to detect reachability, beyond what security group rules and route tables suggest. Security Hub Exposures then correlates these findings with other findings and resource configurations to assess broader risk.&lt;/p&gt;\n&lt;p&gt;Existing Security Hub customers can enable Network Scanning in individual accounts and Regions, or across an organization with a configuration policy. For new Security Hub customers, Network Scanning is on by default. Network Scanning is included with Security Hub Essentials at no additional cost in all AWS commercial and AWS GovCloud (US) Regions that support Security Hub. To learn more, see the &lt;a href=\"https://docs.aws.amazon.com/securityhub/latest/userguide/securityhub-v2-network-scanning.html\" target=\"_blank\"&gt;AWS Security Hub User Guide&lt;/a&gt; and the &lt;a href=\"https://aws.amazon.com/security-hub/\"&gt;AWS Security Hub product page&lt;/a&gt;. For the full list of Regions, see the &lt;a href=\"https://aws.amazon.com/about-aws/global-infrastructure/regional-product-services/\"&gt;AWS Regional Services List&lt;/a&gt;.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/security-hub-network-scanning-rds/",
-      "publishedAt": "2026-11-16T08:00:00.000Z",
-      "updatedAt": "2026-11-16T08:00:00.000Z",
-      "categories": [
-        "Databases",
-        "Amazon Rds",
-        "AWS Security Hub",
-        "Security Identity And Compliance"
-      ],
-      "services": [
-        "RDS",
-        "Security Hub"
-      ],
-      "tags": [
-        "databases",
-        "amazon rds",
-        "aws security hub",
-        "security identity and compliance",
-        "rds",
-        "security hub"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "28d9f54166e201ff",
-      "title": "AgentCore runtime instances are now available in six more AWS Regions",
-      "description": "Amazon Bedrock AgentCore runtime instances are now available in six additional AWS Regions: US West (N. California), Canada (Central), Europe (London), Europe (Paris), Europe (Stockholm), and Asia Pacific (Seoul). Runtime instances run your agents on Amazon EC2 instances while AgentCore handles provisioning, patching, scaling, and lifecycle management. By expanding to these AWS Regions, more teams can use runtime instance capabilities such as GPU-accelerated, memory-optimized, or compute-optimized instance types, and long-running agent sessions of up to 14 days. You can run your agents closer ",
-      "descriptionHtml": "&lt;p&gt;Amazon Bedrock AgentCore &lt;a href=\"https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/runtime-instances.html\"&gt;runtime instances&lt;/a&gt; are now available in six additional AWS Regions: US West (N. California), Canada (Central), Europe (London), Europe (Paris), Europe (Stockholm), and Asia Pacific (Seoul). Runtime instances run your agents on Amazon EC2 instances while AgentCore handles provisioning, patching, scaling, and lifecycle management.&lt;/p&gt; \n&lt;p&gt;By expanding to these AWS Regions, more teams can use &lt;a href=\"https://aws.amazon.com/about-aws/whats-new/2026/08/aws-bedrock-agentcore-runtime-instances-generally-available/\"&gt;runtime instance capabilities&lt;/a&gt; such as GPU-accelerated, memory-optimized, or compute-optimized instance types, and long-running agent sessions of up to 14 days. You can run your agents closer to your users to reduce invocation latency, and keep agent instances, storage volumes, and session data in the Region that your data residency requirements call for.&lt;/p&gt; \n&lt;p&gt;With this expansion, you can use runtime instances in the following AWS Regions: US East (N. Virginia), US East (Ohio), US West (N. California), US West (Oregon), Canada (Central), Europe (Frankfurt), Europe (Ireland), Europe (London), Europe (Paris), Europe (Stockholm), Asia Pacific (Mumbai), Asia Pacific (Seoul), Asia Pacific (Singapore), Asia Pacific (Sydney), and Asia Pacific (Tokyo). You are charged for managing the provisioned compute, in addition to your Amazon EC2 costs.&lt;/p&gt; \n&lt;p&gt;To get started, see the following resources:&lt;/p&gt; \n&lt;ul&gt; \n &lt;li&gt;&lt;a href=\"https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/agentcore-regions.html\"&gt;Supported AWS Regions&lt;/a&gt; in the Amazon Bedrock AgentCore Developer Guide&lt;/li&gt; \n &lt;li&gt;&lt;a href=\"https://aws.amazon.com/bedrock/agentcore/pricing/\"&gt;AgentCore pricing&lt;/a&gt;&lt;/li&gt; \n &lt;li&gt;&lt;a href=\"https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/runtime-instances.html\"&gt;Runtime instances and capacity providers&lt;/a&gt; in the Amazon Bedrock AgentCore Developer Guide&lt;/li&gt; \n&lt;/ul&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/agentcore-aws-regions/",
-      "publishedAt": "2026-11-16T07:30:00.000Z",
-      "updatedAt": "2026-11-16T07:30:00.000Z",
-      "categories": [
-        "Amazon Bedrock"
-      ],
-      "services": [
-        "Bedrock"
-      ],
-      "tags": [
-        "amazon bedrock",
-        "bedrock"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "f578fafa70d22f54",
-      "title": "Aurora PostgreSQL with express configuration now supported in CloudFormation",
-      "description": "Aurora PostgreSQL now supports express configuration in AWS CloudFormation for infrastructure as code deployment. This launch enables you to automate the infrastructure deployment of your Aurora clusters through CloudFormation templates while benefiting from the speed of express configuration. Aurora PostgreSQL clusters created with express configuration allow you to create and query an Aurora serverless database in seconds. The new withExpressConfiguration createOnly property on the AWS::RDS::DBCluster resource creates both the cluster and its primary database instance from one property decla",
-      "descriptionHtml": "&lt;p&gt;Aurora PostgreSQL now supports express configuration in AWS CloudFormation for infrastructure as code deployment. This launch enables you to automate the infrastructure deployment of your Aurora clusters through CloudFormation templates while benefiting from the speed of express configuration.&lt;/p&gt; \n&lt;p&gt;Aurora PostgreSQL clusters created with express configuration allow you to create and query an Aurora serverless database in seconds. The new withExpressConfiguration createOnly property on the AWS::RDS::DBCluster resource creates both the cluster and its primary database instance from one property declaration. You don't need to model or manage the instance separately in your CloudFormation template. This simplifies your templates and makes it easier to manage Aurora clusters with express configuration through infrastructure as code.&lt;/p&gt; \n&lt;p&gt;The CloudFormation support is available in all AWS Regions where Aurora PostgreSQL with express configuration is offered. To learn more, see the &lt;a href=\"https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/CHAP_GettingStartedAurora.AuroraPostgreSQL.ExpressConfig.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;Aurora User Guide&lt;/a&gt; and the AWS::RDS::DBCluster resource reference in the &lt;a href=\"https://docs.aws.amazon.com/AWSCloudFormation/latest/TemplateReference/aws-resource-rds-dbcluster.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;AWS CloudFormation documentation&lt;/a&gt;.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aurora-postgresql-cloudformation/",
-      "publishedAt": "2026-11-13T16:00:00.000Z",
-      "updatedAt": "2026-11-13T16:00:00.000Z",
-      "categories": [
-        "Amazon Rds",
-        "AWS Cloudformation",
-        "Amazon Aurora"
-      ],
-      "services": [
-        "RDS",
-        "Aurora",
-        "CloudFormation"
-      ],
-      "tags": [
-        "amazon rds",
-        "aws cloudformation",
-        "amazon aurora",
-        "rds",
-        "aurora",
-        "cloudformation"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "e305bb33c835e256",
-      "title": "Grok 4.7 now available on Kiro in AWS GovCloud (US)",
-      "description": "A new model is now available in the Kiro IDE and CLI for the AWS GovCloud (US) Regions. Grok 4.7 is SpaceXSI's most capable model for coding and knowledge work. It's built to stay focused through hard tasks that run for hours, and it checks its work before moving on. Compared with Grok 4.6, it plans and recovers from errors more reliably in repo-scale coding work. Grok 4.7 is available with experimental support and a 500K context window. Requests up to 200K tokens use a 2.7x credit multiplier, and requests over 200K tokens are billed at 5.4x. Kiro administrators control which models are availa",
-      "descriptionHtml": "&lt;p&gt;A new model is now available in the Kiro IDE and CLI for the AWS GovCloud (US) Regions.&lt;/p&gt; \n&lt;p&gt;Grok 4.7 is SpaceXSI's most capable model for coding and knowledge work. It's built to stay focused through hard tasks that run for hours, and it checks its work before moving on. Compared with Grok 4.6, it plans and recovers from errors more reliably in repo-scale coding work. Grok 4.7 is available with experimental support and a 500K context window. Requests up to 200K tokens use a 2.7x credit multiplier, and requests over 200K tokens are billed at 5.4x.&lt;/p&gt; \n&lt;p&gt;Kiro administrators control which models are available to their users, so organizations can align model access with their internal policies.&lt;/p&gt; \n&lt;p&gt;Ensure your IDE or CLI is updated to the latest version, then restart it to access the new model from the model selector. For more details, visit the &lt;a href=\"https://docs.aws.amazon.com/govcloud-us/latest/UserGuide/govcloud-kiro.html\"&gt;GovCloud documentation&lt;/a&gt;, the &lt;a href=\"https://kiro.dev/docs/enterprise/monitor-and-track/\"&gt;monitoring and tracking guide&lt;/a&gt;, or contact your AWS account team. To learn more about Kiro, visit the &lt;a href=\"https://kiro.dev/\"&gt;Kiro product page&lt;/a&gt;.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/kiro-grok-4-7-aws-govcloud-us/",
-      "publishedAt": "2026-11-13T13:13:00.000Z",
-      "updatedAt": "2026-11-13T13:13:00.000Z",
-      "categories": [
-        "AWS Govcloud Us"
-      ],
-      "services": [],
-      "tags": [
-        "aws govcloud us"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "db049183ff0a93b0",
-      "title": "Amazon RDS for Oracle reduces downtime for automatic minor version upgrades and scheduled maintenance",
-      "description": "Amazon Relational Database Service (Amazon RDS) for Oracle now reduces downtime for automatic minor version upgrades, as well as minor version upgrades and operating system updates scheduled for your maintenance window. Shorter maintenance makes it easier to stay current on the latest Oracle minor versions and operating system updates with less disruption to your applications. If you turned on automatic minor version upgrade, your DB instances benefit automatically. To apply these upgrades and updates, RDS has to set up new resources as part of the maintenance. Previously, RDS set up these res",
-      "descriptionHtml": "&lt;p&gt;&lt;a href=\"https://aws.amazon.com/rds/oracle/\"&gt;Amazon Relational Database Service (Amazon RDS) for Oracle&lt;/a&gt; now reduces downtime for automatic minor version upgrades, as well as minor version upgrades and operating system updates scheduled for your maintenance window. Shorter maintenance makes it easier to stay current on the latest Oracle minor versions and operating system updates with less disruption to your applications. If you turned on automatic minor version upgrade, your DB instances benefit automatically.&lt;/p&gt; \n&lt;p&gt;To apply these upgrades and updates, RDS has to set up new resources as part of the maintenance. Previously, RDS set up these resources after the maintenance started, which made your downtime longer. Now, RDS prepares them up to 30 minutes before your maintenance window, while your DB instance keeps serving your workload. When the maintenance window opens, your DB instance is offline for less time because resources required for the maintenance are already prepared. This applies to both Enterprise Edition and Standard Edition 2 DB instances.&lt;/p&gt; \n&lt;p&gt;The preparation never blocks or delays your own operations, and your DB instance stays available while RDS prepares. If a change that you make conflicts with the preparation, RDS rolls back the staged resources, and your change goes ahead. If the preparation can't finish, RDS still applies the maintenance in your window, without the preparation. New RDS events tell you when the preparation starts, when it finishes, and when it can't finish.&amp;nbsp;RDS for Oracle will continue to introduce improvements that further reduce maintenance downtime.&lt;/p&gt; \n&lt;p&gt;This capability is available at no additional cost in all commercial AWS Regions and the AWS GovCloud (US) Regions where Amazon RDS for Oracle is available. To learn more, see &lt;a href=\"https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/maintenance-preparation.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;Maintenance preparation&lt;/a&gt;, &lt;a href=\"https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_Events.Messages.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;Amazon RDS event categories and event messages&lt;/a&gt;, and &lt;a href=\"https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_UpgradeDBInstance.Maintenance.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;Maintaining a DB instance&lt;/a&gt; in the Amazon RDS User Guide.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/rds-oracle-reduces-maintenance-downtime-for-amvu-scheduled-upgrades/",
-      "publishedAt": "2026-11-13T08:00:00.000Z",
-      "updatedAt": "2026-11-13T08:00:00.000Z",
-      "categories": [
-        "Amazon Rds For Oracle",
-        "Databases"
-      ],
-      "services": [
-        "RDS"
-      ],
-      "tags": [
-        "amazon rds for oracle",
-        "databases",
-        "rds"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "dc1b9586a95b04a0",
-      "title": "AWS Security Hub CSPM now supports centralized configuration with AWS Organizations declarative policies",
-      "description": "AWS Security Hub CSPM now supports AWS Organizations declarative policies. You can use them to enable Security Hub CSPM across all accounts and Regions in your organization and to define which security standards and controls are enabled. Policies can apply broadly to every account and Region, or target specific account and Region combinations. Declarative policies help keep each account's configuration aligned with its attached policy, which helps prevent configuration drift. You can also apply them automatically to new accounts, so each account starts with a baseline configuration as soon as ",
-      "descriptionHtml": "&lt;p&gt;&lt;a href=\"https://aws.amazon.com/security-hub/cspm/\"&gt;AWS Security Hub CSPM&lt;/a&gt; now supports AWS Organizations declarative policies. You can use them to enable Security Hub CSPM across all accounts and Regions in your organization and to define which security standards and controls are enabled.&lt;/p&gt;\n&lt;p&gt;Policies can apply broadly to every account and Region, or target specific account and Region combinations. Declarative policies help keep each account's configuration aligned with its attached policy, which helps prevent configuration drift. You can also apply them automatically to new accounts, so each account starts with a baseline configuration as soon as it's created.&lt;/p&gt;\n&lt;p&gt;Declarative policies are now the recommended way to manage Security Hub CSPM across an organization. They align with how other security services, such as Amazon GuardDuty, Amazon Inspector, and AWS Security Hub allow customers to manage configuration of the service. They also provide more flexibility, such as configuring Region-specific settings. You can continue to use central configuration until you're ready to migrate. When you are, use the migration process in the Security Hub CSPM console. It converts your existing central configuration policies into declarative policies and applies them to the appropriate accounts and regions.&lt;/p&gt;\n&lt;p&gt;Declarative policies for Security Hub CSPM are available in all commercial, AWS GovCloud (US), and China Regions. To get started, see &lt;a href=\"https://docs.aws.amazon.com/securityhub/latest/userguide/orgs-policies-and-central-config.html#orgs-policies-import-tool\" target=\"_blank\"&gt;Migrating central configuration policies&lt;/a&gt;. To learn more, see &lt;a href=\"https://docs.aws.amazon.com/securityhub/latest/userguide/accounts-orgs-policies.html\" target=\"_blank\"&gt;Declarative policies&lt;/a&gt; in the AWS Security Hub CSPM User Guide and &lt;a href=\"https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_policies_security_hub_cspm.html\" target=\"_blank\"&gt;Security Hub CSPM policies&lt;/a&gt; in the AWS Organizations User Guide. To receive notifications about new Security Hub CSPM features and controls, subscribe to the &lt;a href=\"https://docs.aws.amazon.com/securityhub/latest/userguide/securityhub-announcements.html\" target=\"_blank\"&gt;Security Hub SNS topic&lt;/a&gt;. You can also &lt;a href=\"https://aws.amazon.com/security-hub/cspm/pricing/\"&gt;try Security Hub CSPM at no cost for 30 days&lt;/a&gt; with the AWS Free Tier offering.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/security-hub-cspm-org-policies/",
-      "publishedAt": "2026-11-13T08:00:00.000Z",
-      "updatedAt": "2026-11-13T08:00:00.000Z",
-      "categories": [
-        "AWS Organizations",
-        "AWS Security Hub"
-      ],
-      "services": [
-        "Security Hub",
-        "Organizations"
-      ],
-      "tags": [
-        "aws organizations",
-        "aws security hub",
-        "security hub",
-        "organizations"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "ae8a0763b8fe5fd1",
-      "title": "Amazon Bedrock AgentCore Identity now supports OAuth 2.0 discovery URLs",
-      "description": "Amazon Bedrock AgentCore Identity now supports OAuth 2.0 authorization server discovery URLs for both inbound JWT authorization and outbound OAuth credential providers. This update enables developers to configure AgentCore with OAuth 2.0 authorization servers that do not use OpenID Connect (OIDC). Previously, AgentCore Identity accepted only OIDC discovery URLs. Authorization servers that implement OAuth 2.0 without OIDC publish their metadata at a different well-known path and could not be used with AgentCore. With this launch, you can use either OIDC or OAuth 2.0 authorization server discove",
-      "descriptionHtml": "&lt;p&gt;Amazon Bedrock AgentCore Identity now supports OAuth 2.0 authorization server discovery URLs for both inbound JWT authorization and outbound OAuth credential providers. This update enables developers to configure AgentCore with OAuth 2.0 authorization servers that do not use OpenID Connect (OIDC).&lt;/p&gt; \n&lt;p&gt;Previously, AgentCore Identity accepted only OIDC discovery URLs. Authorization servers that implement OAuth 2.0 without OIDC publish their metadata at a different well-known path and could not be used with AgentCore. With this launch, you can use either OIDC or OAuth 2.0 authorization server discovery URLs when you configure a JWT authorizer or a custom OAuth credential provider on AgentCore.&lt;/p&gt; \n&lt;p&gt;This feature is available in all AWS Regions where Amazon Bedrock AgentCore is available, at no additional cost. To learn more, see &lt;a href=\"https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/inbound-jwt-authorizer.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;Configure inbound JWT authorizer&lt;/a&gt; and &lt;a href=\"https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/identity-add-oauth-client-custom.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;Add OAuth client using custom provider&lt;/a&gt; in the &lt;i&gt;Amazon Bedrock AgentCore Developer Guide&lt;/i&gt;.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/bedrock-agentcore-oauth2-discovery/",
-      "publishedAt": "2026-11-13T08:00:00.000Z",
-      "updatedAt": "2026-11-13T08:00:00.000Z",
-      "categories": [
-        "Amazon Bedrock"
-      ],
-      "services": [
-        "Bedrock"
-      ],
-      "tags": [
-        "amazon bedrock",
-        "bedrock"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "38dcab5f94a69a90",
-      "title": "AWS Batch on Amazon EKS adds Linux capabilities, seccomp, and pod-level settings",
-      "description": "AWS Batch now supports additional Kubernetes security context settings in Amazon EKS job definitions, including Linux capabilities, seccomp profiles, and pod-level settings. For EKS clusters that enforce the Kubernetes Pod Security Standards restricted profile, you can now run AWS Batch jobs with only the privileges and system calls they require. To get started, use the RegisterJobDefinition API to set capabilities and seccompProfile in a container's securityContext , or set securityContext in podProperties to define pod-wide settings such as fsGroup . Container-level settings override pod-lev",
-      "descriptionHtml": "&lt;p&gt;AWS Batch now supports additional Kubernetes security context settings in Amazon EKS job definitions, including Linux capabilities, seccomp profiles, and pod-level settings.&amp;nbsp;For EKS clusters that enforce the Kubernetes Pod Security Standards restricted profile, you can now run AWS Batch jobs with only the privileges and system calls they require.&lt;/p&gt; \n&lt;p&gt;To get started, use the &lt;i&gt;RegisterJobDefinition&lt;/i&gt; API to set &lt;i&gt;capabilities&lt;/i&gt; and &lt;i&gt;seccompProfile&lt;/i&gt; in a container's &lt;i&gt;securityContext&lt;/i&gt;, or set &lt;i&gt;securityContext&lt;/i&gt; in &lt;i&gt;podProperties&lt;/i&gt; to define pod-wide settings such as &lt;i&gt;fsGroup&lt;/i&gt;. Container-level settings override pod-level defaults. You can configure these settings through the AWS Management Console, AWS CLI, AWS SDKs, or AWS CloudFormation.&lt;/p&gt; \n&lt;p&gt;The additional security context settings for AWS Batch on Amazon EKS are now supported in all &lt;a href=\"https://aws.amazon.com/about-aws/global-infrastructure/regional-product-services/\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;AWS Regions&lt;/a&gt; where AWS Batch is available. For more information, see the Amazon EKS properties section in the &lt;a href=\"https://docs.aws.amazon.com/batch/latest/userguide/job_definition_parameters.html#job-definition-parameters-eks-properties\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;AWS Batch User Guide&lt;/a&gt;.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-batch-eks-security-context/",
-      "publishedAt": "2026-11-13T08:00:00.000Z",
-      "updatedAt": "2026-11-13T08:00:00.000Z",
-      "categories": [
-        "AWS Govcloud Us"
-      ],
-      "services": [
-        "Batch",
-        "EKS"
-      ],
-      "tags": [
-        "aws govcloud us",
-        "batch",
-        "eks"
       ],
       "isNew": true
     }
