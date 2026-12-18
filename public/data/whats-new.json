@@ -1,7 +1,582 @@
 {
-  "lastUpdated": "2026-12-17T14:54:40.791Z",
+  "lastUpdated": "2026-12-18T14:44:17.890Z",
   "itemCount": 500,
   "items": [
+    {
+      "id": "94e75e4dc3971ae8",
+      "title": "Apache Iceberg materialized views now build entire data lake pipelines in SQL and run queries up to 9x faster",
+      "description": "AWS announces the ability to build an entire data lake pipeline in SQL with Apache Iceberg materialized views. A materialized view precomputes a query and stores the result as an Apache Iceberg table in the AWS Glue Data Catalog, so repeated, complex queries run faster. In AWS testing, a Glue Iceberg materialized view ran a representative analytics suite more than 9x faster than querying the underlying tables directly. Data teams that once stitched pipeline stages together with orchestration code and full table rebuilds can now define each stage, from raw to cleaned to served, as a governed ma",
+      "descriptionHtml": "&lt;p&gt;AWS announces the ability to build an entire data lake pipeline in SQL with Apache Iceberg materialized views. A materialized view precomputes a query and stores the result as an Apache Iceberg table in the AWS Glue Data Catalog, so repeated, complex queries run faster. In AWS testing, a Glue Iceberg materialized view ran a representative analytics suite more than 9x faster than querying the underlying tables directly. Data teams that once stitched pipeline stages together with orchestration code and full table rebuilds can now define each stage, from raw to cleaned to served, as a governed materialized view that stays incrementally current.&lt;br&gt; With Iceberg materialized views, you declare what each table in your pipeline should contain, and the service handles the dependencies, refresh and compute. Incremental refresh now covers projections, filters and inner joins, not only aggregations. Each stage refreshes by merging only the rows that changed, so the cost of keeping your pipeline current tracks the size of the change, not the size of your data.&lt;/p&gt; \n&lt;p&gt;&lt;br&gt; You can also build materialized views on tables governed by AWS Lake Formation. The materialized view contains only the rows and columns its creator is allowed to read, and you can add access policies on the materialized view itself to control who reads it. To change a materialized view, restate its definition in place with CREATE OR REPLACE MATERIALIZED VIEW, without dropping it or interrupting readers. If you use Spark Declarative Pipelines, you can route its materialized views to Iceberg materialized views so they refresh incrementally with the same pipeline code.&lt;/p&gt; \n&lt;p&gt;&lt;br&gt; Iceberg materialized views are available in AWS Glue 6.1 and Amazon EMR 8.2 in all regions where these versions are supported. To get started, see &lt;a href=\"https://docs.aws.amazon.com/glue/latest/dg/materialized-views.html\"&gt;Using materialized views with AWS Glue&lt;/a&gt;&amp;nbsp;and &lt;a href=\"https://docs.aws.amazon.com/emr/latest/ReleaseGuide/emr-spark-materialized-views.html\"&gt;Using materialized views with Amazon EMR&lt;/a&gt;.&lt;/p&gt; \n&lt;p&gt;&amp;nbsp;&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/iceberg-materialized-views-for-data-pipelines/",
+      "publishedAt": "2026-12-17T22:56:00.000Z",
+      "updatedAt": "2026-12-17T22:56:00.000Z",
+      "categories": [
+        "AWS Glue",
+        "Amazon Emr"
+      ],
+      "services": [
+        "EMR",
+        "Glue"
+      ],
+      "tags": [
+        "aws glue",
+        "amazon emr",
+        "emr",
+        "glue"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "ab1fc90caffd032a",
+      "title": "AWS CloudFormation introduces stack alias to simplify stack renaming",
+      "description": "AWS CloudFormation now supports stack alias, a simple way to rename your stacks without touching the resources they manage. You can give any existing stack a new name in a single step and update that name as many times as you need. This gives you the flexibility to align your stacks with new naming conventions, team structures, and business priorities as your organization evolves. A stack alias adds a new name to an existing stack, and you can use it in place of the stack name in any CloudFormation operation except stack creation. Previously, renaming a stack meant recreating it, which can tri",
+      "descriptionHtml": "&lt;p&gt;AWS CloudFormation now supports stack alias, a simple way to rename your stacks without touching the resources they manage. You can give any existing stack a new name in a single step and update that name as many times as you need. This gives you the flexibility to align your stacks with new naming conventions, team structures, and business priorities as your organization evolves.&lt;/p&gt; \n&lt;p&gt;A stack alias adds a new name to an existing stack, and you can use it in place of the stack name in any CloudFormation operation except stack creation. Previously, renaming a stack meant recreating it, which can trigger replacement of stateful resources such as databases. With stack alias, your resources, templates, and deployment history stay unchanged, because an alias only changes how you refer to a stack. Both names keep working, so you can move your scripts, pipelines, and tools over gradually and seamlessly. Common use cases include adopting new naming conventions and aligning stack names after company mergers and reorganizations.&lt;/p&gt; \n&lt;p&gt;Stack alias is available today at no additional cost in all AWS Regions where CloudFormation is available. To learn more, see &lt;a href=\"https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/stack-aliases.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;Stack alias&lt;/a&gt; in the AWS CloudFormation User Guide and read &lt;a href=\"https://aws.amazon.com/blogs/devops/aws-cloudformation-now-supports-stack-aliases-to-rename-stacks-without-recreating-them/\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;AWS CloudFormation now supports stack aliases to rename stacks without recreating them&lt;/a&gt; on the AWS DevOps Blog for a detailed walkthrough.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/cloudformation-stack-aliases/",
+      "publishedAt": "2026-12-17T22:00:00.000Z",
+      "updatedAt": "2026-12-17T22:00:00.000Z",
+      "categories": [
+        "AWS Cloudformation",
+        "Management And Governance"
+      ],
+      "services": [
+        "CloudFormation"
+      ],
+      "tags": [
+        "aws cloudformation",
+        "management and governance",
+        "cloudformation"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "81d2fd499ca1e726",
+      "title": "Amazon Connect expands Answering Machine Detection to all outbound calls",
+      "description": "Amazon Connect now offers Answering Machine Detection (AMD) for agent-initiated outbound calls and agent-first callbacks. Previously available only for Outbound Campaigns and Customer First Callbacks, AMD is now supported for agent-initiated outbound calling workflows in Amazon Connect. This expansion addresses two key challenges faced by contact centers: agents having to recognize and handle voicemail manually, and agents missing or only partially hearing customer voicemail greetings when legal whisper flows are configured. With AMD enabled, contact centers can configure outbound whisper flow",
+      "descriptionHtml": "&lt;p&gt;Amazon Connect now offers Answering Machine Detection (AMD) for agent-initiated outbound calls and agent-first callbacks. Previously available only for Outbound Campaigns and Customer First Callbacks, AMD is now supported for agent-initiated outbound calling workflows in Amazon Connect. This expansion addresses two key challenges faced by contact centers: agents having to recognize and handle voicemail manually, and agents missing or only partially hearing customer voicemail greetings when legal whisper flows are configured.&lt;/p&gt; \n&lt;p&gt;With AMD enabled, contact centers can configure outbound whisper flows to handle voicemail detection in multiple ways tailored to their needs. When a call reaches voicemail, administrators can choose to hang up automatically, leave a pre-recorded message that begins after the customer’s greeting finishes, or schedule a follow-up callback, ensuring agents remain focused on live customer interactions. Additionally, agents can receive a short whisper notification such as “Voicemail detected,” so they know why the flow ended the call.&lt;/p&gt; \n&lt;p&gt;To learn more about configuring Answering Machine Detection for your outbound calling workflows, see the Answering Machine Detection documentation (https://docs.aws.amazon.com/connect/latest/adminguide/outbound-call-amd.html) or visit the Amazon Connect customer page (https://aws.amazon.com/products/connect/customer).&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-answering-machine-detection/",
+      "publishedAt": "2026-12-17T21:10:00.000Z",
+      "updatedAt": "2026-12-17T21:10:00.000Z",
+      "categories": [
+        "Contact Center",
+        "Amazon Connect"
+      ],
+      "services": [
+        "Connect"
+      ],
+      "tags": [
+        "contact center",
+        "amazon connect",
+        "connect"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "faadf24298c21ef8",
+      "title": "Amazon Connect Customer now provides visibility into AI agent traces and flow logs for self-service chat",
+      "description": "Amazon Connect Customer now provides AI agent traces and flow logs for self-service chat interactions, so managers can review AI agent behaviors, diagnose issues, and improve customer experiences. Managers can view traces and flow logs alongside transcripts, evaluations, and conversational insights in the Connect UI, extending the existing voice experience to chat contacts. Each trace shows which AI agents handled a conversation, their reasoning, the tools they invoked, and any errors. For example, if an AI agent fails to resolve a customer request, a manager can review the step-by-step trace ",
+      "descriptionHtml": "&lt;p&gt;Amazon Connect Customer now provides AI agent traces and flow logs for self-service chat interactions, so managers can review AI agent behaviors, diagnose issues, and improve customer experiences. Managers can view traces and flow logs alongside transcripts, evaluations, and conversational insights in the Connect UI, extending the existing voice experience to chat contacts. Each trace shows which AI agents handled a conversation, their reasoning, the tools they invoked, and any errors. For example, if an AI agent fails to resolve a customer request, a manager can review the step-by-step trace to see whether the issue started before the conversation reached the AI agent, or whether the agent reasoned incorrectly, called a tool with bad parameters, or timed out.&lt;/p&gt; \n&lt;p&gt;This feature is available in all AWS Regions where Amazon Connect Customer AI Agents are supported. To learn more, visit our &lt;a href=\"https://docs.aws.amazon.com/connect/latest/adminguide/ai-agent-traces.html\"&gt;documentation&lt;/a&gt; and our &lt;a href=\"https://aws.amazon.com/products/connect/customer/ai-agents/\"&gt;webpage&lt;/a&gt;. For Amazon Connect Customer pricing, visit our &lt;a href=\"https://aws.amazon.com/products/connect/customer/pricing/?trk=758059ab-77e5-44fc-8a4a-1be845ee42b9&amp;amp;sc_channel=ps&amp;amp;ef_id=Cj0KCQiA-8XXBhDaARIsADnEOrC6AcGdc359ptTkUc4LUTvbjzEeQ5z7gYhB7FnoadVenwtyW0c3VoAaApRdEALw_wcB:G:s&amp;amp;gclid=Cj0KCQiA-8XXBhDaARIsADnEOrC6AcGdc359ptTkUc4LUTvbjzEeQ5z7gYhB7FnoadVenwtyW0c3VoAaApRdEALw_wcB\"&gt;pricing&lt;/a&gt; page.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-visibility-ai-agents-self-service-chat-traces-flow-logs/",
+      "publishedAt": "2026-12-17T18:00:00.000Z",
+      "updatedAt": "2026-12-17T18:00:00.000Z",
+      "categories": [
+        "Contact Center",
+        "Amazon Connect"
+      ],
+      "services": [
+        "Connect"
+      ],
+      "tags": [
+        "contact center",
+        "amazon connect",
+        "connect"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "9ae1a37c1d4e6a27",
+      "title": "Amazon EVS now supports i7ie.metal-24xl instances and introduces the Amazon EVS Sizer",
+      "description": "Today, we're announcing that Amazon Elastic VMware Service (Amazon EVS) now supports the i7ie.metal-24xl Amazon Elastic Compute Cloud (Amazon EC2) bare metal instance type. We're also launching the Amazon EVS Sizer, a new tool that helps you plan your Amazon EVS host and storage needs based on your existing VMware footprint. Amazon EC2 i7ie instances are powered by 5th generation Intel Xeon Scalable processors. Each i7ie.metal-24xl host offers 96 vCPUs, 768 GiB of memory and 60 TB of local NVMe storage for vSAN, giving you a new VMware Cloud Foundation (VCF) 9.x cluster option for storage-heav",
+      "descriptionHtml": "&lt;p&gt;Today, we're announcing that Amazon Elastic VMware Service (Amazon EVS) now supports the i7ie.metal-24xl Amazon Elastic Compute Cloud (Amazon EC2) bare metal instance type. We're also launching the Amazon EVS Sizer, a new tool that helps you plan your Amazon EVS host and storage needs based on your existing VMware footprint.&lt;/p&gt; \n&lt;p&gt;Amazon EC2 i7ie instances are powered by 5th generation Intel Xeon Scalable processors. Each i7ie.metal-24xl host offers 96 vCPUs, 768 GiB of memory and 60 TB of local NVMe storage for vSAN, giving you a new VMware Cloud Foundation (VCF) 9.x cluster option for storage-heavy environments that need more capacity per host.&amp;nbsp;Compared with i7i instances, i7ie can lower your cost per GB of instance storage by up to 45%. You can deploy i7ie.metal-24xl hosts with VCF 9.0.x or 9.1.x through the Amazon EVS console or the Amazon EVS Deployment Orchestrator (EDO).&lt;/p&gt; \n&lt;p&gt;The Amazon EVS Sizer analyzes an RVTools export of your current VMware estate and calculates host and storage options on Amazon EVS. You can run it as a standalone tool, or you can ask your AI agent for solution options using the Amazon EVS Agent Skill. We're also inviting partners to use the Amazon EVS Sizer as the calculation engine for their own sizing and migration planning tools.&lt;/p&gt; \n&lt;p&gt;To get started, download the latest release from the Solutions for Amazon EVS &lt;a href=\"https://github.com/aws/solutions-for-amazon-evs\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;GitHub repository&lt;/a&gt;. You can also point your AI agent to the repository to work with the Amazon EVS Sizer and other published tools such as EDO. Support for i7ie.metal-24xl is available in all AWS Regions where both Amazon EVS and Amazon EC2 i7ie instances are offered. To learn more, visit the &lt;a href=\"https://aws.amazon.com/evs/\"&gt;Amazon EVS product detail page&lt;/a&gt; and &lt;a href=\"https://docs.aws.amazon.com/evs/latest/userguide/what-is-evs.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;user guide&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-evs-i7ie-metal-24xl-sizer/",
+      "publishedAt": "2026-12-17T18:00:00.000Z",
+      "updatedAt": "2026-12-17T18:00:00.000Z",
+      "categories": [
+        "Migration",
+        "Amazon Ec2"
+      ],
+      "services": [
+        "EC2"
+      ],
+      "tags": [
+        "migration",
+        "amazon ec2",
+        "ec2"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "393eb9e11ea250af",
+      "title": "Amazon MWAA Provisioned environments now available in AWS GovCloud (US)",
+      "description": "Amazon Managed Workflows for Apache Airflow (Amazon MWAA) Provisioned environments are now available in AWS GovCloud (US-East) and AWS GovCloud (US-West), joining Amazon MWAA Serverless, which is already available in both Regions. This expansion helps government agencies and regulated industries orchestrate workflows at scale in AWS GovCloud (US) using Apache Airflow. You can create Amazon MWAA Provisioned environments in AWS GovCloud (US) using the AWS Management Console, AWS CLI, AWS SDKs, and AWS CloudFormation. To learn more, see the Regions FAQ , the Amazon MWAA in AWS GovCloud (US) , and",
+      "descriptionHtml": "&lt;p&gt;Amazon Managed Workflows for Apache Airflow (Amazon MWAA) Provisioned environments are now available in AWS GovCloud (US-East) and AWS GovCloud (US-West), joining Amazon MWAA Serverless, which is already available in both Regions. This expansion helps government agencies and regulated industries orchestrate workflows at scale in AWS GovCloud (US) using Apache Airflow.&lt;/p&gt; \n&lt;p&gt;You can create Amazon MWAA Provisioned environments in AWS GovCloud (US) using the AWS Management Console, AWS CLI, AWS SDKs, and AWS CloudFormation.&lt;/p&gt; \n&lt;p&gt;To learn more, see the &lt;a href=\"https://aws.amazon.com/managed-workflows-for-apache-airflow/faqs/#Availability\"&gt;Regions FAQ&lt;/a&gt;, the &lt;a href=\"https://docs.aws.amazon.com/govcloud-us/latest/UserGuide/govcloud-mwaa.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;Amazon MWAA in AWS GovCloud (US)&lt;/a&gt;, and the &lt;a href=\"https://docs.aws.amazon.com/mwaa/\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;Amazon MWAA documentation&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-mwaa-provisioned-aws-govcloud/",
+      "publishedAt": "2026-12-17T18:00:00.000Z",
+      "updatedAt": "2026-12-17T18:00:00.000Z",
+      "categories": [
+        "AWS Govcloud Us",
+        "Amazon Mwaa"
+      ],
+      "services": [
+        "MWAA"
+      ],
+      "tags": [
+        "aws govcloud us",
+        "amazon mwaa",
+        "mwaa"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "adab8c07dc430c11",
+      "title": "Amazon CloudWatch now supports AWS Config configuration items",
+      "description": "Amazon CloudWatch now supports ingestion of AWS Config configuration items (CIs), so you can analyze changes to AWS resource configurations alongside operational telemetry in CloudWatch and Amazon CloudWatch Omni . AWS Config records a CI each time a resource changes, giving security, compliance, and operations teams a complete history of how resources are configured. AWS Config delivers CIs to a CloudWatch Logs log group after it records the change, so you can query changes with CloudWatch Omni, Logs Insights, or set up alarms on specific changes, such as an opened security group rule. In Clo",
+      "descriptionHtml": "&lt;p&gt;&lt;a href=\"https://docs.aws.amazon.com/AmazonCloudWatch/latest/logs/WhatIsCloudWatchLogs.html\" target=\"_blank\"&gt;Amazon CloudWatch&lt;/a&gt; now supports ingestion of &lt;a href=\"https://docs.aws.amazon.com/config/latest/developerguide/WhatIsConfig.html\" target=\"_blank\"&gt;AWS Config&lt;/a&gt; configuration items (CIs), so you can analyze changes to AWS resource configurations alongside operational telemetry in CloudWatch and &lt;a href=\"https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/cloudwatch-omni.html\" target=\"_blank\"&gt;Amazon CloudWatch Omni&lt;/a&gt;. AWS Config records a CI each time a resource changes, giving security, compliance, and operations teams a complete history of how resources are configured.&lt;/p&gt;\n&lt;p&gt;AWS Config delivers CIs to a CloudWatch Logs log group after it records the change, so you can query changes with CloudWatch Omni, Logs Insights, or set up alarms on specific changes, such as an opened security group rule. In CloudWatch Omni, CIs sit alongside your logs, metrics, and traces, so you can ask the Omni agent what changed before an incident started. Central security teams can use CloudWatch telemetry enablement rules to consistently collect CIs and centralization rules to aggregate data across their AWS Organization into a single account and region.&lt;/p&gt;\n&lt;p&gt;Delivery of AWS Config CIs to CloudWatch Logs is available in all AWS commercial Regions except Middle East (Bahrain). Delivery works with customer managed configuration recorders, and CIs are charged at standard CloudWatch Logs vended log rates.&lt;/p&gt;\n&lt;p&gt;To learn more, see &lt;a href=\"https://docs.aws.amazon.com/config/latest/developerguide/monitoring-vended-logs.html\" target=\"_blank\"&gt;Delivering configuration items to Amazon CloudWatch Logs&lt;/a&gt; in the AWS Config Developer Guide and &lt;a href=\"https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/telemetry-config-rules.html\" target=\"_blank\"&gt;Telemetry enablement rules&lt;/a&gt; in the Amazon CloudWatch User Guide. For pricing, see the &lt;a href=\"https://aws.amazon.com/cloudwatch/pricing/\"&gt;Amazon CloudWatch pricing page&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/cloudwatch-aws-config-items/",
+      "publishedAt": "2026-12-17T18:00:00.000Z",
+      "updatedAt": "2026-12-17T18:00:00.000Z",
+      "categories": [
+        "Amazon Cloudwatch Logs",
+        "AWS Config",
+        "Amazon Cloudwatch"
+      ],
+      "services": [
+        "CloudWatch",
+        "Config"
+      ],
+      "tags": [
+        "amazon cloudwatch logs",
+        "aws config",
+        "amazon cloudwatch",
+        "cloudwatch",
+        "config"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "4e7a0194f643cd3e",
+      "title": "Amazon S3 server access logs now support field selection through Amazon CloudWatch",
+      "description": "Amazon S3 server access logs delivered through Amazon CloudWatch Logs let you choose which logging fields to include. Leave out the fields you don't need to reduce the size of your logs and the cost of storing and ingesting them. Keep only the details that matter for security, auditing, or cost analysis. Field selection for S3 server access logs through Amazon CloudWatch is rolling out to all AWS Regions over the next few weeks. To learn more, visit the server access logging section of the Amazon S3 User Guide .",
+      "descriptionHtml": "&lt;p&gt;Amazon S3 server access logs delivered through Amazon CloudWatch Logs let you choose which logging fields to include. Leave out the fields you don't need to reduce the size of your logs and the cost of storing and ingesting them. Keep only the details that matter for security, auditing, or cost analysis.&lt;/p&gt; \n&lt;p&gt;Field selection for S3 server access logs through Amazon CloudWatch is rolling out to all AWS Regions over the next few weeks. To learn more, visit the server access logging section of the &lt;a href=\"https://docs.aws.amazon.com/AmazonS3/latest/userguide/sal-cw-enabling.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;Amazon S3 User Guide&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-server-access-logs-field-selection-cloudwatch",
+      "publishedAt": "2026-12-17T17:00:00.000Z",
+      "updatedAt": "2026-12-17T17:00:00.000Z",
+      "categories": [
+        "Amazon S3",
+        "Storage"
+      ],
+      "services": [
+        "S3",
+        "CloudWatch"
+      ],
+      "tags": [
+        "amazon s3",
+        "storage",
+        "s3",
+        "cloudwatch"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "6e136f4778f9263c",
+      "title": "AWS announces Payment Threshold to help customers anticipate unexpected charges",
+      "description": "Starting today, eligible customers paying by credit or debit card can view their Payment Threshold on the Payments page of the AWS Billing and Cost Management console. Your Payment Threshold is the amount of usage AWS lets you accrue in a billing month before it verifies your card. AWS sets it based on your account history, payment history, and seller of record (the AWS entity that bills you). You can track your usage against it at any time. With Payment Threshold, you can spot unusual spending spikes early, whether from legitimate workload growth, a large migration, or potential unauthorized ",
+      "descriptionHtml": "&lt;p&gt;Starting today, eligible customers paying by credit or debit card can view their Payment Threshold on the Payments page of the AWS Billing and Cost Management console. Your Payment Threshold is the amount of usage AWS lets you accrue in a billing month before it verifies your card. AWS sets it based on your account history, payment history, and seller of record (the AWS entity that bills you). You can track your usage against it at any time.&lt;/p&gt; \n&lt;p&gt;With Payment Threshold, you can spot unusual spending spikes early, whether from legitimate workload growth, a large migration, or potential unauthorized activity, and take action before they become a billing surprise. When your usage reaches your Payment Threshold, AWS notifies you by email, and your threshold status appears on the AWS Payments page. After a few days, AWS confirms the availability of funds by placing a temporary authorization hold on your card for the Payment Threshold amount. For example, if your Payment Threshold is $100, AWS places a $100 hold. This hold is not a charge, and AWS releases it as soon as verification is complete, typically within a few minutes. The hold temporarily reduces the amount of money available for purchases on your card. After AWS releases it, your bank may take a few days to make the funds available again.&lt;/p&gt; \n&lt;p&gt;If verification fails repeatedly, AWS restricts launching new resources, increasing usage, and linking new accounts until you update your payment method.&lt;/p&gt; \n&lt;p&gt;To check your account's eligibility and learn more, see&amp;nbsp;&lt;a href=\"https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/payment-threshold.html\"&gt;Payment Threshold&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-payment-threshold/",
+      "publishedAt": "2026-12-17T17:00:00.000Z",
+      "updatedAt": "2026-12-17T17:00:00.000Z",
+      "categories": [
+        "New Service",
+        "Management Tools"
+      ],
+      "services": [],
+      "tags": [
+        "new service",
+        "management tools"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "63218c0a6031bd3f",
+      "title": "Announcing database cluster groups for Amazon Aurora PostgreSQL (Preview)",
+      "description": "Today, AWS announces the preview of database cluster groups for Amazon Aurora PostgreSQL, a new capability to manage multiple database clusters as a group, simplifying operations and scaling while preserving the flexibility and control of independent database clusters. With database cluster group, you can coordinate operations across related database clusters, including rolling minor version upgrades, maintenance, monitoring, and backups that restore them to a consistent point in time, making it easier to keep your database clusters up to date. As demand changes, you can add database clusters ",
+      "descriptionHtml": "&lt;p&gt;Today, AWS announces the preview of database cluster groups for Amazon Aurora PostgreSQL, a new capability to manage multiple database clusters as a group, simplifying operations and scaling while preserving the flexibility and control of independent database clusters. With database cluster group, you can coordinate operations across related database clusters, including rolling minor version upgrades, maintenance, monitoring, and backups that restore them to a consistent point in time, making it easier to keep your database clusters up to date. As demand changes, you can add database clusters to increase capacity or consolidate database clusters to reduce costs.&lt;/p&gt; \n&lt;p&gt;For applications that partition data across database clusters, database cluster groups provide a serverless routing layer with a single routing endpoint that directs each query to the database holding the data, reducing custom routing logic. The routing layer supports schema-based, hash, modulo, prefix and column function-based routing to support your existing partitioning strategy. With managed data movement, you can move tables or databases between clusters to balance demand while the source cluster continues serving traffic, and applications using the routing endpoint access the data in its new location without changing how existing applications work. You continue to access, configure, and tune each database using familiar open source tools and existing application connections.&amp;nbsp;To learn more about database cluster groups capabilities and architecture, you can refer to our blog &lt;a href=\"https://aws.amazon.com/blogs/database/database-cluster-groups-for-amazon-aurora-is-now-available-in-preview/\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;here&lt;/a&gt;.&lt;/p&gt; \n&lt;p&gt;Database cluster groups are available in preview for Aurora PostgreSQL version 19.0 in the Amazon RDS Database Preview Environment in the US East (Ohio) Region. Database cluster groups are also &lt;a href=\"https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-database-cluster-groups-amazon-aurora-mysql-preview/\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;available in preview for Aurora MySQL&lt;/a&gt;. There is no additional charge for database cluster groups during preview, and enrolled database clusters continue to be billed at standard Aurora rates.&lt;/p&gt; \n&lt;p&gt;To learn more, see &lt;a href=\"https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;database cluster groups for Aurora&lt;/a&gt;. Get started with database cluster groups using the Amazon &lt;a href=\"https://console.aws.amazon.com/rds/\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;RDS console&lt;/a&gt;, AWS CLI, or AWS SDK.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/database-cluster-groups-aurora-postgresql-preview",
+      "publishedAt": "2026-12-17T17:00:00.000Z",
+      "updatedAt": "2026-12-17T17:00:00.000Z",
+      "categories": [
+        "Databases",
+        "Amazon Rds",
+        "Amazon Aurora"
+      ],
+      "services": [
+        "RDS",
+        "Aurora"
+      ],
+      "tags": [
+        "databases",
+        "amazon rds",
+        "amazon aurora",
+        "rds",
+        "aurora"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "ad08b7ce75ddff06",
+      "title": "AWS User Experience Customization is now available in the AWS GovCloud (US) Regions",
+      "description": "AWS User Experience Customization (UXC) is now available in the AWS GovCloud (US-East) and AWS GovCloud (US-West) Regions. With UXC, account administrators can set a custom account color and control which services and Regions appear in the AWS Management Console for authorized users in their account. This makes it easier for users to identify the account they are working in and find the resources available to them. You can configure the account color, Visible services, and Visible Regions settings in the AWS Management Console under Unified Settings, on the Account settings tab. You can also m",
+      "descriptionHtml": "&lt;p&gt;AWS User Experience Customization (UXC) is now available in the AWS GovCloud (US-East) and AWS GovCloud (US-West) Regions. With UXC, account administrators can set a custom account color and control which services and Regions appear in the AWS Management Console for authorized users in their account. This makes it easier for users to identify the account they are working in and find the resources available to them.&lt;/p&gt; \n&lt;p&gt;You can configure the account color, Visible services, and Visible Regions settings in the AWS Management Console under Unified Settings, on the Account settings tab. You can also manage them programmatically with the AWS Command Line Interface (AWS CLI), the AWS SDKs, or AWS CloudFormation.&lt;/p&gt; \n&lt;p&gt;UXC is available at no additional charge. To learn more, see the &lt;a href=\"https://docs.aws.amazon.com/awsconsolehelpdocs/latest/gsg/uxc.html\"&gt;AWS User Experience Customization documentation&lt;/a&gt;, the &lt;a href=\"https://docs.aws.amazon.com/awsconsolehelpdocs/latest/APIReference/Welcome.html\"&gt;API Reference&lt;/a&gt;, and the &lt;a href=\"https://docs.aws.amazon.com/govcloud-us/latest/UserGuide/govcloud-console.html\"&gt;AWS Management Console section of the AWS GovCloud (US) User Guide&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-uxc-aws-regions-aws-govcloud-us",
+      "publishedAt": "2026-12-17T17:00:00.000Z",
+      "updatedAt": "2026-12-17T17:00:00.000Z",
+      "categories": [
+        "Management And Administration",
+        "Management Tools",
+        "AWS Management Console",
+        "AWS Govcloud Us",
+        "Management And Governance"
+      ],
+      "services": [],
+      "tags": [
+        "management and administration",
+        "management tools",
+        "aws management console",
+        "aws govcloud us",
+        "management and governance"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "ad4c27e18276360d",
+      "title": "Amazon EC2 C9g, C9gd, M9g, and M9gd instances are now available in AWS Asia Pacific (Mumbai) region",
+      "description": "Starting today, Amazon Elastic Compute Cloud (Amazon EC2) C9g, C9gd, M9g, and M9gd instances are available in the AWS Asia Pacific (Mumbai) region. These instances are powered by AWS Graviton5 processors, the fifth generation of custom-designed CPUs, which deliver the best price performance for a broad range of workloads running on Amazon EC2. C9g and C9gd instances and M9g and M9gd instances deliver up to 25% better compute performance than AWS Graviton4-based C8g, C8gd, M8g, and M8gd instances. They are up to 30% faster for databases, up to 35% faster for web applications, and up to 35% fast",
+      "descriptionHtml": "&lt;p&gt;Starting today, Amazon Elastic Compute Cloud (Amazon EC2) C9g, C9gd, M9g, and M9gd instances are available in the AWS Asia Pacific (Mumbai) region. These instances are powered by AWS Graviton5 processors, the fifth generation of custom-designed CPUs, which deliver the best price performance for a broad range of workloads running on Amazon EC2.&lt;/p&gt; \n&lt;p&gt;&lt;a href=\"https://aws.amazon.com/ec2/instance-types/c9g/\"&gt;C9g and C9gd instances&lt;/a&gt; and &lt;a href=\"https://aws.amazon.com/ec2/instance-types/m9g/\"&gt;M9g and M9gd instances&lt;/a&gt; deliver up to 25% better compute performance than AWS Graviton4-based C8g, C8gd, M8g, and M8gd instances. They are up to 30% faster for databases, up to 35% faster for web applications, and up to 35% faster for machine learning. These instances are built on the sixth-generation &lt;a href=\"https://aws.amazon.com/ec2/nitro/\"&gt;AWS Nitro System&lt;/a&gt; and are the first to feature the &lt;a href=\"https://aws.amazon.com/blogs/compute/aws-nitro-isolation-engine-formally-verifying-the-hypervisor-in-the-aws-nitro-system/\"&gt;Nitro Isolation Engine&lt;/a&gt;. The Isolation Engine uses formal verification to provide mathematical assurance that customer workloads are isolated from each other and from AWS operators, pioneering a new standard for mathematically proven cloud security.&lt;/p&gt; \n&lt;p&gt;C9g instances are ideal for compute-intensive workloads such as high-performance computing (HPC), batch processing, gaming, video encoding, scientific modeling, distributed analytics, CPU-based machine learning (ML) inference, real-time analytics, and ad serving. M9g instances serve a broad range of general-purpose workloads, including application servers, microservices, gaming, caching, and containers. They also deliver the performance needed for agentic AI use cases like real-time reasoning, code generation, and multi-step orchestration. C9gd and M9gd instances add local NVMe-based SSD block-level storage for workloads that need high-speed, low-latency local storage for scratch space, temporary files, and caches.&lt;/p&gt; \n&lt;p&gt;C9g, C9gd, M9g, and M9gd instances are available for purchase in these regions via Savings Plans, On-Demand, Spot Instances, Dedicated Instances, or Dedicated Hosts. &lt;a href=\"https://aws.amazon.com/ec2/graviton/level-up-with-graviton/\"&gt;Level up your compute with AWS Graviton&lt;/a&gt; and get started today with &lt;a href=\"https://aws.amazon.com/ec2/instance-types/c9g/\"&gt;C9g&lt;/a&gt; and &lt;a href=\"https://aws.amazon.com/ec2/instance-types/m9g/\"&gt;M9g&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-c9g-m9g-instances-aws-asia-pacific-mumbai/",
+      "publishedAt": "2026-12-17T16:00:00.000Z",
+      "updatedAt": "2026-12-17T16:00:00.000Z",
+      "categories": [
+        "Amazon Ec2",
+        "Compute"
+      ],
+      "services": [
+        "EC2"
+      ],
+      "tags": [
+        "amazon ec2",
+        "compute",
+        "ec2"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "7f5f45921aa631e9",
+      "title": "Amazon WorkSpaces Applications adds storage connector re-authentication",
+      "description": "Amazon WorkSpaces Applications now supports re-authentication for external storage connectors, allowing customers to require users to re-authenticate their Google Drive and Microsoft OneDrive credentials at the start of each streaming session. Previously, users who connected via the same streaming URL retained their storage authentication across multiple sessions, which could pose security risks in shared workstation scenarios or environments with strict compliance requirements. With the new StorageConnectorAuthentication setting, customers can now control authentication behavior through the W",
+      "descriptionHtml": "&lt;p&gt;Amazon WorkSpaces Applications now supports re-authentication for external storage connectors, allowing customers to require users to re-authenticate their Google Drive and Microsoft OneDrive credentials at the start of each streaming session. Previously, users who connected via the same streaming URL retained their storage authentication across multiple sessions, which could pose security risks in shared workstation scenarios or environments with strict compliance requirements. With the new StorageConnectorAuthentication setting, customers can now control authentication behavior through the WorkSpaces Applications APIs or Console.&lt;/p&gt; \n&lt;p&gt;This feature helps organizations maintain tighter control over access to external cloud storage resources and reduces the risk of unauthorized access. Development teams that regularly access design files stored in Google Drive or documentation in OneDrive can ensure that each connection is explicitly authorized, resulting in reduced security exposure. Enterprises with strict compliance requirements or those handling sensitive data across multiple cloud platforms can now self-service this security control per stack.&lt;/p&gt; \n&lt;p&gt;Re-authentication is turned off by default. Existing stacks keep their current behavior until you turn the setting on.&lt;/p&gt; \n&lt;p&gt;This feature is available in all AWS Regions where WorkSpaces Applications is available.&amp;nbsp;&lt;/p&gt; \n&lt;p&gt;To learn more, see &lt;a href=\"https://docs.aws.amazon.com/appstream2/latest/developerguide/onedrive-reauthentication.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;Enabling Re-authentication for Storage Connectors&lt;/a&gt; in the WorkSpaces Applications documentation.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/appstream-2-0-storage-re-authentication/",
+      "publishedAt": "2026-12-17T16:00:00.000Z",
+      "updatedAt": "2026-12-17T16:00:00.000Z",
+      "categories": [
+        "Desktop And App Streaming",
+        "Amazon Workspaces",
+        "AWS Govcloud Us"
+      ],
+      "services": [
+        "WorkSpaces"
+      ],
+      "tags": [
+        "desktop and app streaming",
+        "amazon workspaces",
+        "aws govcloud us",
+        "workspaces"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "deae7bc47c671e85",
+      "title": "Amazon RDS for Db2 now supports CloudWatch Database Insights",
+      "description": "Amazon Relational Database Service (Amazon RDS) for Db2 now supports Amazon CloudWatch Database Insights – Standard and Advanced modes. You can now monitor your RDS for Db2 instances in one view, with curated dashboards for database load, wait events, top SQL, and operating system metrics. This helps you find and fix performance problems faster. Standard mode provides the core performance monitoring you need to see database load and its main causes. Advanced mode adds features such as slow SQL query monitoring, which finds queries that run longer than a threshold you set, along with fleet-wide",
+      "descriptionHtml": "&lt;p&gt;Amazon Relational Database Service (Amazon RDS) for Db2 now supports Amazon CloudWatch Database Insights – Standard and Advanced modes. You can now monitor your RDS for Db2 instances in one view, with curated dashboards for database load, wait events, top SQL, and operating system metrics. This helps you find and fix performance problems faster.&lt;/p&gt; \n&lt;p&gt;Standard mode provides the core performance monitoring you need to see database load and its main causes. Advanced mode adds features such as slow SQL query monitoring, which finds queries that run longer than a threshold you set, along with fleet-wide monitoring across your instances.&amp;nbsp;&lt;/p&gt; \n&lt;p&gt;You turn Database Insights on or off, and choose its mode, at the DB instance level through the AWS Management Console, the AWS CLI, or the RDS API. When it's turned on, Database Insights monitors every database on the instance by default.&amp;nbsp;To learn more, see &lt;a href=\"https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_DatabaseInsights.html\" target=\"_blank\"&gt;RDS UserGuide&lt;/a&gt;&lt;/p&gt; \n&lt;p&gt;Database Insights for RDS for Db2 is available in all Commercial and GovCloud regions. For pricing, see &lt;a href=\"https://aws.amazon.com/cloudwatch/pricing/\" target=\"_blank\"&gt;Amazon CloudWatch pricing&lt;/a&gt;.&amp;nbsp;&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-db2-cloudwatch-database-insights",
+      "publishedAt": "2026-12-17T08:09:00.000Z",
+      "updatedAt": "2026-12-17T08:09:00.000Z",
+      "categories": [
+        "Amazon Rds",
+        "Databases",
+        "AWS Govcloud Us"
+      ],
+      "services": [
+        "RDS",
+        "CloudWatch"
+      ],
+      "tags": [
+        "amazon rds",
+        "databases",
+        "aws govcloud us",
+        "rds",
+        "cloudwatch"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "967b59ec8c2e5354",
+      "title": "Amazon Polly adds 6 new languages and eleven new voices to the Generative engine",
+      "description": "Today, we are announcing the general availability of 6 new languages and eleven new voices on the Amazon Polly Generative engine. Each new language comes with one voice: Slovak (Lubomír), Galician (Tereixa), Hungarian (Gergely), Basque (Maitane), Turkish (Burcu), and Catalan (Arlet). While Turkish (Burcu) and Catalan (Arlet) exist in Neural engine, Slovak (Lubomír), Galician (Tereixa), Hungarian (Gergely), Basque (Maitane) are net new languages to Amazon Polly. The other five new voices are in British English: Spencer, Sadie, Arthur, Kieran, and Nick. Sadie, Arthur, Kieran, and Nick are the Br",
+      "descriptionHtml": "&lt;p&gt;Today, we are announcing the general availability of 6 new languages and eleven new voices on the Amazon Polly Generative engine. Each new language comes with one voice: Slovak (Lubomír), Galician (Tereixa), Hungarian (Gergely), Basque (Maitane), Turkish (Burcu), and Catalan (Arlet). While Turkish (Burcu) and Catalan (Arlet) exist in Neural engine, Slovak (Lubomír), Galician (Tereixa), Hungarian (Gergely), Basque (Maitane) are net new languages to Amazon Polly. The other five new voices are in British English: Spencer, Sadie, Arthur, Kieran, and Nick. Sadie, Arthur, Kieran, and Nick are the British English versions of Salli, Matthew, Kenneth, and Nate, so you can keep the same voice identity across US English and British English.&lt;/p&gt;\n&lt;p&gt;&lt;a href=\"https://aws.amazon.com/polly\"&gt;Amazon Polly&lt;/a&gt; is a managed service that generates natural-sounding speech from text. With the low-latency streaming API, you can build LLM-powered voice agents, contact center and customer support experiences, and conversational AI assistants, and add speech to connected devices. You can also voice audiobooks, podcasts, videos, ads, games, e-learning, and accessibility tools.&lt;/p&gt;\n&lt;p&gt;All new Generative engine voices are now available in the following AWS Regions: US East (N. Virginia), US West (Oregon), Europe (Frankfurt), Europe (Zurich), Europe (London), Asia Pacific (Sydney), Asia Pacific (Seoul), Asia Pacific (Singapore), Asia Pacific (Tokyo), Canada (Central), and AWS GovCloud (US-West).&lt;/p&gt;\n&lt;p&gt;To hear how Polly voices sound, go to &lt;a href=\"https://aws.amazon.com/polly/features/\"&gt;Amazon Polly Features&lt;/a&gt;. For more details, see the &lt;a href=\"https://docs.aws.amazon.com/polly/latest/dg/what-is.html\" target=\"_blank\"&gt;Amazon Polly documentation&lt;/a&gt; and &lt;a href=\"https://aws.amazon.com/polly/pricing/\"&gt;pricing page&lt;/a&gt;. To start building speech AI applications with Amazon Polly, check out the &lt;a href=\"https://github.com/aws-samples/amazon-ai-samples/tree/main/text-to-speech\" target=\"_blank\"&gt;Amazon Polly GitHub repo&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/polly-adds-six-languages-voices/",
+      "publishedAt": "2026-12-17T08:00:00.000Z",
+      "updatedAt": "2026-12-17T08:00:00.000Z",
+      "categories": [
+        "Amazon Polly"
+      ],
+      "services": [
+        "Polly"
+      ],
+      "tags": [
+        "amazon polly",
+        "polly"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "7e4edf000ff86fee",
+      "title": "Amazon Connect Customer now supports persisted flow attributes",
+      "description": "Amazon Connect Customer now supports persisted flow attributes, enabling you to capture information such as a customer verification result once and reuse it across your customer experience flows and modules during the same interaction. To learn more about this feature, see the Connect Customer Administrator Guide . Persisted flow attributes are available in all AWS Regions where Amazon Connect Customer is available. To learn more about Amazon Connect Customer, an agentic AI solution that helps enterprises deliver exceptional customer experiences, visit the Amazon Connect Customer website .",
+      "descriptionHtml": "&lt;p&gt;Amazon Connect Customer now supports persisted flow attributes, enabling you to capture information such as a customer verification result once and reuse it across your customer experience flows and modules during the same interaction.&lt;/p&gt;\n&lt;p&gt;To learn more about this feature, see the &lt;a href=\"https://docs.aws.amazon.com/connect/latest/adminguide/connect-attrib-list.html#persisted-flow-attributes\" target=\"_blank\"&gt;Connect Customer Administrator Guide&lt;/a&gt;. Persisted flow attributes are available in all AWS Regions where Amazon Connect Customer is available. To learn more about Amazon Connect Customer, an agentic AI solution that helps enterprises deliver exceptional customer experiences, visit the &lt;a href=\"https://aws.amazon.com/products/connect/customer/\"&gt;Amazon Connect Customer website&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-customer-persist-flow-attributes/",
+      "publishedAt": "2026-12-17T08:00:00.000Z",
+      "updatedAt": "2026-12-17T08:00:00.000Z",
+      "categories": [
+        "Contact Center",
+        "AWS Govcloud Us",
+        "Amazon Connect"
+      ],
+      "services": [
+        "Connect"
+      ],
+      "tags": [
+        "contact center",
+        "aws govcloud us",
+        "amazon connect",
+        "connect"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "d3dfc4f70518caa2",
+      "title": "AWS Lambda now supports layers with tag-based access control for all layer versions",
+      "description": "AWS Lambda now supports layers as an AWS resource. A layer is the parent of its layer versions. Platform and security teams can create, view, update, and delete a layer, tag the layer, and use IAM policies, including attribute-based access control (ABAC), to manage permissions for the layer and its layer versions. Previously, layer versions existed as standalone resources in a shared namespace, and you had to manage each layer version individually. Layer versions also didn't support tags or tag-based policies. Now you can manage layer versions within a layer, and you can share or delete a laye",
+      "descriptionHtml": "&lt;p&gt;AWS Lambda now supports layers as an AWS resource. A layer is the parent of its layer versions. Platform and security teams can create, view, update, and delete a layer, tag the layer, and use IAM policies, including attribute-based access control (ABAC), to manage permissions for the layer and its layer versions.&lt;/p&gt; \n&lt;p&gt;Previously, layer versions existed as standalone resources in a shared namespace, and you had to manage each layer version individually. Layer versions also didn't support tags or tag-based policies. Now you can manage layer versions within a layer, and you can share or delete a layer and all of its layer versions in one operation. Layers support tags, so you can use tag-based policies to control access to a layer and its layer versions.&lt;/p&gt; \n&lt;p&gt;Layers, layer tagging, and ABAC are available in all AWS Regions where AWS Lambda is available, at no additional charge.&lt;/p&gt; \n&lt;p&gt;You can manage and tag layers using the AWS Lambda console, AWS CLI, AWS SDKs, and AWS CloudFormation. Your existing layer versions and publishing workflows keep working with no changes. To use tag-based policies, create the layer first. To get started, visit &lt;a href=\"https://docs.aws.amazon.com/lambda/latest/dg/layers-resource.html\"&gt;Creating and managing a layer&lt;/a&gt; in the AWS Lambda Developer Guide.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-lambda-layers-resource-tags-abac/",
+      "publishedAt": "2026-12-17T08:00:00.000Z",
+      "updatedAt": "2026-12-17T08:00:00.000Z",
+      "categories": [
+        "Security Identity And Compliance",
+        "AWS Lambda",
+        "AWS Iam",
+        "AWS Cloudformation",
+        "Serverless",
+        "Compute"
+      ],
+      "services": [
+        "Lambda",
+        "IAM",
+        "CloudFormation"
+      ],
+      "tags": [
+        "security identity and compliance",
+        "aws lambda",
+        "aws iam",
+        "aws cloudformation",
+        "serverless",
+        "compute",
+        "lambda",
+        "iam",
+        "cloudformation"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "a78335342b75c534",
+      "title": "AWS Deadline Cloud now supports ComfyUI",
+      "description": "AWS Deadline Cloud now supports ComfyUI with a new submitter that lets you send ComfyUI workflows to Deadline Cloud as render jobs. Deadline Cloud is a fully managed service that helps teams run compute-intensive workloads for visual effects, animation, product design, simulation, and gaming, created in industry-standard tools such as ComfyUI. With the ComfyUI submitter, artists can submit generative AI image and video workflows directly from ComfyUI and run them at scale on Deadline Cloud. The submitter automatically collects the model files and input assets and uploads them as job attachment",
+      "descriptionHtml": "&lt;p&gt;AWS Deadline Cloud now supports ComfyUI with a new submitter that lets you send ComfyUI workflows to Deadline Cloud as render jobs. Deadline Cloud is a fully managed service that helps teams run compute-intensive workloads for visual effects, animation, product design, simulation, and gaming, created in industry-standard tools such as ComfyUI.&lt;/p&gt; \n&lt;p&gt;With the ComfyUI submitter, artists can submit generative AI image and video workflows directly from ComfyUI and run them at scale on Deadline Cloud. The submitter automatically collects the model files and input assets and uploads them as job attachments in Deadline Cloud. Studios can process large batches of generative jobs in parallel without tying up local workstations or managing their own render farm infrastructure. This allows creative teams to focus on driving creative output while Deadline Cloud handles the compute at scale.&lt;/p&gt; \n&lt;p&gt;ComfyUI support is available in all AWS Regions where Deadline Cloud is available. For more information, visit the &lt;a href=\"https://docs.aws.amazon.com/deadline-cloud/latest/userguide/comfyui.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;AWS Deadline Cloud documentation for ComfyUI&lt;/a&gt; and our &lt;a href=\"https://github.com/aws-deadline/deadline-cloud-for-comfyui\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;Deadline Cloud for ComfyUI GitHub repository&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-deadline-cloud-now-supports-comfyui/",
+      "publishedAt": "2026-12-17T08:00:00.000Z",
+      "updatedAt": "2026-12-17T08:00:00.000Z",
+      "categories": [
+        "AWS Deadline Cloud",
+        "Artificial Intelligence",
+        "Media And Entertainment"
+      ],
+      "services": [],
+      "tags": [
+        "aws deadline cloud",
+        "artificial intelligence",
+        "media and entertainment"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "36ea79f4de34e297",
+      "title": "Amazon SageMaker AI Flexible Training Plans now support cross-account sharing with AWS RAM",
+      "description": "Amazon SageMaker AI Flexible Training Plans now integrate with AWS Resource Access Manager (AWS RAM), so you can share a training plan you own with other AWS accounts in your organization. Teams in those accounts can run workloads on the plan's reserved GPU capacity without buying capacity of their own. Many organizations run machine learning across multiple AWS accounts, with separate accounts for each team, project, or environment. With cross-account sharing, a central team can buy training plans once and give them to the teams that need it. This raises utilization of reserved capacity while",
+      "descriptionHtml": "&lt;p&gt;Amazon SageMaker AI Flexible Training Plans now integrate with AWS Resource Access Manager (AWS RAM), so you can share a training plan you own with other AWS accounts in your organization. Teams in those accounts can run workloads on the plan's reserved GPU capacity without buying capacity of their own.&lt;/p&gt;\n&lt;p&gt;Many organizations run machine learning across multiple AWS accounts, with separate accounts for each team, project, or environment. With cross-account sharing, a central team can buy training plans once and give them to the teams that need it. This raises utilization of reserved capacity while keeping each team's workloads in its own account.&lt;/p&gt;\n&lt;p&gt;To share a training plan, add it to an AWS RAM resource share and choose who can use it: specific AWS accounts, organizational units (OUs), or your entire organization in AWS Organizations. You can share a plan from the AWS RAM console or the AWS CLI.&lt;/p&gt;\n&lt;p&gt;Cross-account sharing is available in all AWS Regions where SageMaker Flexible Training Plans are available. Training plans are shared in the AWS Region where they were created. To get started, see &lt;a href=\"https://docs.aws.amazon.com/sagemaker/latest/dg/training-plan-resource-sharing-ram.html\" target=\"_blank\"&gt;Setting up cross-account sharing for SageMaker training plans&lt;/a&gt; in the Amazon SageMaker AI Developer Guide.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-training-plans-ram-sharing/",
+      "publishedAt": "2026-12-17T08:00:00.000Z",
+      "updatedAt": "2026-12-17T08:00:00.000Z",
+      "categories": [
+        "Amazon Sagemaker Training",
+        "Amazon Sagemaker",
+        "AWS Resource Access Manager",
+        "AWS Organizations"
+      ],
+      "services": [
+        "SageMaker",
+        "Organizations"
+      ],
+      "tags": [
+        "amazon sagemaker training",
+        "amazon sagemaker",
+        "aws resource access manager",
+        "aws organizations",
+        "sagemaker",
+        "organizations"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "23620ffe49332cee",
+      "title": "Amazon SageMaker Flexible Training Plans now support training and inference on same capacity",
+      "description": "Amazon SageMaker AI Flexible Training Plans can now be associated with more than one SageMaker AI resource type. You can run SageMaker training jobs, SageMaker HyperPod clusters, SageMaker Inference endpoints and SageMaker Studio apps, on the same plan's reserved capacity. This means that one reservation can cover the full model development lifecycle. For example, you can train a model with training jobs, then evaluate and serve it on inference endpoints using the same capacity. You keep reserved capacity busy and avoid buying separate capacity for each stage. You still choose a target resourc",
+      "descriptionHtml": "&lt;p&gt;Amazon SageMaker AI Flexible Training Plans can now be associated with more than one SageMaker AI resource type. You can run SageMaker training jobs, SageMaker HyperPod clusters, SageMaker Inference endpoints and SageMaker Studio apps, on the same plan's reserved capacity.&lt;/p&gt;\n&lt;p&gt;This means that one reservation can cover the full model development lifecycle. For example, you can train a model with training jobs, then evaluate and serve it on inference endpoints using the same capacity. You keep reserved capacity busy and avoid buying separate capacity for each stage.&lt;/p&gt;\n&lt;p&gt;You still choose a target resource type when you create a training plan. After the plan is created, you can add or remove eligible resource types at any time from the SageMaker AI console or the AWS CLI. To do this, pass the full list of resource types you want the plan to support.&lt;/p&gt;\n&lt;p&gt;This capability is available in all AWS Regions where SageMaker Flexible Training Plans are available. To learn more, see &lt;a href=\"https://docs.aws.amazon.com/sagemaker/latest/dg/training-plan-associate-resource-types.html\" target=\"_blank\"&gt;Using a training plan with more than one resource type&lt;/a&gt; in the Amazon SageMaker AI Developer Guide.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-training-plans-fungibility/",
+      "publishedAt": "2026-12-17T08:00:00.000Z",
+      "updatedAt": "2026-12-17T08:00:00.000Z",
+      "categories": [
+        "Amazon Sagemaker"
+      ],
+      "services": [
+        "SageMaker"
+      ],
+      "tags": [
+        "amazon sagemaker",
+        "sagemaker"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "2dab05f8713e98a2",
+      "title": "Amazon SES introduces a health page in Virtual Deliverability Manager",
+      "description": "Amazon Simple Email Service (SES) now offers a health page in Virtual Deliverability Manager (VDM) that gives each account a health score from 0 to 100 and shows the recommendations that lower it. The health page updates the Advisor page and helps you move from identifying a deliverability issue to taking action on it. The health score is broken into categories, and each recommendation shows the evidence behind it and, where one is available, a proposed fix. Customers can choose to have SES apply fixes automatically or review each fix before it is applied. After a fix is applied, SES rechecks ",
+      "descriptionHtml": "&lt;p&gt;&lt;a href=\"https://aws.amazon.com/ses/\"&gt;Amazon Simple Email Service (SES)&lt;/a&gt; now offers a health page in Virtual Deliverability Manager (VDM) that gives each account a health score from 0 to 100 and shows the recommendations that lower it. The health page updates the Advisor page and helps you move from identifying a deliverability issue to taking action on it.&lt;/p&gt; \n&lt;p&gt;The health score is broken into categories, and each recommendation shows the evidence behind it and, where one is available, a proposed fix. Customers can choose to have SES apply fixes automatically or review each fix before it is applied. After a fix is applied, SES rechecks the account and marks the recommendation as fixed once the issue no longer appears.&amp;nbsp;&lt;/p&gt; \n&lt;p&gt;This feature is available in all AWS commercial and AWS GovCloud Regions where Amazon SES is available. To learn more, see the &lt;a href=\"https://docs.aws.amazon.com/ses/latest/dg/vdm.html\"&gt;Virtual Deliverability Manager documentation&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-adds-vdm-healthpage/",
+      "publishedAt": "2026-12-17T08:00:00.000Z",
+      "updatedAt": "2026-12-17T08:00:00.000Z",
+      "categories": [
+        "Amazon Simple Email Service",
+        "Applications"
+      ],
+      "services": [
+        "Health",
+        "SES"
+      ],
+      "tags": [
+        "amazon simple email service",
+        "applications",
+        "health",
+        "ses"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "3653f8b24a3aa6b2",
+      "title": "AWS Marketplace sellers can now set a custom disbursement frequency",
+      "description": "AWS Marketplace sellers can now choose how often they receive disbursements by setting a custom frequency of every 2 to 14 days. Until now, sellers could choose only a daily or monthly schedule. A custom frequency gives sellers more control over their cash flow without switching to daily payments. It also lets sellers time disbursements to match their own finance processes, such as when they reconcile their accounts. For example, a seller who chooses 5 receives a disbursement every 5 days. On each scheduled date, AWS Marketplace disburses any funds collected from buyers since the last disburse",
+      "descriptionHtml": "&lt;p&gt;AWS Marketplace sellers can now choose how often they receive disbursements by setting a custom frequency of every 2 to 14 days. Until now, sellers could choose only a daily or monthly schedule.&lt;/p&gt;\n&lt;p&gt;A custom frequency gives sellers more control over their cash flow without switching to daily payments. It also lets sellers time disbursements to match their own finance processes, such as when they reconcile their accounts. For example, a seller who chooses 5 receives a disbursement every 5 days. On each scheduled date, AWS Marketplace disburses any funds collected from buyers since the last disbursement. Sellers can change their schedule at any time, and existing daily and monthly schedules carry over unchanged.&lt;/p&gt;\n&lt;p&gt;To get started, sign in to the &lt;a href=\"https://us-east-1.console.aws.amazon.com/partnercentral/home\" target=\"_blank\"&gt;AWS Partner Central console&lt;/a&gt;, choose Disbursements under Settings, and choose a custom frequency under Disbursement schedule. To learn more, see &lt;a href=\"https://docs.aws.amazon.com/marketplace/latest/userguide/managing-disbursements.html\" target=\"_blank\"&gt;Managing disbursements&lt;/a&gt; in the AWS Marketplace Seller Guide.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/marketplace-disbursement-frequency/",
+      "publishedAt": "2026-12-17T08:00:00.000Z",
+      "updatedAt": "2026-12-17T08:00:00.000Z",
+      "categories": [
+        "AWS Marketplace"
+      ],
+      "services": [],
+      "tags": [
+        "aws marketplace"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "0d29e4603e02d872",
+      "title": "Amazon SES now helps identify auto-replies in event notifications",
+      "description": "Amazon Simple Email Service (SES) now helps you identify auto-replies, such as out-of-office messages through a new bounce subtype. Previously, SES reported an auto-reply the same way as a temporary delivery problem, which made it hard to know whether an email actually reached the recipient. The new bounce subtype AutoReply reported under the Transient bounce type can now be used to inform if an email is an auto reply. You can use this field as a signal to help you better understand which emails reached the recipient, and focus on the emails that actually failed to deliver. The subtype is incl",
+      "descriptionHtml": "&lt;p&gt;&lt;a href=\"https://aws.amazon.com/ses/\"&gt;Amazon Simple Email Service (SES)&lt;/a&gt; now helps you identify auto-replies, such as out-of-office messages through a new bounce subtype. Previously, SES reported an auto-reply the same way as a temporary delivery problem, which made it hard to know whether an email actually reached the recipient.&lt;/p&gt; \n&lt;p&gt;The new bounce subtype AutoReply reported under the Transient bounce type can now be used to inform if an email is an auto reply. You can use this field as a signal to help you better understand which emails reached the recipient, and focus on the emails that actually failed to deliver. The subtype is included automatically in Amazon SNS bounce notifications and event publishing destinations.&lt;/p&gt; \n&lt;p&gt;This feature is available in all AWS commercial and AWS GovCloud Regions where Amazon SES is available. To learn more, refer to the documentation in the &lt;a href=\"https://docs.aws.amazon.com/ses/latest/dg/notification-contents.html#bounce-types\"&gt;Amazon SES Developer Guide&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-adds-autoreply-event/",
+      "publishedAt": "2026-12-17T08:00:00.000Z",
+      "updatedAt": "2026-12-17T08:00:00.000Z",
+      "categories": [
+        "Applications",
+        "Amazon Simple Email Service"
+      ],
+      "services": [
+        "SES"
+      ],
+      "tags": [
+        "applications",
+        "amazon simple email service",
+        "ses"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "e926131430a80aa8",
+      "title": "AWS Partner Central now supports AWS Marketplace disbursement settings",
+      "description": "AWS Marketplace sellers can now manage bank accounts and disbursement methods on the new Disbursements page in AWS Partner Central. Until now, sellers could manage these settings only in the AWS Marketplace Management Portal (AMMP). On the Disbursements page, sellers can add bank accounts, choose the currencies each account receives, move currencies between accounts, and set their disbursement schedule. Existing settings carry over unchanged. To get started, sign in to the AWS Partner Central console and choose Disbursements under Settings. To learn more, see Managing disbursements in the AWS ",
+      "descriptionHtml": "&lt;p&gt;AWS Marketplace sellers can now manage bank accounts and disbursement methods on the new Disbursements page in AWS Partner Central. Until now, sellers could manage these settings only in the AWS Marketplace Management Portal (AMMP).&lt;/p&gt;\n&lt;p&gt;On the Disbursements page, sellers can add bank accounts, choose the currencies each account receives, move currencies between accounts, and set their disbursement schedule. Existing settings carry over unchanged.&lt;/p&gt;\n&lt;p&gt;To get started, sign in to the &lt;a href=\"https://us-east-1.console.aws.amazon.com/partnercentral/home\" target=\"_blank\"&gt;AWS Partner Central console&lt;/a&gt; and choose Disbursements under Settings. To learn more, see &lt;a href=\"https://docs.aws.amazon.com/marketplace/latest/userguide/managing-disbursements.html\" target=\"_blank\"&gt;Managing disbursements&lt;/a&gt; in the AWS Marketplace Seller Guide.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/partner-central-disbursement-settings/",
+      "publishedAt": "2026-12-17T08:00:00.000Z",
+      "updatedAt": "2026-12-17T08:00:00.000Z",
+      "categories": [
+        "AWS Marketplace"
+      ],
+      "services": [],
+      "tags": [
+        "aws marketplace"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "b5f415a458bcd11f",
+      "title": "AWS WAF now detects Agentic Offensive Framework infrastructure",
+      "description": "Today AWS WAF updated the IP reputation list managed rule group to help customers detect IP addresses associated with Agentic Offensive Frameworks (AOFs), including ARTEX, Cairn, CyberStrike, CyberStrike AI, HexStrike, PentAGI, RedAmon, RedCell, ScopeWeaver, Strix, and Xalgorix. This rule group is built from Amazon threat intelligence, including MadPot . AWS updates these IP addresses as threat activity changes and helps protect customers from AI powered attacks. Threat actors use AOFs to automate reconnaissance, find vulnerabilities in web applications and APIs, and run attacks faster and at ",
+      "descriptionHtml": "&lt;p&gt;Today AWS WAF updated the IP reputation list managed rule group to help customers detect IP addresses associated with Agentic Offensive Frameworks (AOFs), including ARTEX, Cairn, CyberStrike, CyberStrike AI, HexStrike, PentAGI, RedAmon, RedCell, ScopeWeaver, Strix, and Xalgorix. This rule group is built from Amazon threat intelligence, including &lt;a href=\"https://aws.amazon.com/blogs/security/amazon-threat-intelligence-observes-threat-actors-running-cybercrime-campaigns-with-artex-ai-agents/\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;MadPot&lt;/a&gt;. AWS updates these IP addresses as threat activity changes and helps protect customers from AI powered attacks.&lt;/p&gt; \n&lt;p&gt;Threat actors use AOFs to automate reconnaissance, find vulnerabilities in web applications and APIs, and run attacks faster and at larger scale. With this update, AWSManagedIPReputationList rule now blocks requests from infrastructure tied to these frameworks, with no customer action needed. Because these frameworks switch source addresses when blocked, we recommend using the rule group together with the Anonymous IP list managed rule group, rate-based rules, and AWS WAF Bot Control.&lt;/p&gt; \n&lt;p&gt;This update complements AWS Network Firewall active threat defense, which &lt;a href=\"https://aws.amazon.com/about-aws/whats-new/2026/12/aws-network-firewall-agentic-offensive-frameworks/\"&gt;added&lt;/a&gt; indicators for the same frameworks in December 2026, so you can block AOF infrastructure at both the network and application layers.&lt;/p&gt; \n&lt;p&gt;The Amazon IP reputation list is available at no additional charge beyond standard AWS WAF pricing. To get started, add the rule group to your protection pack (web ACL) in the AWS WAF console, or refer to the documentation. This feature is available in all AWS Regions where AWS WAF is available.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-waf-detects-agentic-frameworks/",
+      "publishedAt": "2026-12-17T08:00:00.000Z",
+      "updatedAt": "2026-12-17T08:00:00.000Z",
+      "categories": [
+        "Security Identity And Compliance",
+        "AWS Waf"
+      ],
+      "services": [
+        "WAF"
+      ],
+      "tags": [
+        "security identity and compliance",
+        "aws waf",
+        "waf"
+      ],
+      "isNew": true
+    },
     {
       "id": "f092093d3294fb54",
       "title": "AWS Identity and Access Management launches Cross Organization Delegation and Access",
@@ -13,6 +588,28 @@
       "categories": [],
       "services": [],
       "tags": [],
+      "isNew": true
+    },
+    {
+      "id": "27f33fa4d4df23ee",
+      "title": "Amazon EC2 High Memory U7i instances now available in AWS Asia Pacific (Thailand) region",
+      "description": "Amazon EC2 High Memory U7i-8TB instances (u7i-8tb.112xlarge) are now available in the AWS Asia Pacific (Thailand) region. U7i instances are part of the AWS 7th generation and are powered by custom fourth generation Intel Xeon Scalable processors (Sapphire Rapids). U7i-8TB instances offer 8 TiB of DDR5 memory, enabling customers to scale transaction processing throughput in a fast growing data environment. U7i-8TB instances provide 448 vCPUs, up to 100 Gbps of Amazon EBS bandwidth for faster data loading and backups, and 100 Gbps of network bandwidth with support for ENA Express. U7i instances ",
+      "descriptionHtml": "&lt;p&gt;Amazon EC2 High Memory U7i-8TB instances (u7i-8tb.112xlarge) are now available in the AWS Asia Pacific (Thailand) region. U7i instances are part of the AWS 7th generation and are powered by custom fourth generation Intel Xeon Scalable processors (Sapphire Rapids). U7i-8TB instances offer 8 TiB of DDR5 memory, enabling customers to scale transaction processing throughput in a fast growing data environment.&lt;/p&gt; \n&lt;p&gt;U7i-8TB instances provide 448 vCPUs, up to 100 Gbps of Amazon EBS bandwidth for faster data loading and backups, and 100 Gbps of network bandwidth with support for ENA Express. U7i instances are well suited for customers running mission critical in-memory databases such as SAP HANA, Oracle, and SQL Server.&lt;/p&gt; \n&lt;p&gt;To learn more about U7i instances, visit the &lt;a href=\"https://aws.amazon.com/ec2/instance-types/u7i/\"&gt;Amazon EC2 U7i instances page&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-u7i-instances-thailand/",
+      "publishedAt": "2026-12-16T22:00:00.000Z",
+      "updatedAt": "2026-12-16T22:00:00.000Z",
+      "categories": [
+        "Amazon Ec2",
+        "Compute"
+      ],
+      "services": [
+        "EC2"
+      ],
+      "tags": [
+        "amazon ec2",
+        "compute",
+        "ec2"
+      ],
       "isNew": true
     },
     {
@@ -110,6 +707,28 @@
       "isNew": true
     },
     {
+      "id": "d6a80726da38e858",
+      "title": "AWS Clean Rooms supports larger worker types up to 32 vCPU for PySpark",
+      "description": "AWS Clean Rooms now supports larger worker types of up to 32 vCPUs with 244 GB of memory for PySpark analyses, letting you run more compute and memory-intensive workloads. Previously, the largest worker type available was 16 vCPUs with 120 GB of memory. Larger workers can help improve performance for complex queries on large datasets, optimizing costs for customers. For example, an advertiser collaborating with a publisher can use larger workers to run complex feature engineering across billions of records to train their multi-touch attribution model, accelerating time-to-value and optimizing ",
+      "descriptionHtml": "&lt;p&gt;AWS Clean Rooms now supports &lt;a href=\"https://docs.aws.amazon.com/clean-rooms/latest/userguide/run-jobs-with-analysis-template.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;larger worker types&lt;/a&gt; of up to 32 vCPUs with 244 GB of memory for PySpark analyses, letting you run more compute and memory-intensive workloads. Previously, the largest worker type available was 16 vCPUs with 120 GB of memory. Larger workers can help improve performance for complex queries on large datasets, optimizing costs for customers. For example, an advertiser collaborating with a publisher can use larger workers to run complex feature engineering across billions of records to train their multi-touch attribution model, accelerating time-to-value and optimizing costs.&lt;/p&gt; \n&lt;p&gt;AWS Clean Rooms helps companies and their partners easily analyze and collaborate on their collective datasets without revealing or copying one another’s underlying data. For more information about the AWS Regions where AWS Clean Rooms is available, see the &lt;a href=\"https://docs.aws.amazon.com/general/latest/gr/clean-rooms.html#clean-rooms_region\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;AWS Regions&lt;/a&gt; table. To learn more about collaborating with AWS Clean Rooms, visit &lt;a href=\"https://aws.amazon.com/clean-rooms/\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;AWS Clean Rooms&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-clean-rooms-32-vcpu-worker-types-pyspark",
+      "publishedAt": "2026-12-16T17:15:00.000Z",
+      "updatedAt": "2026-12-16T17:15:00.000Z",
+      "categories": [
+        "AWS Clean Rooms",
+        "Analytics"
+      ],
+      "services": [
+        "Clean Rooms"
+      ],
+      "tags": [
+        "aws clean rooms",
+        "analytics",
+        "clean rooms"
+      ],
+      "isNew": true
+    },
+    {
       "id": "0a58fab623ed167a",
       "title": "Amazon Connect Customer makes it easier to authenticate data requests in agentic CX designer",
       "description": "Amazon Connect Customer now makes it easier to use OAuth 2.0 with data requests in agentic CX designer, so you can securely connect your customer experiences to business systems. Data requests in agentic CX designer allow you to retrieve information such as order status, account details, or claim information from these systems. With this launch, you can associate an OAuth data request with an external or MCP data request, enabling Connect Customer to handle authentication and reuse cached tokens across data requests that use the same OAuth configuration. This feature is available in the follow",
@@ -192,6 +811,28 @@
         "amazon rds",
         "databases",
         "rds"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "00a41ffec9ae22db",
+      "title": "Amazon MSK Replicator is now available in AWS European Sovereign Cloud (Germany) region",
+      "description": "You can now use Amazon MSK Replicator in the AWS European Sovereign Cloud (Germany) region to replicate streaming data across Amazon MSK clusters, and from external Apache Kafka clusters, including on-premises, self-managed on AWS, or other cloud providers, to Amazon MSK Standard and Express brokers. MSK Replicator is a feature of Amazon MSK that automates data replication between Kafka clusters, eliminating the need to write custom code, manage replication infrastructure, or configure open-source tools. You can use it to migrate workloads to Amazon MSK, maintain a standby cluster for disaster",
+      "descriptionHtml": "&lt;p&gt;You can now use Amazon MSK Replicator in the AWS European Sovereign Cloud (Germany) region to replicate streaming data across &lt;a href=\"https://aws.amazon.com/msk/\"&gt;Amazon MSK&lt;/a&gt; clusters, and from external Apache Kafka clusters, including on-premises, self-managed on AWS, or other cloud providers, to Amazon MSK Standard and Express brokers.&lt;/p&gt; \n&lt;p&gt;MSK Replicator is a feature of Amazon MSK that automates data replication between Kafka clusters, eliminating the need to write custom code, manage replication infrastructure, or configure open-source tools. You can use it to migrate workloads to Amazon MSK, maintain a standby cluster for disaster recovery, and distribute data across hybrid and multi-cloud environments. MSK Replicator automatically scales the underlying resources, so you can replicate data on demand without monitoring or scaling capacity. It also replicates the necessary Kafka metadata, including topic configurations, Access Control Lists (ACLs), and consumer group offsets, and lets you retain your original topic names while automatically avoiding infinite replication loops. If an unexpected event affects your primary cluster, you can fail over to the replica cluster and resume processing.&lt;/p&gt; \n&lt;p&gt;You can get started with MSK Replicator from the Amazon MSK console or the AWS CLI. To learn more, visit the MSK Replicator &lt;a href=\"https://docs.aws.amazon.com/msk/latest/developerguide/msk-replicator.html\"&gt;&lt;u&gt;documentation&lt;/u&gt;&lt;/a&gt;, &lt;a href=\"https://aws.amazon.com/msk/features/msk-replicator/\"&gt;&lt;u&gt;product page&lt;/u&gt;&lt;/a&gt;, and &lt;a href=\"https://www.aws.eu/msk/pricing/\"&gt;pricing page&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-msk-replicator-additional-aws-region-european-sovereign-cloud",
+      "publishedAt": "2026-12-16T16:00:00.000Z",
+      "updatedAt": "2026-12-16T16:00:00.000Z",
+      "categories": [
+        "Analytics",
+        "Amazon Msk"
+      ],
+      "services": [
+        "MSK"
+      ],
+      "tags": [
+        "analytics",
+        "amazon msk",
+        "msk"
       ],
       "isNew": true
     },
@@ -292,6 +933,34 @@
         "amazon cloudwatch logs",
         "management and governance",
         "cloudwatch"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "3f7eeaf8399f5b75",
+      "title": "Amazon EMR on EC2 is now available in Middle East (Saudi Arabia) and South America (Chile)",
+      "description": "Amazon EMR on EC2 is now available in the Middle East (Saudi Arabia) and South America (Chile) AWS Regions, enabling customers in these geographies to run big data processing workloads closer to their data sources and end users. Amazon EMR is a managed big data service that accelerates analytics workloads using performance-optimized runtimes for Apache Spark, Trino, Apache Flink, and Hive, helping organizations process petabyte-scale data with reduced costs and processing times. With this expansion, customers in Saudi Arabia and Chile can now leverage EMR's built-in auto-scaling, intelligent m",
+      "descriptionHtml": "&lt;p&gt;Amazon EMR on EC2 is now available in the Middle East (Saudi Arabia) and South America (Chile) AWS Regions, enabling customers in these geographies to run big data processing workloads closer to their data sources and end users. Amazon EMR is a managed big data service that accelerates analytics workloads using performance-optimized runtimes for Apache Spark, Trino, Apache Flink, and Hive, helping organizations process petabyte-scale data with reduced costs and processing times.&lt;/p&gt;\n&lt;p&gt;With this expansion, customers in Saudi Arabia and Chile can now leverage EMR's built-in auto-scaling, intelligent monitoring, and managed infrastructure capabilities while maintaining data residency in their local Regions. This is particularly beneficial for organizations that need to comply with data sovereignty requirements or minimize latency for real-time analytics applications.&lt;/p&gt;\n&lt;p&gt;To learn more, visit the &lt;a href=\"https://aws.amazon.com/emr/\"&gt;Amazon EMR product page&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/emr-ec2-saudi-arabia-chile/",
+      "publishedAt": "2026-12-16T08:00:00.000Z",
+      "updatedAt": "2026-12-16T08:00:00.000Z",
+      "categories": [
+        "Amazon Emr",
+        "Compute",
+        "Analytics",
+        "Global Infrastructure"
+      ],
+      "services": [
+        "EC2",
+        "EMR"
+      ],
+      "tags": [
+        "amazon emr",
+        "compute",
+        "analytics",
+        "global infrastructure",
+        "ec2",
+        "emr"
       ],
       "isNew": true
     },
@@ -1218,7 +1887,7 @@
         "amazon s3",
         "s3"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "4067968b891924be",
@@ -1237,7 +1906,7 @@
         "networking and content delivery",
         "amazon elastic load balancing"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "6677bb09b543052b",
@@ -1259,7 +1928,7 @@
         "security identity and compliance",
         "vpc"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "6bd71504f51cfe55",
@@ -1283,7 +1952,7 @@
         "management tools",
         "iam"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "51ea8ac2b55d746a",
@@ -1307,7 +1976,7 @@
         "s3",
         "opensearch"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "226565840410b3d3",
@@ -1326,7 +1995,7 @@
         "business productivity",
         "artificial intelligence"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "047a37e763390353",
@@ -1345,7 +2014,7 @@
         "business productivity",
         "artificial intelligence"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "4249f23bd2e5d5a7",
@@ -1364,7 +2033,7 @@
         "business productivity",
         "artificial intelligence"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "b38a8fad6aedf507",
@@ -1390,7 +2059,7 @@
         "rds",
         "aurora"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "d9a839d27581fd3e",
@@ -1412,7 +2081,7 @@
         "amazon neptune",
         "neptune"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "5ae3406c766d8f15",
@@ -1425,7 +2094,7 @@
       "categories": [],
       "services": [],
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "6c1df66d6e8c0b95",
@@ -10231,632 +10900,6 @@
         "containers",
         "amazon ecr",
         "ecr"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "db431f0fd256361f",
-      "title": "Customize AWS Elemental Inference with custom models, prompts, and decisions",
-      "description": "AWS Elemental Inference now lets you customize how it analyzes your live video in two ways. You can create functions that ask custom questions of the video using multi-modal foundational models in Amazon Bedrock, or add contextual metadata decisions using labels and questions you define. Both run on the same pipeline as built-in features such as vertical video creation and smart subtitles, and return results through the GetMetadata API, with no separate pipeline to build. Use contextual metadata decisions when the answer you need fits labels and yes/no questions. You define yes/no questions, s",
-      "descriptionHtml": "&lt;p&gt;AWS Elemental Inference now lets you customize how it analyzes your live video in two ways. You can create functions that ask custom questions of the video using multi-modal foundational models in Amazon Bedrock, or add contextual metadata decisions using labels and questions you define. Both run on the same pipeline as built-in features such as vertical video creation and smart subtitles, and return results through the GetMetadata API, with no separate pipeline to build.&lt;/p&gt; \n&lt;p&gt;Use contextual metadata decisions when the answer you need fits labels and yes/no questions. You define yes/no questions, such as whether a scene is a weather report, or \"pick-one\" categories, such as genre. For each scene, contextual metadata returns a decision and a confidence score for every label and question, alongside the standard Interactive Advertising Bureau (IAB), Global Alliance for Responsible Media (GARM), and mood fields, so your workflows can act when confidence meets a threshold you set. No model selection or prompt writing is required.&lt;/p&gt; \n&lt;p&gt;Use functions for open-ended answers, custom response formats, or analysis contextual metadata doesn't cover, such as sponsor logo exposure. A function specifies an Amazon Bedrock model and JSONata expressions that shape the request and response. You attach it to a feed and choose how frequently it runs.&lt;/p&gt; \n&lt;p&gt;Contextual-metadata decisions configuration is included in the contextual metadata price. Functions are available at no additional charge on feeds with at least one feature active; Amazon Bedrock usage is billed separately. Both are available in all AWS Regions where AWS Elemental Inference is available.&lt;/p&gt; \n&lt;p&gt;To learn more, see the &lt;a href=\"https://docs.aws.amazon.com/elemental-inference/latest/userguide/what-is.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;AWS Elemental Inference user guide&lt;/a&gt;.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/elemental-inference-functions-decisions/",
-      "publishedAt": "2026-11-17T20:00:00.000Z",
-      "updatedAt": "2026-11-17T20:00:00.000Z",
-      "categories": [
-        "Artificial Intelligence",
-        "Media Services"
-      ],
-      "services": [
-        "Elemental"
-      ],
-      "tags": [
-        "artificial intelligence",
-        "media services",
-        "elemental"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "6396777ff1247de3",
-      "title": "AWS Security Hub now infers resource criticality from installed software and usage",
-      "description": "Today, AWS Security Hub adds installed software and resource usage as signals for resource criticality, which indicates how important a resource is to your business. Security Hub uses criticality to rank exposure findings, so that central security teams can prioritize the exposures that affect their most important resources. Security Hub already infers criticality from resource tags and names, but inconsistently tagged resources often have an Unknown criticality, which makes their exposures harder to prioritize. With installed software and resource usage as additional signals, more of your res",
-      "descriptionHtml": "&lt;p&gt;Today, AWS Security Hub adds installed software and resource usage as signals for resource criticality, which indicates how important a resource is to your business. Security Hub uses criticality to rank exposure findings, so that central security teams can prioritize the exposures that affect their most important resources.&lt;/p&gt; \n&lt;p&gt;Security Hub already infers criticality from resource tags and names, but inconsistently tagged resources often have an Unknown criticality, which makes their exposures harder to prioritize. With installed software and resource usage as additional signals, more of your resources receive a meaningful criticality with no tagging or configuration required. For example, an EC2 instance that runs a database engine and serves steady traffic receives a higher criticality than an instance that runs only monitoring agents and sits idle.&lt;/p&gt; \n&lt;p&gt;These signals are included with the Security Hub Essentials plan at no additional cost and require no new enablement. To learn more, see Resources in Security Hub in the AWS Security Hub &lt;a href=\"https://docs.aws.amazon.com/securityhub/latest/userguide/resources-adv.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;User Guide&lt;/a&gt; and the AWS Security Hub &lt;a href=\"https://aws.amazon.com/security-hub/\"&gt;product page&lt;/a&gt;. For a list of AWS Regions where Security Hub is available, see the &lt;a href=\"https://aws.amazon.com/about-aws/global-infrastructure/regional-product-services/\"&gt;AWS Region table&lt;/a&gt;.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/security-hub-resource-criticality/",
-      "publishedAt": "2026-11-17T20:00:00.000Z",
-      "updatedAt": "2026-11-17T20:00:00.000Z",
-      "categories": [
-        "AWS Security Hub",
-        "Security Identity And Compliance"
-      ],
-      "services": [
-        "Security Hub"
-      ],
-      "tags": [
-        "aws security hub",
-        "security identity and compliance",
-        "security hub"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "4aa28792dc629a50",
-      "title": "Amazon Bedrock AgentCore Memory now supports short-term memory retention of up to 10 years",
-      "description": "Amazon Bedrock AgentCore Memory now lets you keep short-term memory events for up to 10 years, up from one year. Developers can now use short-term memory as a long-lived record of agent conversations and interactions. This helps when that history needs to stay available for a long time, such as for compliance and audit, for users who come back after months away, or for agents that need to look back at past sessions. You set retention on the memory resource, and it's applied to each event when the event is created, so existing events keep their original retention. Standard short-term memory sto",
-      "descriptionHtml": "&lt;p&gt;Amazon Bedrock AgentCore Memory now lets you keep short-term memory events for up to 10 years, up from one year. Developers can now use short-term memory as a long-lived record of agent conversations and interactions. This helps when that history needs to stay available for a long time, such as for compliance and audit, for users who come back after months away, or for agents that need to look back at past sessions.&lt;/p&gt; \n&lt;p&gt;You set retention on the memory resource, and it's applied to each event when the event is created, so existing events keep their original retention. Standard short-term memory storage charges apply for as long as you keep the data.&lt;/p&gt; \n&lt;p&gt;This feature is available in all AWS Regions where AgentCore Memory is available. To get started, see the &lt;a href=\"https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/memory.html\"&gt;AgentCore Memory documentation&lt;/a&gt;.&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-bedrock-agentcore-memory-10-year-retention",
-      "publishedAt": "2026-11-17T19:22:00.000Z",
-      "updatedAt": "2026-11-17T19:22:00.000Z",
-      "categories": [],
-      "services": [
-        "Bedrock"
-      ],
-      "tags": [
-        "bedrock"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "84bdce85c5225e9a",
-      "title": "Amazon API Gateway REST APIs now support JWT authorizers",
-      "description": "Amazon API Gateway now offers a native JWT authorizer for REST APIs, a new authorizer type that validates JSON Web Tokens directly in the gateway. Until now, validating tokens from an OpenID Connect or OAuth 2.0 identity provider other than Amazon Cognito required a Lambda authorizer. You now configure token validation instead of writing and operating code for it. You can define one or more issuers, the audiences accepted for each, the signing algorithms you permit, and any additional claims a token may present. API Gateway verifies each token's signature, issuer, audience, expiry, and claims ",
-      "descriptionHtml": "&lt;p&gt;Amazon API Gateway now offers a native JWT authorizer for REST APIs, a new authorizer type that validates JSON Web Tokens directly in the gateway. Until now, validating tokens from an OpenID Connect or OAuth 2.0 identity provider other than Amazon Cognito required a Lambda authorizer. You now configure token validation instead of writing and operating code for it.&lt;/p&gt; \n&lt;p&gt;You can define one or more issuers, the audiences accepted for each, the signing algorithms you permit, and any additional claims a token may present. API Gateway verifies each token's signature, issuer, audience, expiry, and claims on every request. You can attach one authorizer to many methods and require different scopes on each. This fits machine-to-machine APIs, mobile and web backends, and multi-tenant APIs that accept tokens from several identity providers.&lt;/p&gt; \n&lt;p&gt;The JWT authorizer works on Regional, edge-optimized, and private REST APIs, and is available in all commercial AWS Regions and the AWS GovCloud (US) Regions. To get started, see &lt;a href=\"https://docs.aws.amazon.com/apigateway/latest/developerguide/rest-api-jwt-authorizer.html\"&gt;Amazon API Gateway documentation&lt;/a&gt; and &lt;a href=\"https://aws.amazon.com/blogs/compute/securing-rest-apis-with-jwt-authorizers-in-amazon-api-gateway/\"&gt;AWS blog post&lt;/a&gt;.&amp;nbsp;&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-api-gateway-rest-authorizers-jwt/",
-      "publishedAt": "2026-11-17T19:22:00.000Z",
-      "updatedAt": "2026-11-17T19:22:00.000Z",
-      "categories": [
-        "Amazon Api Gateway",
-        "Networking And Content Delivery"
-      ],
-      "services": [
-        "API Gateway"
-      ],
-      "tags": [
-        "amazon api gateway",
-        "networking and content delivery",
-        "api gateway"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "977e9552566d4ac7",
-      "title": "Amazon Bedrock AgentCore Memory now provides full session summaries",
-      "description": "Amazon Bedrock AgentCore Memory now keeps a full session summary for every session. It's a single record that gives a snapshot of what happened in the conversation. Summary chunks cover the conversation in more detail, while the full session summary captures the overall picture of where the session stands. AgentCore Memory updates it as new events arrive, so it always reflects the session so far. This works well for developers who want a quick recap rather than a play-by-play. Full session summaries come with the summary strategy and need no extra setup. Every memory that has a summary strateg",
-      "descriptionHtml": "&lt;p&gt;Amazon Bedrock AgentCore Memory now keeps a full session summary for every session. It's a single record that gives a snapshot of what happened in the conversation. Summary chunks cover the conversation in more detail, while the full session summary captures the overall picture of where the session stands. AgentCore Memory updates it as new events arrive, so it always reflects the session so far. This works well for developers who want a quick recap rather than a play-by-play.&lt;/p&gt; \n&lt;p&gt;Full session summaries come with the summary strategy and need no extra setup. Every memory that has a summary strategy gets them automatically, including existing sessions. Each summary is stored as a long-term memory record next to the session's summary chunks. You retrieve it with the Memory operations you already use, and you can filter by record type to return only full session summaries.&lt;/p&gt; \n&lt;p&gt;This feature is available in all AWS Regions where AgentCore Memory is available. To get started, see the &lt;a href=\"https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/summary-strategy.html#summary-strategy-full-session-summary\"&gt;Summary strategy documentation&lt;/a&gt;.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-bedrock-agentcore-memory-full-session-summaries",
-      "publishedAt": "2026-11-17T19:17:00.000Z",
-      "updatedAt": "2026-11-17T19:17:00.000Z",
-      "categories": [],
-      "services": [
-        "Bedrock"
-      ],
-      "tags": [
-        "bedrock"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "faac87706e4e518b",
-      "title": "Amazon SageMaker now supports AI data preparation capabilities to build high-quality datasets for model development",
-      "description": "Building high-quality training datasets has traditionally required weeks of manual labeling and data cleaning. Amazon SageMaker now offers AI data preparation capabilities that help data scientists and ML engineers build high-quality training and evaluation datasets for both text-based model customization and traditional ML. Teams can generate synthetic examples grounded in their own documents, auto-label records at scale with confidence scores, incorporate expert feedback through human review, evaluate data quality, and transform data for their chosen training or evaluation technique. Synthet",
-      "descriptionHtml": "&lt;p&gt;Building high-quality training datasets has traditionally required weeks of manual labeling and data cleaning. Amazon SageMaker now offers AI data preparation capabilities that help data scientists and ML engineers build high-quality training and evaluation datasets for both text-based model customization and traditional ML.&lt;/p&gt; \n&lt;p&gt;Teams can generate synthetic examples grounded in their own documents, auto-label records at scale with confidence scores, incorporate expert feedback through human review, evaluate data quality, and transform data for their chosen training or evaluation technique. Synthetic data generation creates training, evaluation, and test data from a specification grounded in your documents. Auto-labeling labels data at scale with built-in task types including classification, named entity recognition, extractive question answering, ordinal rating, and summarization, plus custom tasks. Rows below your confidence threshold go to a human review queue in the Label Studio Community Edition in SageMaker AI Studio. Data quality evaluation finds duplicates and surfaces issues such as tone and insufficient diversity with both quality metrics and rules. Data transformation cleans and reshapes data for your training or evaluation technique, using operators such as dedupe, filter, and format conversion.&lt;/p&gt; \n&lt;p&gt;Teams can start with just a few examples, production traces, or existing data in &lt;a href=\"https://aws.amazon.com/s3/\"&gt;Amazon S3&lt;/a&gt;, &lt;a href=\"https://aws.amazon.com/athena/\"&gt;Amazon Athena&lt;/a&gt;, or &lt;a href=\"https://aws.amazon.com/glue/\"&gt;AWS Glue Data Catalog&lt;/a&gt;. Developers access these capabilities directly through the SageMaker Python SDK API or in natural language through the latest version of the &lt;a href=\"https://github.com/aws/agent-toolkit-for-aws/tree/main/skills/core-skills/aws-ai-ml\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;AWS AI-ML skill in the Agent Toolkit for AWS&lt;/a&gt;. Your source data, generated datasets, and labels stay in your own Amazon S3 buckets, controlled by an IAM role you manage.&lt;/p&gt; \n&lt;p&gt;These capabilities are available in the US East (N. Virginia) (us-east-1) and US West (Oregon) (us-west-2) regions.&lt;/p&gt; \n&lt;p&gt;To learn more, see the &lt;a href=\"https://docs.aws.amazon.com/sagemaker/latest/dg/ai-data-prep.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;AI data preparation documentation&lt;/a&gt;.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/sagemaker-ai-data-prep-capabilities/",
-      "publishedAt": "2026-11-17T19:00:00.000Z",
-      "updatedAt": "2026-11-17T19:00:00.000Z",
-      "categories": [
-        "Amazon Sagemaker",
-        "Artificial Intelligence"
-      ],
-      "services": [
-        "SageMaker"
-      ],
-      "tags": [
-        "amazon sagemaker",
-        "artificial intelligence",
-        "sagemaker"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "8702eec011ed80aa",
-      "title": "AWS Lambda now supports scale to and from zero for Lambda Managed Instances",
-      "description": "AWS Lambda now supports scale to and from zero for Event Functions running on Lambda Managed Instances (LMI). Lambda automatically scales execution environments for your function to zero during idle periods and scales them back up when requests arrive, without requiring you to provision minimum capacity. This makes LMI cost-effective for intermittent workloads such as asynchronous processing, development, and test environments. Lambda Managed Instances lets you run Lambda functions on your Amazon EC2 instances while maintaining the operational simplicity of Lambda. With Lambda Managed Instance",
-      "descriptionHtml": "&lt;p&gt;AWS Lambda now supports scale to and from zero for Event Functions running on&amp;nbsp;&lt;a href=\"https://docs.aws.amazon.com/lambda/latest/dg/lambda-managed-instances.html\"&gt;Lambda Managed Instances&lt;/a&gt; (LMI). Lambda automatically scales execution environments for your function to zero&amp;nbsp;during idle periods and scales them back up when requests arrive, without requiring you to provision minimum capacity. This makes LMI cost-effective for intermittent workloads such as asynchronous processing, development, and test environments.&lt;/p&gt; \n&lt;p&gt;Lambda Managed Instances lets you run Lambda functions on your Amazon EC2 instances while maintaining the operational simplicity of Lambda. With Lambda Managed Instances, you can access specialized compute configurations and drive cost efficiency through EC2 pricing advantages, without managing infrastructure.&amp;nbsp;Previously, customers needed to keep a minimum number of execution environments running even when there was no traffic. With this launch, Lambda scales execution environments for your function to zero after a period with no activity, and provisions them again when requests arrive. This improves cost efficiency for workloads with periods of no traffic.&lt;/p&gt; \n&lt;p&gt;This feature is available today in all &lt;a href=\"https://builder.aws.com/build/capabilities\"&gt;AWS commercial Regions&lt;/a&gt; where Lambda Managed Instances is available. To get started, set&amp;nbsp;MinExecutionEnvironments to zero for your function using the Lambda console, AWS CLI, AWS SDKs, AWS CloudFormation, AWS SAM, or AWS CDK. To learn more, visit the &lt;a href=\"https://docs.aws.amazon.com/lambda/latest/dg/lambda-managed-instances-scaling.html\"&gt;AWS Lambda Developer Guide&lt;/a&gt;&amp;nbsp;and &lt;a href=\"https://aws.amazon.com/lambda/pricing/\"&gt;AWS Lambda pricing&lt;/a&gt;.&lt;br&gt; &lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-lambda-managed-instances-scale-to-zero/",
-      "publishedAt": "2026-11-17T19:00:00.000Z",
-      "updatedAt": "2026-11-17T19:00:00.000Z",
-      "categories": [],
-      "services": [
-        "Lambda"
-      ],
-      "tags": [
-        "lambda"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "6545a0b0b0b65966",
-      "title": "Amazon Cognito now supports authentication level and method token claims",
-      "description": "Amazon Cognito now supports authentication context class reference (ACR) and authentication methods reference (AMR), by adding ACR and AMR claims to access, ID, and refresh tokens. Your application can use the authentication level (ACR) to make authorization decisions, such as requiring additional factors for sensitive operations. It can also use completed methods (AMR), such as time-based one-time password (TOTP), for auditing and compliance. Amazon Cognito defines four authentication levels based on the factors a user completes, from password-only (level 1) to a password with a TOTP (level 4",
-      "descriptionHtml": "&lt;p&gt;Amazon Cognito now supports authentication context class reference (ACR) and authentication methods reference (AMR), by adding ACR and AMR claims to access, ID, and refresh tokens. Your application can use the authentication level (ACR) to make authorization decisions, such as requiring additional factors for sensitive operations. It can also use completed methods (AMR), such as time-based one-time password (TOTP), for auditing and compliance.&lt;/p&gt; \n&lt;p&gt;Amazon Cognito defines four authentication levels based on the factors a user completes, from password-only (level 1) to a password with a TOTP (level 4). Each token reflects the level achieved during sign-in, so your application can make authorization decisions based on how a user authenticated. If your application requires a stronger level, you can request a target level in your application's sign-in flow or through managed login, and Amazon Cognito issues new tokens once the user completes the required factors. You can also customize ACR level URIs for your user pool. For federated users from an OpenID Connect (OIDC) provider, Amazon Cognito maps the provider's ACR and AMR values to your levels.&lt;/p&gt; \n&lt;p&gt;ACR and AMR token claims are available in all AWS Regions where Amazon Cognito is offered. Every user pool includes ACR and AMR token claims, regardless of feature plan. Requesting a target authentication level and configuring custom ACR level URIs are available with the Essentials or Plus feature plan. To get started, configure ACR and AMR using the AWS Management Console, AWS CLI, or AWS SDKs. See &lt;a href=\"https://docs.aws.amazon.com/cognito/latest/developerguide/cognito-user-pools-step-up-authentication.html\"&gt;developer guide&lt;/a&gt; for details.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-cognito-acr-amr-token/",
-      "publishedAt": "2026-11-17T19:00:00.000Z",
-      "updatedAt": "2026-11-17T19:00:00.000Z",
-      "categories": [
-        "Amazon Cognito",
-        "Security Identity And Compliance"
-      ],
-      "services": [
-        "Cognito"
-      ],
-      "tags": [
-        "amazon cognito",
-        "security identity and compliance",
-        "cognito"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "79f93c1c33945320",
-      "title": "Amazon DynamoDB caching is now available with Amazon ElastiCache Serverless for Valkey",
-      "description": "Today, AWS announces the general availability of DynamoDB caching with Amazon ElastiCache Serverless for Valkey, a serverless alternative to Amazon DynamoDB Accelerator (DAX) that delivers sub-millisecond read latency for frequently accessed DynamoDB data. Previously, if you needed faster reads than the single-digit millisecond latency of DynamoDB, you had to provision and scale DAX nodes or run your own cache and keep it in sync with DynamoDB. Now you can access DynamoDB table data from a write-through cache that updates as data changes and scales automatically to meet changing workload deman",
-      "descriptionHtml": "&lt;p&gt;Today, AWS announces the general availability of DynamoDB caching with Amazon ElastiCache Serverless for Valkey, a serverless alternative to Amazon DynamoDB Accelerator (DAX) that delivers sub-millisecond read latency for frequently accessed DynamoDB data. Previously, if you needed faster reads than the single-digit millisecond latency of DynamoDB, you had to provision and scale DAX nodes or run your own cache and keep it in sync with DynamoDB. Now you can access DynamoDB table data from a write-through cache that updates as data changes and scales automatically to meet changing workload demands, with no clusters or nodes to manage.&lt;/p&gt; \n&lt;p&gt;DynamoDB caching requires no application logic changes and minimal configuration. You choose which DynamoDB tables and APIs to cache and how long to retain cached data. Your application's IAM credentials are used to access DynamoDB, so existing access control policies are automatically applied.&lt;/p&gt; \n&lt;p&gt;DynamoDB caching is available in all commercial and AWS GovCloud (US) Regions. DynamoDB caching is offered at no additional cost, so you pay only for the ElastiCache Serverless and DynamoDB resources your applications use. To get started, see the &lt;a href=\"https://docs.aws.amazon.com/AmazonElastiCache/latest/dg/ddb-caching.html\"&gt;ElastiCache Developer Guide&lt;/a&gt;.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/dynamodb-caching-elasticache/",
-      "publishedAt": "2026-11-17T18:54:00.000Z",
-      "updatedAt": "2026-11-17T18:54:00.000Z",
-      "categories": [
-        "Databases"
-      ],
-      "services": [
-        "DynamoDB",
-        "ElastiCache"
-      ],
-      "tags": [
-        "databases",
-        "dynamodb",
-        "elasticache"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "aad35e43581a7962",
-      "title": "Amazon OpenSearch Serverless now supports ingest pipelines",
-      "description": "Amazon OpenSearch Serverless now supports ingest pipelines, so you can clean, enrich, and vectorize documents inside your collection as they are indexed, without running separate preprocessing infrastructure. Teams building search, log analytics, and generative AI applications can replace data-prep code in Lambda functions or ETL jobs with transformations that apply consistently to every document, regardless of how it is ingested. You can use ingest pipelines to normalize and clean data with processors such as copy, date, dot_expander, join, lowercase, uppercase, remove, rename, set, and trim.",
-      "descriptionHtml": "&lt;p&gt;Amazon OpenSearch Serverless now supports ingest pipelines, so you can clean, enrich, and vectorize documents inside your collection as they are indexed, without running separate preprocessing infrastructure. Teams building search, log analytics, and generative AI applications can replace data-prep code in Lambda functions or ETL jobs with transformations that apply consistently to every document, regardless of how it is ingested.&lt;/p&gt; \n&lt;p&gt;You can use ingest pipelines to normalize and clean data with processors such as copy, date, dot_expander, join, lowercase, uppercase, remove, rename, set, and trim. For semantic and AI search, you can chunk long text with text_chunking and generate embeddings at ingest time with text_embedding, text_image_embedding, and sparse_encoding. The ml_inference processor calls any model you have connected and lets you map its input and output fields yourself. You create and manage pipelines with the familiar OpenSearch _ingest/pipeline APIs. You can test a pipeline against sample documents with the _simulate API before sending it live traffic, then apply it as an index's default pipeline or on individual indexing and bulk requests.&lt;/p&gt; \n&lt;p&gt;Pipeline processing uses your collection's indexing OpenSearch Compute Units (OCUs) and is billed the same way as other indexing activity. If you use a remote model with an ML processor, the model provider bills inference separately. Ingest pipelines are available in all AWS Regions where Amazon OpenSearch Serverless is &lt;a href=\"https://docs.aws.amazon.com/general/latest/gr/opensearch-service.html\"&gt;available&lt;/a&gt;.&lt;/p&gt; \n&lt;p&gt;To get started, see &lt;a href=\"https://docs.aws.amazon.com/opensearch-service/latest/developerguide/serverless-ingest-pipelines.html\"&gt;Ingest pipelines in Amazon OpenSearch Serverless&lt;/a&gt; in the Amazon OpenSearch Service Developer Guide. To learn more about OpenSearch Serverless, visit the &lt;a href=\"https://aws.amazon.com/opensearch-service/features/serverless/\"&gt;Amazon OpenSearch Serverless product page&lt;/a&gt;.&lt;/p&gt; \n&lt;p&gt;&amp;nbsp;&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/opensearch-serverless-support-ingest-pipelines",
-      "publishedAt": "2026-11-17T18:43:00.000Z",
-      "updatedAt": "2026-11-17T18:43:00.000Z",
-      "categories": [
-        "Amazon Opensearch Service",
-        "Analytics"
-      ],
-      "services": [
-        "OpenSearch"
-      ],
-      "tags": [
-        "amazon opensearch service",
-        "analytics",
-        "opensearch"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "b4b1702a3bde7e08",
-      "title": "Amazon OpenSearch UI is now available in the Africa (Cape Town) Region",
-      "description": "Amazon OpenSearch UI has expanded to the AWS Africa (Cape Town) Region, bringing availability to 25 AWS Regions. OpenSearch UI provides a single endpoint to query, visualize, and analyze data across Amazon OpenSearch Service domains running OpenSearch version 1.3 or later and OpenSearch Serverless collections, including Classic and NextGen. One OpenSearch UI application can connect to multiple domains and collections. Workspaces organize dashboards, saved queries, and other content, with purpose-built experiences for observability, security analytics, and search. The Discover interface support",
-      "descriptionHtml": "&lt;p&gt;Amazon OpenSearch UI has expanded to the AWS Africa (Cape Town) Region, bringing availability to 25 AWS Regions. OpenSearch UI provides a single endpoint to query, visualize, and analyze data across Amazon OpenSearch Service domains running OpenSearch version 1.3 or later and OpenSearch Serverless collections, including Classic and NextGen.&lt;br&gt; &lt;br&gt; One OpenSearch UI application can connect to multiple domains and collections. Workspaces organize dashboards, saved queries, and other content, with purpose-built experiences for observability, security analytics, and search. The Discover interface supports multiple data sources and query languages, including Piped Processing Language (PPL) and SQL. It also includes a data selector, query autocomplete, and an updated design. OpenSearch UI runs separately from your domains and collections, giving you access to the latest UI capabilities without requiring cluster upgrades.&lt;br&gt; &lt;br&gt; To get started, create an OpenSearch UI application using the Amazon OpenSearch Service console, AWS CLI, or AWS SDKs. OpenSearch UI is available at no additional charge. You pay only for the domains and collections it connects to. For the complete list of supported Regions, see &lt;a href=\"https://docs.aws.amazon.com/opensearch-service/latest/developerguide/opensearch-ui-endpoints-quotas.html\"&gt;OpenSearch UI endpoints and quotas&lt;/a&gt;. To learn more, see &lt;a href=\"https://docs.aws.amazon.com/opensearch-service/latest/developerguide/application.html\"&gt;Using OpenSearch UI in Amazon OpenSearch Service&lt;/a&gt;&amp;nbsp;in the Amazon OpenSearch Service Developer Guide.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/opensearch-ui-available-africa-cape-town-region",
-      "publishedAt": "2026-11-17T18:34:00.000Z",
-      "updatedAt": "2026-11-17T18:34:00.000Z",
-      "categories": [
-        "Amazon Opensearch Service",
-        "Analytics"
-      ],
-      "services": [
-        "OpenSearch"
-      ],
-      "tags": [
-        "amazon opensearch service",
-        "analytics",
-        "opensearch"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "bfec056d5bf152b7",
-      "title": "Amazon OpenSearch Ingestion Service now supports next-generation time series collections",
-      "description": "Amazon OpenSearch Ingestion service now supports time series collections in the next generation of Amazon OpenSearch Serverless as a pipeline destination. You can stream logs, metrics, traces and event data into time series collections with fully managed pipelines. You don't have to run your own collectors or write custom ingestion code. OpenSearch Ingestion delivers data from the sources you already use, including OpenTelemetry, Amazon S3, Amazon Kinesis Data Streams, Amazon MSK, Amazon DynamoDB, and HTTP endpoints. Before indexing, pipelines can filter, enrich, transform, and route data with",
-      "descriptionHtml": "&lt;p&gt;Amazon OpenSearch Ingestion service now supports time series collections in the next generation of Amazon OpenSearch Serverless as a pipeline destination. You can stream logs, metrics, traces and event data into time series collections with fully managed pipelines. You don't have to run your own collectors or write custom ingestion code.&lt;/p&gt; \n&lt;p&gt;OpenSearch Ingestion delivers data from the sources you already use, including OpenTelemetry, Amazon S3, Amazon Kinesis Data Streams, Amazon MSK, Amazon DynamoDB, and HTTP endpoints. Before indexing, pipelines can filter, enrich, transform, and route data with built-in processors. For example, you can parse and normalize log fields, mask sensitive data, or split a stream into separate indexes. Pipelines scale automatically with your workload. Time series collections add a lower-cost warm storage tier and built-in alerting and anomaly detection. Together they give you an observability pipeline from collection to analysis with no clusters to manage.&lt;/p&gt; \n&lt;p&gt;To get started, create a pipeline in the Amazon OpenSearch Service console, through the AWS CLI, or with AWS CloudFormation, and choose a time series collection as the sink. OpenSearch Ingestion is billed in Ingestion OpenSearch Compute Units (OCUs), separately from your collection. For details, see &lt;a href=\"https://aws.amazon.com/opensearch-service/pricing/\"&gt;Amazon OpenSearch Service pricing&lt;/a&gt;.&lt;/p&gt; \n&lt;p&gt;This capability is available in all AWS Regions where both Amazon OpenSearch Ingestion and the next generation of Amazon OpenSearch Serverless are &lt;a href=\"https://docs.aws.amazon.com/general/latest/gr/opensearch-service.html\"&gt;available&lt;/a&gt;. To get started, create a pipeline in the Amazon OpenSearch Service console, through the AWS CLI, or with AWS CloudFormation, and choose a next-generation time series collection as the sink. To learn more, see &lt;a href=\"https://docs.aws.amazon.com/opensearch-service/latest/developerguide/ingestion.html\"&gt;Overview of Amazon OpenSearch Ingestion&lt;/a&gt; in the Amazon OpenSearch Service Developer Guide.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-opensearch-ingestion-service-nextgen-time-series-collections",
-      "publishedAt": "2026-11-17T18:20:00.000Z",
-      "updatedAt": "2026-11-17T18:20:00.000Z",
-      "categories": [
-        "Amazon Opensearch Service",
-        "Analytics"
-      ],
-      "services": [
-        "OpenSearch"
-      ],
-      "tags": [
-        "amazon opensearch service",
-        "analytics",
-        "opensearch"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "6290a1c67ddfe913",
-      "title": "Amazon Bedrock AgentCore now offers free monthly web search queries",
-      "description": "Amazon Bedrock AgentCore now offers 5,000 free web search queries per month through the Web Search Tool in AgentCore gateway and the Web Search API. AgentCore helps developers build, deploy, and operate highly effective agents securely at scale. Developers can now build and test agents with web search capabilities at no cost for their first 5,000 queries each month. The free allowance applies automatically, with no setup required. It is shared across supported AWS Regions and by all accounts in an organization, and resets each month. Additional queries are billed at standard rates without inte",
-      "descriptionHtml": "&lt;p&gt;Amazon Bedrock AgentCore now offers 5,000 free web search queries per month through the Web Search Tool in AgentCore gateway and the Web Search API. AgentCore helps developers build, deploy, and operate highly effective agents securely at scale. Developers can now build and test agents with web search capabilities at no cost for their first 5,000 queries each month.&lt;/p&gt; \n&lt;p&gt;The free allowance applies automatically, with no setup required. It is shared across supported AWS Regions and by all accounts in an organization, and resets each month. Additional queries are billed at standard rates without interrupting your agents.&lt;/p&gt; \n&lt;p&gt;Free web search queries are available in all AWS Regions that support the Web Search Tool and Web Search API: US East (N. Virginia), US East (Ohio), US West (Oregon), Europe (Ireland), Asia Pacific (Sydney), and Asia Pacific (Tokyo).&lt;/p&gt; \n&lt;p&gt;To learn more, see &lt;a href=\"https://aws.amazon.com/bedrock/agentcore/pricing/\"&gt;AgentCore pricing&lt;/a&gt;,&amp;nbsp;&lt;a href=\"https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/web-search-api.html\"&gt;Web Search Tool in the AgentCore Developer Guide&lt;/a&gt;, and the &lt;a href=\"https://aws.amazon.com/bedrock/agentcore/\"&gt;AgentCore product page&lt;/a&gt;.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/bedrock-agentcore-free-web-search-queries/",
-      "publishedAt": "2026-11-17T18:00:00.000Z",
-      "updatedAt": "2026-11-17T18:00:00.000Z",
-      "categories": [
-        "Artificial Intelligence",
-        "Amazon Bedrock"
-      ],
-      "services": [
-        "Bedrock"
-      ],
-      "tags": [
-        "artificial intelligence",
-        "amazon bedrock",
-        "bedrock"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "11d9bf49bbb10282",
-      "title": "AWS Config announces managed conformance packs",
-      "description": "AWS Config now offers managed conformance packs. AWS builds and maintains these packs for specific compliance and governance frameworks. When you deploy one, you choose a framework, and AWS Config evaluates your resources against it. AWS keeps the pack up to date as things change. When new AWS Config managed rules map to the framework's controls, or when the framework itself is revised, AWS updates your deployed pack automatically. Because AWS maintains a consistent pack definition in every supported Region, you can deploy the same framework across Regions without building or maintaining Regio",
-      "descriptionHtml": "&lt;p&gt;AWS Config now offers managed conformance packs. AWS builds and maintains these packs for specific compliance and governance frameworks. When you deploy one, you choose a framework, and AWS Config evaluates your resources against it. AWS keeps the pack up to date as things change. When new AWS Config managed rules map to the framework's controls, or when the framework itself is revised, AWS updates your deployed pack automatically. Because AWS maintains a consistent pack definition in every supported Region, you can deploy the same framework across Regions without building or maintaining Region-specific rule sets. With managed conformance packs you no longer have to track framework changes or update rules yourself.&lt;/p&gt; \n&lt;p&gt;Previously, to evaluate resources against a framework such as PCI DSS or SOC 2, you started from a sample conformance pack template, customized it for your environment, and then updated it yourself whenever new rules became available or the framework changed. Managed conformance packs remove that work, so your coverage stays current without manual template changes. Each pack includes the managed rules available in the Region where you deploy it and adds new rules as they become available there, so you don't need a separate template for each Region. You can set rule parameters to fit your environment. Compliance results and compliance scores appear in the AWS Config console alongside your other rules and conformance packs.&lt;/p&gt; \n&lt;p&gt;Managed conformance packs cover frameworks including PCI DSS v4, SOC 2, NIST SP 800-53 Rev. 5, ISO/IEC 27001:2022, and CIS Controls, along with AI governance frameworks such as the EU AI Act and NIST AI RMF 1.0.&amp;nbsp;For the full list, see the &lt;a href=\"https://docs.aws.amazon.com/config/latest/developerguide/conformance-packs.html\"&gt;AWS Config documentation page&lt;/a&gt;.&lt;/p&gt; \n&lt;p&gt;Managed conformance packs are available in all AWS commercial Regions except Middle East (UAE) and Middle East (Bahrain). For the full list of supported Regions, see &lt;a href=\"https://aws.amazon.com/about-aws/global-infrastructure/regional-product-services/\"&gt;AWS Capabilities by Region&lt;/a&gt;. Evaluations are billed at standard conformance pack evaluation rates. To get started, open the AWS Config console and choose Conformance packs. To learn more, see the &lt;a href=\"https://docs.aws.amazon.com/config/latest/developerguide/WhatIsConfig.html\"&gt;AWS Config Developer Guide&lt;/a&gt; and the &lt;a href=\"https://aws.amazon.com/config/pricing/\"&gt;AWS Config pricing page&lt;/a&gt;.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-config-managed-conformance-packs",
-      "publishedAt": "2026-11-17T17:49:00.000Z",
-      "updatedAt": "2026-11-17T17:49:00.000Z",
-      "categories": [
-        "AWS Config",
-        "Management And Governance"
-      ],
-      "services": [
-        "Config"
-      ],
-      "tags": [
-        "aws config",
-        "management and governance",
-        "config"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "665dac86e916bcd6",
-      "title": "Amazon Aurora DSQL now offers SQL statement statistics in Database Insights",
-      "description": "Amazon Aurora DSQL now records statistics for each SQL statement your cluster runs and publishes them as Amazon CloudWatch OpenTelemetry (OTel) metrics. You can view them in Amazon CloudWatch Database Insights. For each statement, you see how often it runs, how long it takes, the rows it scans, returns, or changes, and the DPUs it uses. Statement statistics measure every successful statement rather than sampling activity. Use them to find the statements that take the most time, run most often, or cost the most. In Database Insights, choose a statement under Top SQL to see its normalized SQL te",
-      "descriptionHtml": "&lt;p&gt;&lt;a href=\"https://aws.amazon.com/rds/aurora/dsql/\"&gt;Amazon Aurora DSQL&lt;/a&gt; now records statistics for each SQL statement your cluster runs and publishes them as Amazon CloudWatch OpenTelemetry (OTel) metrics. You can view them in Amazon CloudWatch Database Insights. For each statement, you see how often it runs, how long it takes, the rows it scans, returns, or changes, and the DPUs it uses.&lt;/p&gt; \n&lt;p&gt;Statement statistics measure every successful statement rather than sampling activity. Use them to find the statements that take the most time, run most often, or cost the most. In Database Insights, choose a statement under Top SQL to see its normalized SQL text and per-call charts. You can also query the metrics with PromQL in CloudWatch. Turn on statement statistics for each cluster in the Aurora DSQL console or the API when you create or update the cluster.&lt;/p&gt; \n&lt;p&gt;Statement statistics are available in all &lt;a href=\"https://aws.amazon.com/about-aws/global-infrastructure/regional-product-services/\"&gt;AWS Regions&lt;/a&gt; where Aurora DSQL is available. Standard CloudWatch metrics and Logs charges apply, with no additional Aurora DSQL charge. To learn more, see &lt;a href=\"https://docs.aws.amazon.com/aurora-dsql/latest/userguide/dsql-statement-statistics.html\"&gt;monitoring SQL statements with statement statistics&lt;/a&gt; in the Aurora DSQL User Guide and &lt;a href=\"https://aws.amazon.com/cloudwatch/pricing/\"&gt;CloudWatch pricing&lt;/a&gt;.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aurora-dsql-statement-statistics/",
-      "publishedAt": "2026-11-17T17:37:00.000Z",
-      "updatedAt": "2026-11-17T17:37:00.000Z",
-      "categories": [
-        "Databases"
-      ],
-      "services": [
-        "Aurora"
-      ],
-      "tags": [
-        "databases",
-        "aurora"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "abe6469ad2fb6844",
-      "title": "Amazon EVS launches support for r7i.metal instances, external principal storage, and an Agent Skill",
-      "description": "Today, we are announcing that Amazon Elastic VMware Service (Amazon EVS) now supports the r7i.metal-24xl and r7i.metal-48xl Amazon Elastic Compute Cloud (EC2) bare metal instance types for VMware Cloud Foundation (VCF) 9.x deployments. EC2 r7i instances are memory optimized, with custom 4th Generation Intel Xeon Scalable (Sapphire Rapids) processors, and designed to be used with external storage. With these instances possessing no local NVMe disks, Amazon EVS now supports VCF external principal storage with solutions such as Amazon FSx for NetApp ONTAP. With this launch, you can use the Amazon",
-      "descriptionHtml": "&lt;p&gt;Today, we are announcing that Amazon Elastic VMware Service (Amazon EVS) now supports the r7i.metal-24xl and r7i.metal-48xl Amazon Elastic&amp;nbsp;Compute Cloud (EC2) bare metal instance types for VMware Cloud Foundation (VCF) 9.x deployments. EC2 r7i instances are memory optimized, with custom 4th Generation Intel Xeon Scalable (Sapphire Rapids) processors, and designed to be used with external storage. With these instances possessing no local NVMe disks, Amazon EVS now supports VCF external principal storage with solutions such as Amazon FSx for NetApp ONTAP. With this launch, you can use the Amazon EVS Deployment Orchestrator (EDO) within the &lt;a href=\"https://github.com/aws/solutions-for-amazon-evs\"&gt;Solutions for EVS GitHub repository&lt;/a&gt; to fully automate the &lt;a href=\"https://aws.amazon.com/blogs/migration-and-modernization/one-stack-full-vcf-deploying-vmware-cloud-foundation-9-on-amazon-evs-with-the-evs-deployment-orchestrator/\"&gt;end-to-end deployment and configuration of your VCF 9.x environment&lt;/a&gt; on EVS.&lt;/p&gt; \n&lt;p&gt;With this release, you now have more options for running VMware-based Virtual Machines (VM) in your Amazon VPC - while keeping the same tools, skills, and operational processes, and full control of your architecture, configuration, and lifecycle of your environment.&amp;nbsp;&lt;/p&gt; \n&lt;p&gt;We are also launching a new Amazon EVS Agent Skill, which gives your AI Agents context to&amp;nbsp;help you plan, deploy, and operate your Amazon EVS environments - from answering questions and recommending designs to generating blueprints and driving deployments with EDO. To get started, point the AI agent of your choice to the EVS Agent Skill file in the latest &lt;a href=\"https://github.com/aws/solutions-for-amazon-evs/releases\"&gt;release of the EVS GitHub repository&lt;/a&gt;.&amp;nbsp;&amp;nbsp;&lt;/p&gt; \n&lt;p&gt;This release is available in all regions where Amazon EVS is offered. To learn more about Amazon EVS, visit the &lt;a href=\"https://aws.amazon.com/evs/\"&gt;product detail page&lt;/a&gt;&amp;nbsp;and the &lt;a href=\"https://docs.aws.amazon.com/evs/latest/userguide/what-is-evs.html\"&gt;user guide&lt;/a&gt;.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-evs-r7i-agent-skill-support/",
-      "publishedAt": "2026-11-17T17:27:00.000Z",
-      "updatedAt": "2026-11-17T17:27:00.000Z",
-      "categories": [
-        "Migration",
-        "Compute"
-      ],
-      "services": [],
-      "tags": [
-        "migration",
-        "compute"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "e737916dbd599b6f",
-      "title": "OpenAI GPT-6.2 Astra, and GPT-6.2 Sol are now generally available on Amazon Bedrock",
-      "description": "Today, AWS announces the general availability of OpenAI GPT-6.2 Astra and GPT-6.2 Sol on Amazon Bedrock. GPT-6.2 Astra brings frontier-level reasoning and judgment to your most ambitious work, including complex business problems, demanding research, and advanced coding and agentic workflows. Astra also includes an Ultrafast mode for latency-sensitive applications that need fast responses. GPT-6.2 Sol is designed for recurring coding, agentic, and professional workflows with clear outcomes, where speed and cost per task matter. Use GPT-6.2 Astra for challenging work that calls for expert judgme",
-      "descriptionHtml": "&lt;p&gt;Today, AWS announces the general availability of OpenAI GPT-6.2 Astra and GPT-6.2 Sol on Amazon Bedrock. GPT-6.2 Astra brings frontier-level reasoning and judgment to your most ambitious work, including complex business problems, demanding research, and advanced coding and agentic workflows. Astra also includes an Ultrafast mode for latency-sensitive applications that need fast responses. GPT-6.2 Sol is designed for recurring coding, agentic, and professional workflows with clear outcomes, where speed and cost per task matter.&lt;/p&gt; \n&lt;p&gt;Use GPT-6.2 Astra for challenging work that calls for expert judgment and a finished deliverable, such as reconciling competing inputs, investigating complex codebases, reasoning across text and images, and creating professional artifacts. Select ultrafast mode for Astra for interactive coding assistants, real-time agents, and customer-facing applications where latency shapes the customer experience. Use GPT-6.2 Sol for recurring, high-volume work with verifiable outcomes, such as implementing and debugging software, analyzing documents and data, and automating multistep workflows. Established AWS controls help you secure workloads, govern access, and audit model invocation activity.&amp;nbsp;&lt;/p&gt; \n&lt;p&gt;You can get started in the Amazon Bedrock console or programmatically through supported Amazon Bedrock APIs. For information about supported AWS Regions, endpoints, APIs, features, inference profiles and pricing, see the &lt;a href=\"https://docs.aws.amazon.com/bedrock/latest/userguide/model-cards-openai.html\"&gt;Amazon Bedrock documentation.&lt;/a&gt;&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/openai-gpt-6-2-astra-sol-amazon-bedrock/",
-      "publishedAt": "2026-11-17T17:17:00.000Z",
-      "updatedAt": "2026-11-17T17:17:00.000Z",
-      "categories": [
-        "Amazon Bedrock",
-        "Artificial Intelligence"
-      ],
-      "services": [
-        "Bedrock"
-      ],
-      "tags": [
-        "amazon bedrock",
-        "artificial intelligence",
-        "bedrock"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "1e0a72ba58adda5f",
-      "title": "Amazon WorkSpaces Advisor now helps you find issues before your users notice them (Public Preview)",
-      "description": "When a WorkSpace is slow or won't connect, the IT administrator trying to help has traditionally had to dig through Amazon CloudWatch metrics, logs, and configuration data across multiple tools to find out why. And in the meantime, the user on the other end can't get their work done. In April this year, we launched Amazon WorkSpaces Advisor, an AI-powered agent that helps IT administrators diagnose and fix WorkSpaces performance, connectivity and provisioning issues and get users back to work faster. With Advisor, administrators can investigate a WorkSpace from the console and, in minutes, see",
-      "descriptionHtml": "&lt;p&gt;When a WorkSpace is slow or won't connect, the IT administrator trying to help has traditionally had to dig through Amazon CloudWatch metrics, logs, and configuration data across multiple tools to find out why. And in the meantime, the user on the other end can't get their work done. In April this year, we launched Amazon WorkSpaces Advisor, an AI-powered agent that helps IT administrators diagnose and fix WorkSpaces performance, connectivity and provisioning issues and get users back to work faster. With Advisor, administrators can investigate a WorkSpace from the console and, in minutes, see the likely root cause and recommended actions they can take right away. Since then, we've continued to invest in Advisor so your team can spend less time chasing down issues one by one, and more time on the projects your business is counting on you to deliver.&lt;/p&gt; \n&lt;p&gt;Today, we're excited to announce the preview of proactive troubleshooting in WorkSpaces Advisor, which moves your team from reacting to individual tickets to staying ahead of issues across your whole environment. Advisor can identify issues across your WorkSpaces, explain the likely cause of each one and recommend a fix. You don't need to start an investigation, wait for a user to report a problem, or set alarm thresholds first. &amp;nbsp;&lt;/p&gt; \n&lt;p&gt;If the same problem affects many WorkSpaces, Advisor will show it as a single issue with the likely cause and a recommended fix. &amp;nbsp;Your team fixes the root cause once instead of chasing the same symptom one WorkSpace at a time. For example, Advisor can tell you when a group of WorkSpaces became unhealthy at the same time, when WorkSpaces are running low on CPU or memory, or when a certificate your users need to sign in is about to expire. That gives you time to act before a small issue turns into an outage or a queue of support tickets. You'll find these issues in the WorkSpaces console.&lt;/p&gt; \n&lt;p&gt;Proactive troubleshooting also extends Advisor to your users, which means fewer tickets reach your help desk and the ones that do come with better information. When a session is slow or won't connect, Advisor will tell users whether the problem is with their device, their network, or their WorkSpace. It then walks them through the fixes you've approved, such as restarting their WorkSpace. When an issue does need IT, the user gets a clear explanation to pass along, so your team starts from a diagnosis instead of \"my WorkSpace is slow.\" &amp;nbsp;You stay in control because you decide which fixes users can make on their own, and you can turn this off for any directory.&lt;/p&gt; \n&lt;p&gt;Proactive troubleshooting is available in preview at no additional charge in AWS commercial Regions where Amazon WorkSpaces Personal is available. Troubleshooting for users requires the WorkSpaces client for Windows version 5.37 or later with new experience. To get started, see the &lt;a href=\"https://docs.aws.amazon.com/workspaces/latest/adminguide/workspaces-advisor.html\"&gt;Amazon WorkSpaces Advisor Administration Guide.&lt;/a&gt;&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/workspaces-advisor-proactive-troubleshooting-preview",
-      "publishedAt": "2026-11-17T16:00:00.000Z",
-      "updatedAt": "2026-11-17T16:00:00.000Z",
-      "categories": [
-        "Desktop And App Streaming",
-        "Amazon Workspaces"
-      ],
-      "services": [
-        "WorkSpaces"
-      ],
-      "tags": [
-        "desktop and app streaming",
-        "amazon workspaces",
-        "workspaces"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "6c106db8bbbb775b",
-      "title": "Amazon VPC, AWS Transit Gateway, and AWS Cloud WAN now offer a 99.999% availability SLA for cross-Region traffic",
-      "description": "AWS now offers a 99.999% availability service level agreement (SLA) for cross-Region traffic over Amazon Virtual Private Cloud (Amazon VPC) cross-Region peering, AWS Transit Gateway, and AWS Cloud WAN, with a new capability called Multipath Resilience. Multipath Resilience makes it easier to improve the resilience of mission-critical applications that send traffic across Regions, such as payment processing, financial trading, telephony, and live media streaming. The AWS backbone is highly resilient and connects Regions over physically diverse fiber paths. When a path fails, such as during a fi",
-      "descriptionHtml": "&lt;p&gt;AWS now offers a 99.999% availability service level agreement (SLA) for cross-Region traffic over Amazon Virtual Private Cloud (Amazon VPC) cross-Region peering, AWS Transit Gateway, and AWS Cloud WAN, with a new capability called Multipath Resilience. Multipath Resilience makes it easier to improve the resilience of mission-critical applications that send traffic across Regions, such as payment processing, financial trading, telephony, and live media streaming.&lt;/p&gt; \n&lt;p&gt;The AWS backbone is highly resilient and connects Regions over physically diverse fiber paths. When a path fails, such as during a fiber cut, the network's automatic sub-second rerouting moves traffic to a healthy path. In the rare event that such mechanisms do not resolve the issue in a timely manner, such as when there's a partial degradation, it might take minutes for connectivity to be reestablished. Some applications, such as payment processing, financial trading, telephony, and live media streaming, can't tolerate single-digit seconds interruptions, let alone minutes of unavailability. Until now, customers running these applications relied on workarounds, including modifying their applications and operating systems to split a single connection into multiple connections, or replicating data into every Region to avoid cross-Region calls. These workarounds add complexity and don't always work, because applications can't control which network paths their traffic takes.&lt;/p&gt; \n&lt;p&gt;Now, when you turn on Multipath Resilience for a cross-Region VPC peering connection, cross-Region Transit Gateway peering attachment, or cross-Region traffic on Cloud WAN, the network sends copies of each packet across physically diverse paths. It delivers whichever copy reaches your resources in the destination Region first and discards the duplicates. If one path drops packets, a copy is already in flight on another path, so your applications stay connected without waiting for the network protocols to reroute. Multipath Resilience moves this work out of your applications and into the network. Your applications keep using a single connection, with no changes to application code or operating systems, and no need to duplicate data to keep calls within a single Region.&lt;/p&gt; \n&lt;p&gt;Multipath Resilience is now generally available in US East (N. Virginia), US East (Ohio), US West (N. California), US West (Oregon), and Europe (Ireland).&lt;/p&gt; \n&lt;p&gt;To learn more, visit the &lt;a href=\"https://aws.amazon.com/vpc/features/vpc-multipath-resilience/\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;Multipath Resilience documentation&lt;/a&gt;. For SLA details, visit the &lt;a href=\"https://aws.amazon.com/vpc/features/vpc-multipath-resilience/sla\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;Multipath Resilience SLA&lt;/a&gt;. For pricing, visit the &lt;a href=\"https://aws.amazon.com/vpc/pricing/\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;Amazon VPC pricing page&lt;/a&gt;.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/vpc-tgw-cloudwan-99999-sla/",
-      "publishedAt": "2026-11-17T16:00:00.000Z",
-      "updatedAt": "2026-11-17T16:00:00.000Z",
-      "categories": [
-        "AWS Cloud Wan",
-        "Amazon Vpc",
-        "Networking And Content Delivery",
-        "AWS Transit Gateway"
-      ],
-      "services": [
-        "VPC",
-        "Transit Gateway"
-      ],
-      "tags": [
-        "aws cloud wan",
-        "amazon vpc",
-        "networking and content delivery",
-        "aws transit gateway",
-        "vpc",
-        "transit gateway"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "4c4c68907957b095",
-      "title": "AWS announces general availability of AWS Interconnect - multicloud connectivity with Microsoft Azure",
-      "description": "AWS announces the general availability of AWS Interconnect - multicloud with Microsoft Azure. Customers have been adopting multicloud strategies while migrating more applications to the cloud. They do so for many reasons including interoperability requirements, the freedom to choose technology that best suits their needs, and the ability to build and deploy applications on any environment with greater ease and speed. Previously, when interconnecting workloads across multiple cloud providers (CSPs), customers had to go the route of a ‘do-it-yourself’ multicloud approach, leading to complexities",
-      "descriptionHtml": "&lt;p&gt;AWS announces the general availability of AWS Interconnect - multicloud with Microsoft Azure. &lt;/p&gt; \n&lt;p&gt;Customers have been adopting multicloud strategies while migrating more applications to the cloud. They do so for many reasons including interoperability requirements, the freedom to choose technology that best suits their needs, and the ability to build and deploy applications on any environment with greater ease and speed. Previously, when interconnecting workloads across multiple cloud providers (CSPs), customers had to go the route of a ‘do-it-yourself’ multicloud approach, leading to complexities of building and managing global multi-layered networks at scale. AWS Interconnect - multicloud is the first purpose-built product of its kind and a new way of how clouds connect and talk to each other, allowing customers to quickly provision resilient, scalable private connections to other cloud providers.&lt;/p&gt; \n&lt;p&gt;In August, Microsoft Azure launched support for AWS Interconnect in public preview and became the latest CSP to adopt the &lt;a href=\"https://github.com/aws/Interconnect?refid=77f1fbea-4ad5-4c1d-b16e-e5634ca5086e\" target=\"_blank\"&gt;&lt;u&gt;open specification&lt;/u&gt;&lt;/a&gt; that powers the service. With today’s GA launch, AWS customers can now rely on the same consistent, simple experience to interconnect their workloads on Microsoft Azure, Google Cloud, and Oracle Cloud Infrastructure (OCI).&lt;/p&gt; \n&lt;p&gt;Interconnect - multicloud is available with Microsoft Azure in the us-east-1 (N. Virginia), ap-southeast-2 (Sydney), and eu-central-1 (Frankfurt) AWS Regions. You can create an Interconnect using the AWS Management Console, Command Line Interface (CLI), or API. For more information, see the &lt;a href=\"https://docs.aws.amazon.com/interconnect/latest/userguide/what-is-interconnect.html?refid=77f1fbea-4ad5-4c1d-b16e-e5634ca5086e\" target=\"_blank\"&gt;&lt;u&gt;AWS Interconnect - multicloud documentation&lt;/u&gt;&lt;/a&gt;.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-announces-AWS-interconnect-multicloud-azure-ga/",
-      "publishedAt": "2026-11-17T16:00:00.000Z",
-      "updatedAt": "2026-11-17T16:00:00.000Z",
-      "categories": [
-        "AWS Direct Connect",
-        "Networking And Content Delivery"
-      ],
-      "services": [
-        "Connect"
-      ],
-      "tags": [
-        "aws direct connect",
-        "networking and content delivery",
-        "connect"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "e8523f254f8a4899",
-      "title": "Amazon WorkSpaces provides a new Windows client experience",
-      "description": "Amazon WorkSpaces provides a new Windows client experience for Amazon WorkSpaces Personal. The new client experience includes an updated interface, a simplified connection flow, easier-to-find settings, and the new WorkSpaces Advisor proactive troubleshooting (Public Preview) that suggests actions you can take to resolve common issue WorkSpaces Advisor proactive troubleshooting (Public Preview) is an intelligent new capability that monitors key metrics from your device, network, and the WorkSpace itself, and provides you with actionable recommendations if there are issues with registration, si",
-      "descriptionHtml": "&lt;p&gt;Amazon WorkSpaces provides a new Windows client experience for Amazon WorkSpaces Personal. The new client experience includes an updated interface, a simplified connection flow, easier-to-find settings, and the new WorkSpaces Advisor proactive troubleshooting (Public Preview) that suggests actions you can take to resolve common issue&lt;/p&gt; \n&lt;p&gt;WorkSpaces Advisor proactive troubleshooting (Public Preview) is an intelligent new capability that monitors key metrics from your device, network, and the WorkSpace itself, and provides you with actionable recommendations if there are issues with registration, sign-in, or the connection in general. The new client experience also includes an improved full screen experience, a welcome tour to help orient you, and for WorkSpaces that are admin-enabled, a self-service option to enable nested virtualization.&lt;/p&gt; \n&lt;p&gt;The new client experience is available at no additional cost in all AWS Regions where Amazon WorkSpaces Personal is available.&lt;/p&gt; \n&lt;p&gt;To learn more, visit the &lt;a href=\"https://docs.aws.amazon.com/workspaces/latest/userguide/amazon-workspaces-windows-client.html\"&gt;Amazon WorkSpaces Windows client documentation&lt;/a&gt;&amp;nbsp;or download the &lt;a href=\"https://clients.amazonworkspaces.com/\"&gt;Amazon WorkSpaces client&lt;/a&gt;.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/workspaces-new-windows-client",
-      "publishedAt": "2026-11-17T16:00:00.000Z",
-      "updatedAt": "2026-11-17T16:00:00.000Z",
-      "categories": [
-        "Amazon Workspaces",
-        "Desktop And App Streaming"
-      ],
-      "services": [
-        "WorkSpaces"
-      ],
-      "tags": [
-        "amazon workspaces",
-        "desktop and app streaming",
-        "workspaces"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "9595994685460aea",
-      "title": "Amazon MSK Standard Brokers now support Graviton4-based M8g instances",
-      "description": "AWS Graviton4-based M8g instances are now generally available for Standard Brokers in Amazon Managed Streaming for Apache Kafka (Amazon MSK). Compared to Standard Brokers on M7g, M8g delivers up to 35% lower P99 produce latency and 30% faster catch-up for consumers that fall behind. Standard Brokers on M8g are available today across all AWS regions where MSK Standard Brokers and M8g instances are available. For pricing, refer to the Amazon MSK pricing page . To get started, use the AWS Management Console or API to create a new cluster with Standard Brokers on M8g or start an in-place migration",
-      "descriptionHtml": "&lt;p&gt;AWS Graviton4-based M8g instances are now generally available for Standard Brokers in Amazon Managed Streaming for Apache Kafka (Amazon MSK). Compared to Standard Brokers on M7g, M8g delivers up to 35% lower P99 produce latency and 30% faster catch-up for consumers that fall behind.&lt;/p&gt; \n&lt;p&gt;Standard Brokers on M8g are available today across all &lt;a href=\"https://aws.amazon.com/about-aws/global-infrastructure/regional-product-services/\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;AWS regions&lt;/a&gt; where MSK Standard Brokers and M8g instances are available. For pricing, refer to the Amazon &lt;a href=\"https://aws.amazon.com/msk/pricing/\"&gt;MSK pricing page&lt;/a&gt;. To get started, use the AWS Management Console or API to create a new cluster with Standard Brokers on M8g or start an in-place migration of an existing cluster from Standard Brokers on M7g to M8g. To learn more, see the &lt;a href=\"https://docs.aws.amazon.com/msk/latest/developerguide/getting-started.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;Amazon MSK Developer Guide&lt;/a&gt;.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-msk-standard-brokers-graviton4-m8g-instances/",
-      "publishedAt": "2026-11-17T16:00:00.000Z",
-      "updatedAt": "2026-11-17T16:00:00.000Z",
-      "categories": [
-        "Amazon Msk",
-        "Analytics"
-      ],
-      "services": [
-        "MSK"
-      ],
-      "tags": [
-        "amazon msk",
-        "analytics",
-        "msk"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "8dc2ad8c65ce9ecd",
-      "title": "Amazon MSK Express Brokers now support Graviton4-based M8g instances",
-      "description": "AWS Graviton4-based M8g instances are now generally available for Express Brokers in Amazon Managed Streaming for Apache Kafka (Amazon MSK). Compared to Express Brokers on M7g, M8g delivers 15% lower compute costs, up to 45% lower P99 produce latency, and 2x faster catch-up for consumers that fall behind. Additionally, customers no longer pay the broker-side cost when moving data across Availability Zones between clients and brokers, reducing total cross-AZ data transfer costs by 50%. Together, lower data transfer and broker-hour charges result in up to 30% cost savings compared to Express Bro",
-      "descriptionHtml": "&lt;p&gt;AWS Graviton4-based M8g instances are now generally available for Express Brokers in Amazon Managed Streaming for Apache Kafka (Amazon MSK). Compared to Express Brokers on M7g, M8g delivers 15% lower compute costs, up to 45% lower P99 produce latency, and 2x faster catch-up for consumers that fall behind. Additionally, customers no longer pay the broker-side cost when moving data across Availability Zones between clients and brokers, reducing total cross-AZ data transfer costs by 50%. Together, lower data transfer and broker-hour charges result in up to 30% cost savings compared to Express Brokers on M7g.&lt;/p&gt; \n&lt;p&gt;MSK Express Brokers are designed to deliver up to 3x more throughput per broker, scale up to 20x faster, and reduce recovery time by 90% compared to Standard Brokers running Apache Kafka. Express Brokers on M8g further improve on M7g with better economics and performance along with existing Express capabilities. Customers running Apache Kafka on external clusters, including on-premises, self-managed on AWS, or other cloud providers, can use Amazon MSK Replicator to seamlessly migrate to Express Brokers on M8g and immediately benefit from the improved price and performance. Existing Express customers can upgrade from M7g to M8g through in-place migration while client applications keep producing and consuming without interruption.&lt;/p&gt; \n&lt;p&gt;Express Brokers on M8g are available today across all &lt;a href=\"https://aws.amazon.com/about-aws/global-infrastructure/regional-product-services/\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;AWS regions&lt;/a&gt; where MSK Express Brokers and M8g instances are available. For pricing, refer to the Amazon &lt;a href=\"https://aws.amazon.com/msk/pricing/\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;MSK pricing page&lt;/a&gt;. To get started, use the AWS Management Console or API to create a new cluster with Express Brokers on M8g, start an in-place migration of an existing cluster from Express Brokers on M7g to M8g, or set up a replicator from an external Kafka cluster with Amazon MSK Replicator. To learn more, see the &lt;a href=\"https://docs.aws.amazon.com/msk/latest/developerguide/getting-started.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;Amazon MSK Developer Guide&lt;/a&gt;.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-msk-express-brokers-graviton4-m8g-instances/",
-      "publishedAt": "2026-11-17T16:00:00.000Z",
-      "updatedAt": "2026-11-17T16:00:00.000Z",
-      "categories": [
-        "Analytics",
-        "Amazon Msk"
-      ],
-      "services": [
-        "MSK"
-      ],
-      "tags": [
-        "analytics",
-        "amazon msk",
-        "msk"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "f9f347faab6814e3",
-      "title": "Amazon API Gateway REST APIs now support JWT authorizers",
-      "description": "Amazon API Gateway now offers a native JWT authorizer for REST APIs, a new authorizer type that validates JSON Web Tokens directly in the gateway. Until now, validating tokens from an OpenID Connect or OAuth 2.0 identity provider other than Amazon Cognito required a Lambda authorizer. You now configure token validation instead of writing and operating code for it. You can define one or more issuers, the audiences accepted for each, the signing algorithms you permit, and any additional claims a token may present. API Gateway verifies each token's signature, issuer, audience, expiry, and claims ",
-      "descriptionHtml": "&lt;p&gt;Amazon API Gateway now offers a native JWT authorizer for REST APIs, a new authorizer type that validates JSON Web Tokens directly in the gateway. Until now, validating tokens from an OpenID Connect or OAuth 2.0 identity provider other than Amazon Cognito required a Lambda authorizer. You now configure token validation instead of writing and operating code for it.&lt;/p&gt; \n&lt;p&gt;You can define one or more issuers, the audiences accepted for each, the signing algorithms you permit, and any additional claims a token may present. API Gateway verifies each token's signature, issuer, audience, expiry, and claims on every request. You can attach one authorizer to many methods and require different scopes on each. This fits machine-to-machine APIs, mobile and web backends, and multi-tenant APIs that accept tokens from several identity providers.&lt;/p&gt; \n&lt;p&gt;The JWT authorizer works on Regional, edge-optimized, and private REST APIs, and is available in all commercial AWS Regions and the AWS GovCloud (US) Regions. To get started, see &lt;a href=\"https://docs.aws.amazon.com/apigateway/latest/developerguide/rest-api-jwt-authorizer.html\"&gt;Amazon API Gateway documentation&lt;/a&gt; and &lt;a href=\"https://aws.amazon.com/blogs/compute/securing-rest-apis-with-jwt-authorizers-in-amazon-api-gateway/\"&gt;AWS blog post&lt;/a&gt;.&amp;nbsp;&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-api-gateway-rest-jwt-authorizers/",
-      "publishedAt": "2026-11-17T15:00:00.000Z",
-      "updatedAt": "2026-11-17T15:00:00.000Z",
-      "categories": [
-        "Networking And Content Delivery",
-        "Amazon Api Gateway"
-      ],
-      "services": [
-        "API Gateway"
-      ],
-      "tags": [
-        "networking and content delivery",
-        "amazon api gateway",
-        "api gateway"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "04141d18d7908e34",
-      "title": "Amazon Corretto November 2026 Critical Security Patch Updates",
-      "description": "On Nov 17, 2026, Amazon announced critical security patch update (CSPU) for Amazon Corretto Long-Term Support (LTS) and Feature Release (FR) versions of OpenJDK. Corretto 27.0.1.1.4, 25.0.5.1.2, 21.0.13.1.2, 17.0.21.1.2, 11.0.33.1.1, and 8u514 are now available for download . Amazon Corretto is a no-cost, multi-platform, production-ready distribution of OpenJDK. Visit Corretto home page to download Corretto 27, Corretto 25, Corretto 21, Corretto 17, Corretto 11, or Corretto 8. You can also get the updates on your Linux system by configuring a Corretto Apt, Yum, or Apk repo . Feedback is welcom",
-      "descriptionHtml": "&lt;p&gt;On Nov 17, 2026, Amazon announced critical security patch update (CSPU) for Amazon Corretto Long-Term Support (LTS) and Feature Release (FR) versions of OpenJDK. Corretto 27.0.1.1.4, 25.0.5.1.2, 21.0.13.1.2, 17.0.21.1.2, 11.0.33.1.1, and 8u514 are now available for &lt;a href=\"https://aws.amazon.com/corretto/\"&gt;download&lt;/a&gt;. Amazon Corretto is a no-cost, multi-platform, production-ready distribution of OpenJDK.&lt;/p&gt; \n&lt;p&gt;Visit Corretto &lt;a href=\"https://aws.amazon.com/corretto\"&gt;home page&lt;/a&gt; to download Corretto 27, Corretto 25, Corretto 21, Corretto 17, Corretto 11, or Corretto 8. You can also get the updates on your Linux system by configuring a &lt;a href=\"https://docs.aws.amazon.com/corretto/latest/corretto-27-ug/generic-linux-install.html\"&gt;Corretto Apt, Yum, or Apk repo&lt;/a&gt;.&lt;/p&gt; \n&lt;p&gt;Feedback is &lt;a href=\"https://github.com/corretto\"&gt;welcomed&lt;/a&gt;!&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-corretto-nov-2026-updates/",
-      "publishedAt": "2026-11-17T15:00:00.000Z",
-      "updatedAt": "2026-11-17T15:00:00.000Z",
-      "categories": [
-        "AWS Govcloud Us",
-        "Developer Tools",
-        "Amazon Corretto"
-      ],
-      "services": [],
-      "tags": [
-        "aws govcloud us",
-        "developer tools",
-        "amazon corretto"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "357f505c8e2088d6",
-      "title": "Amazon S3 now provides post-quantum TLS visibility in AWS CloudTrail",
-      "description": "Amazon S3 now records the TLS key exchange algorithm in AWS CloudTrail for S3 requests, so you can see which requests and clients use post-quantum TLS (PQ-TLS). With this visibility, you can measure the share of your S3 traffic that is protected with post-quantum cryptography, and identify the applications, SDK versions, and IAM principals that still connect with classical key exchange and need to be upgraded. The new keyExchange value in the tlsDetails field of CloudTrail management and data events shows the key exchange negotiated on each TLS connection, such as the hybrid post-quantum algor",
-      "descriptionHtml": "&lt;p&gt;Amazon S3 now records the TLS key exchange algorithm in AWS CloudTrail for S3 requests, so you can see which requests and clients use post-quantum TLS (PQ-TLS). With this visibility, you can measure the share of your S3 traffic that is protected with post-quantum cryptography, and identify the applications, SDK versions, and IAM principals that still connect with classical key exchange and need to be upgraded.&lt;/p&gt; \n&lt;p&gt;The new keyExchange value in the tlsDetails field of CloudTrail management and data events shows the key exchange negotiated on each TLS connection, such as the hybrid post-quantum algorithm X25519MLKEM768 or a traditional algorithm such as x25519. For example, you can query your CloudTrail logs to find the user agents of S3 requests that did not use ML-KEM, then prioritize those clients for your post-quantum migration. The keyExchange value is recorded for requests to general purpose buckets, directory buckets, table buckets, and vector buckets, including requests made through AWS PrivateLink.&lt;/p&gt; \n&lt;p&gt;Key exchange details for S3 requests are available in all AWS Regions at no additional cost. Standard AWS CloudTrail pricing applies for S3 data events. To learn more, visit &lt;a href=\"https://docs.aws.amazon.com/AmazonS3/latest/userguide/UsingEncryptionInTransit.PQ-TLS.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;post-quantum TLS in the Amazon S3 User Guide&lt;/a&gt; and the &lt;a href=\"https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-event-reference-record-contents.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;CloudTrail record contents reference&lt;/a&gt;.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-post-quantum-tls-aws-cloudtrail/",
-      "publishedAt": "2026-11-17T14:00:00.000Z",
-      "updatedAt": "2026-11-17T14:00:00.000Z",
-      "categories": [
-        "Amazon S3",
-        "Storage"
-      ],
-      "services": [
-        "S3",
-        "CloudTrail"
-      ],
-      "tags": [
-        "amazon s3",
-        "storage",
-        "s3",
-        "cloudtrail"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "4633d699e12341a5",
-      "title": "Amazon S3 adds post-quantum TLS key exchange support to additional S3 endpoints",
-      "description": "Amazon S3 adds post-quantum TLS (PQ-TLS) key exchange support to S3 Vectors and AWS PrivateLink for Amazon S3 interface endpoints. This extends the post-quantum cryptography support already available on regional S3, S3 Tables, and S3 Express One Zone endpoints. S3 Vectors endpoints and PrivateLink interface endpoints now support Module-Lattice-Based Key-Encapsulation Mechanism (ML-KEM), one of the National Institute of Standards and Technology (NIST) standardized post-quantum cryptographic algorithms. PQ-TLS key exchange is available to all clients configured to use the ML-KEM key exchange alg",
-      "descriptionHtml": "&lt;p&gt;Amazon S3 adds post-quantum TLS (PQ-TLS) key exchange support to S3 Vectors and AWS PrivateLink for Amazon S3 interface endpoints. This extends the post-quantum cryptography support already available on regional S3, S3 Tables, and S3 Express One Zone endpoints.&lt;/p&gt; \n&lt;p&gt;S3 Vectors endpoints and PrivateLink interface endpoints now support Module-Lattice-Based Key-Encapsulation Mechanism (ML-KEM), one of the National Institute of Standards and Technology (NIST) standardized post-quantum cryptographic algorithms. PQ-TLS key exchange is available to all clients configured to use the ML-KEM key exchange algorithm. S3 Vectors and PrivateLink endpoints automatically negotiate the strongest key exchange that your client software supports, so clients that support ML-KEM receive the benefits of PQ-TLS key exchange without any changes to your applications or endpoint configuration.&lt;/p&gt; \n&lt;p&gt;PQ-TLS key exchange for S3 Vectors and AWS PrivateLink for S3 is supported at no additional cost in all AWS Regions. To learn more about PQ-TLS support in S3, visit the &lt;a href=\"https://docs.aws.amazon.com/AmazonS3/latest/userguide/UsingEncryptionInTransit.PQ-TLS.html\"&gt;Amazon S3 User Guide&lt;/a&gt;.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-post-quantum-tls-key-exchange-support/",
-      "publishedAt": "2026-11-17T14:00:00.000Z",
-      "updatedAt": "2026-11-17T14:00:00.000Z",
-      "categories": [
-        "Amazon S3",
-        "Storage"
-      ],
-      "services": [
-        "S3"
-      ],
-      "tags": [
-        "amazon s3",
-        "storage",
-        "s3"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "5d07a905a6ca92cd",
-      "title": "AWS Security Hub extends unified security management to Google Cloud Platform",
-      "description": "Today, AWS announces that AWS Security Hub now monitors Google Cloud Platform (GCP) resources, extending risk analytics, cloud security posture management, vulnerability management, and security response management across both clouds. Many AWS customers running workloads in AWS and GCP have had to operate separate security tools for each environment, making it difficult to prioritize risks holistically or respond consistently. Security Hub now provides a single, unified experience to detect and respond to risks across your AWS and GCP environments in addition to existing support for monitoring",
-      "descriptionHtml": "&lt;p&gt;Today, AWS announces that AWS Security Hub now monitors Google Cloud Platform (GCP) resources, extending risk analytics, cloud security posture management, vulnerability management, and security response management across both clouds. Many AWS customers running workloads in AWS and GCP have had to operate separate security tools for each environment, making it difficult to prioritize risks holistically or respond consistently. Security Hub now provides a single, unified experience to detect and respond to risks across your AWS and GCP environments in addition to existing support for monitoring Microsoft Azure environments.&lt;/p&gt; \n&lt;p&gt;Security Hub automatically discovers GCP resources, including GCP Virtual Machines (VMs), GCP Google Artifact Registry (GAR) container images, GCP Cloud Run functions, and GCP identities, and evaluates them for misconfigurations, internet exposure, and software vulnerabilities. You receive posture checks against security standards including the CIS Benchmarks™ for Google Cloud Platform Foundations, unified resource inventory, risk and exposure analysis, and automated response through existing EventBridge integrations. AWS and GCP findings appear in the same prioritized view with the same finding formats and automation workflows, so security teams can operate from one console rather than switching between tools.&lt;/p&gt; \n&lt;p&gt;Security Hub includes an independent 30-day free trial to monitor GCP resources that begins once you create your integration with Google Cloud Platform. After the trial, you pay the same price for monitoring GCP resources and equivalent AWS resources. You can create an integration to GCP from all AWS Regions where Security Hub is available except Middle East (UAE), Middle East (Bahrain), Asia Pacific (Taipei), and Asia Pacific (New Zealand). You can also create integrations to Google Cloud Platform for AWS Security Hub CSPM for posture management checks and Amazon Inspector for vulnerability management independently from AWS Security Hub. To learn more, see &lt;a href=\"https://aws.amazon.com/security-hub/pricing/\" target=\"_blank\"&gt;AWS Security Hub Pricing&lt;/a&gt; and &lt;a href=\"https://docs.aws.amazon.com/securityhub/latest/userguide/what-is-securityhub-v2.html\" target=\"_blank\"&gt;AWS Security Hub documentation&lt;/a&gt;.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/security-hub-gcp/",
-      "publishedAt": "2026-11-17T08:00:00.000Z",
-      "updatedAt": "2026-11-17T08:00:00.000Z",
-      "categories": [
-        "Security Identity And Compliance",
-        "Amazon Inspector",
-        "AWS Security Hub"
-      ],
-      "services": [
-        "Inspector",
-        "Security Hub"
-      ],
-      "tags": [
-        "security identity and compliance",
-        "amazon inspector",
-        "aws security hub",
-        "inspector",
-        "security hub"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "d97e2b9ae4881d0e",
-      "title": "AWS launches credit splitting and transfers",
-      "description": "AWS now supports credit splitting and transfers, enabling customers to divide any AWS credit into multiple smaller credits and transfer them to other linked accounts within their payer account. Previously, AWS applied credits starting with the owning account, then shared any excess with other accounts based on their usage, making it difficult for customers with large credits to direct precise amounts to specific teams or business units. FinOps teams can now split credits by dollar amounts, percentages, or even splits, and transfer each portion to the team that earned it. Credit splitting and t",
-      "descriptionHtml": "&lt;p&gt;AWS now supports credit splitting and transfers, enabling customers to divide any AWS credit into multiple smaller credits and transfer them to other linked accounts within their payer account. Previously, AWS applied credits starting with the owning account, then shared any excess with other accounts based on their usage, making it difficult for customers with large credits to direct precise amounts to specific teams or business units. FinOps teams can now split credits by dollar amounts, percentages, or even splits, and transfer each portion to the team that earned it.&lt;/p&gt; \n&lt;p&gt;Credit splitting and transfers eliminate hours of monthly manual chargeback work for FinOps teams and provide predictable credit budgets per team or business unit. Each split credit inherits the same expiration date and service eligibility as the original, and split credits retain sharing settings by default so unused balances flow to other eligible accounts. Accounts receive first-priority consumption for transferred credits.&lt;/p&gt; \n&lt;p&gt;Credit splitting and transfers compose naturally with existing credit features, including credit-level sharing and credit pausing. After a split, customers have full control over each resulting credit. For example, customers can split and share one credit across all intended accounts so multiple teams benefit, while restricting another split credit to a single account. They can also pause a credit earmarked for a future project, then resume it when needed.&lt;/p&gt; \n&lt;p&gt;You can split any credit type via the AWS Billing Console, CLI, or API. Partially consumed credits can be split, with the split applying to remaining balance only. Each credit family supports up to 100 splits, with a $100 minimum per split credit. Splits are permanent with no undo operation.&lt;/p&gt; \n&lt;p&gt;&lt;a href=\"https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/credits-split-transfer.html\" target=\"_blank\"&gt;Credit splitting and transfers&lt;/a&gt; are available in all AWS commercial regions at no additional cost.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-credit-splitting-transfers/",
-      "publishedAt": "2026-11-17T08:00:00.000Z",
-      "updatedAt": "2026-11-17T08:00:00.000Z",
-      "categories": [
-        "AWS Account Billing",
-        "Cost Management"
-      ],
-      "services": [],
-      "tags": [
-        "aws account billing",
-        "cost management"
       ],
       "isNew": true
     }
