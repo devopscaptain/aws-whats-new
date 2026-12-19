@@ -1,7 +1,359 @@
 {
-  "lastUpdated": "2026-12-18T14:44:17.890Z",
+  "lastUpdated": "2026-12-19T13:53:30.565Z",
   "itemCount": 500,
   "items": [
+    {
+      "id": "3516ded12c12c1fc",
+      "title": "AWS Control Tower AFT 1.25.0 adds AWS European Sovereign Cloud and security controls",
+      "description": "AWS Control Tower Account Factory for Terraform (AFT) is now available in the AWS European Sovereign Cloud. AFT is an AWS solution that automates account provisioning and customization in AWS Control Tower environments using Terraform. Version 1.25.0 adds two capabilities to the organizations vending method, where AFT creates accounts through AWS Organizations. First, AFT can create a VPC in each new account using the Regions, CIDR range, number of Availability Zones, and subnets you configure. New accounts come with networking already set up. Second, AFT can vend accounts into controls-only O",
+      "descriptionHtml": "&lt;p&gt;AWS Control Tower Account Factory for Terraform (AFT) is now available in the AWS European Sovereign Cloud. AFT is an AWS solution that automates account provisioning and customization in AWS Control Tower environments using Terraform.&lt;/p&gt; \n&lt;p&gt;Version 1.25.0 adds two capabilities to the organizations vending method, where AFT creates accounts through AWS Organizations. First, AFT can create a VPC in each new account using the Regions, CIDR range, number of Availability Zones, and subnets you configure. New accounts come with networking already set up. Second, AFT can vend accounts into controls-only OUs, meaning OUs that have controls enabled but no baseline. To improve supply-chain security, AFT adds two opt-in options that are off by default. AFT can verify the Terraform CLI against a SHA256 or SHA512 checksum, and it can enforce Terraform dependency lock files to keep provider versions consistent across AFT's account request and customization builds.&lt;/p&gt; \n&lt;p&gt;AFT 1.25.0 is available in all AWS Regions where AFT is supported, including the AWS European Sovereign Cloud. To learn more about what's included in this release, visit the &lt;a href=\"https://github.com/aws-ia/terraform-aws-control_tower_account_factory/releases/tag/1.25.0\"&gt;AFT 1.25.0 release notes on GitHub&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-control-tower-aft/",
+      "publishedAt": "2026-12-18T22:43:00.000Z",
+      "updatedAt": "2026-12-18T22:43:00.000Z",
+      "categories": [
+        "AWS Control Tower"
+      ],
+      "services": [
+        "Control Tower"
+      ],
+      "tags": [
+        "aws control tower",
+        "control tower"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "1b0da5d19c422a2b",
+      "title": "Amazon Aurora DSQL now supports three-active multi-Region cluster peering",
+      "description": "Amazon Aurora DSQL now supports three-active multi-Region cluster peering. Each of the three peered Regions has its own endpoint and a full copy of your data, and applications in all three Regions read and write to one strongly consistent database. Until now, a multi-Region cluster had two peer Regions and a witness Region, which stores encrypted transaction logs but has no endpoint and no data access. A three-active cluster provides three Regional endpoints, so every Region in the cluster serves reads and writes. You choose the topology when you create a multi-Region cluster. Three-active mul",
+      "descriptionHtml": "&lt;p&gt;&lt;a href=\"https://aws.amazon.com/rds/aurora/dsql/\"&gt;Amazon Aurora DSQL&lt;/a&gt; now supports three-active multi-Region cluster peering. Each of the three peered Regions has its own endpoint and a full copy of your data, and applications in all three Regions read and write to one strongly consistent database.&lt;/p&gt; \n&lt;p&gt;Until now, a multi-Region cluster had two peer Regions and a witness Region, which stores encrypted transaction logs but has no endpoint and no data access. A three-active cluster provides three Regional endpoints, so every Region in the cluster serves reads and writes. You choose the topology when you create a multi-Region cluster.&lt;/p&gt; \n&lt;p&gt;Three-active multi-Region clusters are available in all &lt;a href=\"https://aws.amazon.com/about-aws/global-infrastructure/regional-product-services/\"&gt;AWS Regions&lt;/a&gt; where Aurora DSQL supports multi-Region clusters. To learn more, see &lt;a href=\"https://docs.aws.amazon.com/aurora-dsql/latest/userguide/multi-region-topologies.html\"&gt;Multi-Region cluster topologies&lt;/a&gt; in the Aurora DSQL User Guide.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-three-active-multi-region-cluster-peering/",
+      "publishedAt": "2026-12-18T19:32:00.000Z",
+      "updatedAt": "2026-12-18T19:32:00.000Z",
+      "categories": [
+        "Databases"
+      ],
+      "services": [
+        "Aurora"
+      ],
+      "tags": [
+        "databases",
+        "aurora"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "dca4ad788d4726d0",
+      "title": "Amazon Aurora DSQL now supports PostgreSQL triggers",
+      "description": "Amazon Aurora DSQL now supports PostgreSQL triggers. A trigger runs a function automatically when an INSERT, UPDATE, or DELETE changes a table or view. You can run a trigger before or after the operation, once for each modified row or once for each statement and use INSTEAD OF triggers on views. Triggers support WHEN conditions, UPDATE OF column lists, and transition tables, and constraint triggers can be deferred to the end of the transaction. You write trigger functions in PL/pgSQL, for example to record every status change on an orders table in an audit table. Triggers are available in all ",
+      "descriptionHtml": "&lt;p&gt;&lt;a href=\"https://aws.amazon.com/rds/aurora/dsql/\"&gt;Amazon Aurora DSQL&lt;/a&gt; now supports PostgreSQL triggers. A trigger runs a function automatically when an INSERT, UPDATE, or DELETE changes a table or view.&lt;/p&gt; \n&lt;p&gt;You can run a trigger before or after the operation, once for each modified row or once for each statement and use INSTEAD OF triggers on views. Triggers support WHEN conditions, UPDATE OF column lists, and transition tables, and constraint triggers can be deferred to the end of the transaction. You write trigger functions in PL/pgSQL, for example to record every status change on an orders table in an audit table.&lt;/p&gt; \n&lt;p&gt;Triggers are available in all &lt;a href=\"https://aws.amazon.com/about-aws/global-infrastructure/regional-product-services/\"&gt;AWS Regions&lt;/a&gt; where Aurora DSQL is available, at no additional cost. To learn more, see &lt;a href=\"https://docs.aws.amazon.com/aurora-dsql/latest/userguide/working-with-triggers.html\"&gt;Triggers in Aurora DSQL&lt;/a&gt; in the Aurora DSQL User Guide.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-triggers/",
+      "publishedAt": "2026-12-18T19:23:00.000Z",
+      "updatedAt": "2026-12-18T19:23:00.000Z",
+      "categories": [
+        "Databases"
+      ],
+      "services": [
+        "Aurora"
+      ],
+      "tags": [
+        "databases",
+        "aurora"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "27d95c708aaa76ff",
+      "title": "Amazon EC2 G7 instances now available in AWS GovCloud (US-West) Region",
+      "description": "Amazon Elastic Compute Cloud (Amazon EC2) G7 instances powered by NVIDIA RTX PRO 4500 Blackwell Server Edition GPUs are now available in AWS GovCloud (US-West) Region. G7 instances deliver up to 4.6x AI inference performance and up to 2.1 graphics performance compared to G6 instances. G7 instances also deliver faster performance for GPU-accelerated data analytics workloads. Customers can use G7 instances for deploying AI models for language translation, video and image analysis, speech recognition and recommender systems. They also accelerate graphics workloads such as creating and rendering r",
+      "descriptionHtml": "&lt;p&gt;Amazon Elastic Compute Cloud (Amazon EC2) G7 instances powered by NVIDIA RTX PRO 4500 Blackwell Server Edition GPUs are now available in AWS GovCloud (US-West) Region. G7 instances deliver up to 4.6x AI inference performance and up to 2.1 graphics performance compared to G6 instances. G7 instances also deliver faster performance for GPU-accelerated data analytics workloads.&amp;nbsp;&lt;/p&gt; \n&lt;p&gt;Customers can use G7 instances for deploying AI models for language translation, video and image analysis, speech recognition and recommender systems. They also accelerate graphics workloads such as creating and rendering real-time, cinematic-quality graphics and game streaming. Additionally, G7 instances support video transcoding, spatial computing, and data analytics workloads. G7 instances feature up to 8 NVIDIA RTX PRO 4500 Blackwell Server Edition GPUs with 32 GB of memory per GPU and custom Intel Xeon 6 processors. They support up to 192 virtual CPUs (vCPUs) and up to 700 Gbps of Elastic Fabric Adapter (EFA) networking bandwidth. They also support up to 768 GiB of system memory, and up to 7.6 TB of local NVMe SSD storage.&amp;nbsp;G7 instances are available in 7 sizes including metal size in&amp;nbsp;AWS GovCloud (US-West) Region.&amp;nbsp;&lt;/p&gt; \n&lt;p&gt;You can use G7 instances for Amazon EC2 in the following AWS Regions: AWS GovCloud (US-West), US West (Oregon), US East (N. Virginia, Ohio) , Canada (Central), Europe (London, Spain, Frankfurt, Stockholm), Asia Pacific (Mumbai, Sydney, Seoul, Tokyo), Israel (Tel Aviv) and South America (Sao Paulo). You can purchase G7 instances as On-Demand Instances, Spot Instances, or as part of Savings Plans.&lt;/p&gt; \n&lt;p&gt;To get started, visit the &lt;a href=\"https://console.aws.amazon.com/\"&gt;AWS Management Console&lt;/a&gt;, &lt;a href=\"https://aws.amazon.com/cli/\"&gt;AWS Command Line Interface&lt;/a&gt; (CLI), and AWS SDKs. To learn more, visit the &lt;a href=\"https://aws.amazon.com/ec2/instance-types/g7/\"&gt;G7 instance page&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-g7-govcloud-west/",
+      "publishedAt": "2026-12-18T18:00:00.000Z",
+      "updatedAt": "2026-12-18T18:00:00.000Z",
+      "categories": [
+        "Amazon Ec2",
+        "AWS Govcloud Us",
+        "Compute"
+      ],
+      "services": [
+        "EC2"
+      ],
+      "tags": [
+        "amazon ec2",
+        "aws govcloud us",
+        "compute",
+        "ec2"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "da3280dabbaaa57c",
+      "title": "Amazon EC2 G7 instances now available in additional Regions",
+      "description": "Amazon Elastic Compute Cloud (Amazon EC2) G7 instances powered by NVIDIA RTX PRO 4500 Blackwell Server Edition GPUs are now available in AWS Israel (Tel Aviv), Asia Pacific (Seoul, Tokyo) and Canada (Central) Regions. G7 instances deliver up to 4.6x AI inference performance and up to 2.1 graphics performance compared to G6 instances. Customers can use G7 instances for deploying AI models for language translation, video and image analysis, speech recognition and recommender systems. They also accelerate graphics workloads such as creating and rendering real-time, cinematic-quality graphics and ",
+      "descriptionHtml": "&lt;p&gt;Amazon Elastic Compute Cloud (Amazon EC2) G7 instances powered by NVIDIA RTX PRO 4500 Blackwell Server Edition GPUs are now available in AWS Israel (Tel Aviv), Asia Pacific (Seoul, Tokyo) and Canada (Central) Regions. G7 instances deliver up to 4.6x AI inference performance and up to 2.1 graphics performance compared to G6 instances.&amp;nbsp;&lt;/p&gt; \n&lt;p&gt;Customers can use G7 instances for deploying AI models for language translation, video and image analysis, speech recognition and recommender systems. They also accelerate graphics workloads such as creating and rendering real-time, cinematic-quality graphics and game streaming. Additionally, G7 instances support video transcoding, spatial computing, and data analytics workloads. G7 instances feature up to 8 NVIDIA RTX PRO 4500 Blackwell Server Edition GPUs with 32 GB of memory per GPU and custom Intel Xeon 6 processors. They support up to 192 virtual CPUs (vCPUs) and up to 700 Gbps of Elastic Fabric Adapter (EFA) networking bandwidth. They also support up to 768 GiB of system memory, and up to 7.6 TB of local NVMe SSD storage.&lt;/p&gt; \n&lt;p&gt;You can use G7 instances for Amazon EC2 in the following AWS Regions: AWS US West (Oregon), US East (N. Virginia, Ohio) , Canada (Central), Europe (London, Spain, Frankfurt, Stockholm) , Asia Pacific (Mumbai, Sydney, Seoul, Tokyo), Israel (Tel Aviv)&amp;nbsp;and South America (Sao Paulo). You can purchase G7 instances as On-Demand Instances, Spot Instances, or as part of Savings Plans.&lt;/p&gt; \n&lt;p&gt;To get started, visit the &lt;a href=\"https://console.aws.amazon.com/\"&gt;AWS Management Console&lt;/a&gt;, &lt;a href=\"https://aws.amazon.com/cli/\"&gt;AWS Command Line Interface&lt;/a&gt; (CLI), and AWS SDKs. To learn more, visit the &lt;a href=\"https://aws.amazon.com/ec2/instance-types/g7/\"&gt;G7 instance page&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-g7-additional-regions/",
+      "publishedAt": "2026-12-18T18:00:00.000Z",
+      "updatedAt": "2026-12-18T18:00:00.000Z",
+      "categories": [
+        "Compute",
+        "Amazon Ec2"
+      ],
+      "services": [
+        "EC2"
+      ],
+      "tags": [
+        "compute",
+        "amazon ec2",
+        "ec2"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "a8de762349b7af4c",
+      "title": "AWS Lambda durable functions now supports stopping executions in bulk",
+      "description": "AWS Lambda durable functions now supports stopping durable executions in bulk. When a bug or operational incident results in the need to stop multiple durable executions, you can now stop a set of executions with a single API request, simplifying operations when running at scale in production. With Lambda durable functions, you can build resilient multi-step applications and AI workflows that run for up to one year, with built-in checkpointing and automatic retries. With this launch, you can now stop executions in bulk by calling the new StopDurableExecutionsByFunction API. The new API starts ",
+      "descriptionHtml": "&lt;p&gt;AWS Lambda durable functions now supports stopping durable executions in bulk. When a bug or operational incident results in the need to stop multiple durable executions, you can now stop a set of executions with a single API request, simplifying operations when running at scale in production.&lt;/p&gt;\n&lt;p&gt;With Lambda durable functions, you can build resilient multi-step applications and AI workflows that run for up to one year, with built-in checkpointing and automatic retries. With this launch, you can now stop executions in bulk by calling the new &lt;a href=\"https://docs.aws.amazon.com/lambda/latest/api/API_StopDurableExecutionsByFunction.html\" target=\"_blank\"&gt;StopDurableExecutionsByFunction&lt;/a&gt; API. The new API starts a background job that stops all executions for a given function, or the set of executions that you specify. You can specify the function version, a started before time, and whether to stop running or paused executions. Before running the bulk stop operation, you can preview the job by running the API in dry run mode. You can track the job using the &lt;a href=\"https://docs.aws.amazon.com/lambda/latest/api/API_GetDurableExecutionJob.html\" target=\"_blank\"&gt;GetDurableExecutionJob&lt;/a&gt; and &lt;a href=\"https://docs.aws.amazon.com/lambda/latest/api/API_ListDurableExecutionJobs.html\" target=\"_blank\"&gt;ListDurableExecutionJobs&lt;/a&gt; APIs and cancel it with &lt;a href=\"https://docs.aws.amazon.com/lambda/latest/api/API_CancelDurableExecutionJob.html\" target=\"_blank\"&gt;CancelDurableExecutionJob&lt;/a&gt;. Use the new API to end executions stuck after an upstream outage or a bad deployment, stop executions using an old version of code, and clear paused executions or executions left over from a test or a one-time backfill.&lt;/p&gt;\n&lt;p&gt;The new APIs for stopping executions in bulk are available in all commercial AWS Regions where Lambda durable functions is available. There is no added cost to use the new APIs. To learn more, see &lt;a href=\"https://docs.aws.amazon.com/lambda/latest/dg/durable-execution-jobs.html\" target=\"_blank\"&gt;Durable execution jobs&lt;/a&gt; and &lt;a href=\"https://docs.aws.amazon.com/lambda/latest/dg/durable-execution-jobs-stop.html\" target=\"_blank\"&gt;Stopping executions in bulk&lt;/a&gt; in the &lt;a href=\"https://docs.aws.amazon.com/lambda/latest/dg/durable-functions.html\" target=\"_blank\"&gt;AWS Lambda Developer Guide&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/lambda-bulk-stop-executions/",
+      "publishedAt": "2026-12-18T17:37:00.000Z",
+      "updatedAt": "2026-12-18T17:37:00.000Z",
+      "categories": [
+        "AWS Lambda"
+      ],
+      "services": [
+        "Lambda"
+      ],
+      "tags": [
+        "aws lambda",
+        "lambda"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "cc298ae3b50ecb66",
+      "title": "AWS Clean Rooms supports larger worker types up to 32 vCPU for PySpark",
+      "description": "AWS Clean Rooms now supports larger worker types of up to 32 vCPUs with 244 GB of memory for PySpark analyses, letting you run more compute and memory-intensive workloads. Previously, the largest worker type available was 16 vCPUs with 120 GB of memory. Larger workers can help improve performance for complex queries on large datasets, optimizing costs for customers. For example, an advertiser collaborating with a publisher can use larger workers to run complex feature engineering across billions of records to train their multi-touch attribution model, accelerating time-to-value and optimizing ",
+      "descriptionHtml": "&lt;p&gt;AWS Clean Rooms now supports &lt;a href=\"https://docs.aws.amazon.com/clean-rooms/latest/userguide/run-jobs-with-analysis-template.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;larger worker types&lt;/a&gt; of up to 32 vCPUs with 244 GB of memory for PySpark analyses, letting you run more compute and memory-intensive workloads. Previously, the largest worker type available was 16 vCPUs with 120 GB of memory. Larger workers can help improve performance for complex queries on large datasets, optimizing costs for customers. For example, an advertiser collaborating with a publisher can use larger workers to run complex feature engineering across billions of records to train their multi-touch attribution model, accelerating time-to-value and optimizing costs.&lt;/p&gt; \n&lt;p&gt;AWS Clean Rooms helps companies and their partners easily analyze and collaborate on their collective datasets without revealing or copying one another’s underlying data. For more information about the AWS Regions where AWS Clean Rooms is available, see the &lt;a href=\"https://docs.aws.amazon.com/general/latest/gr/clean-rooms.html#clean-rooms_region\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;AWS Regions&lt;/a&gt; table. To learn more about collaborating with AWS Clean Rooms, visit &lt;a href=\"https://aws.amazon.com/clean-rooms/\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;AWS Clean Rooms&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-clean-rooms-32-vcpu-worker-types-pyspark/",
+      "publishedAt": "2026-12-18T17:15:00.000Z",
+      "updatedAt": "2026-12-18T17:15:00.000Z",
+      "categories": [
+        "AWS Clean Rooms",
+        "Analytics"
+      ],
+      "services": [
+        "Clean Rooms"
+      ],
+      "tags": [
+        "aws clean rooms",
+        "analytics",
+        "clean rooms"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "aacd68ed9417fa86",
+      "title": "Amazon Connect Customer Global Resiliency now moves customer first callbacks to linked AWS Region during a region switch",
+      "description": "Amazon Connect Customer Global Resiliency now moves queued customer first callbacks to your linked AWS Region during a region switch. End users who chose a callback instead of waiting on hold get their callback, regardless of which region serves your traffic. For example, an end user requests a callback in US East (N. Virginia). If you switch traffic to the linked US West (Oregon) Region before the callback is dialed, the callback moves to US West (Oregon), and is dialed from there. To adopt this capability, onboard to global routing. This feature is available in all AWS Regions where Amazon C",
+      "descriptionHtml": "&lt;p&gt;Amazon Connect Customer Global Resiliency now moves queued customer first callbacks to your linked AWS Region during a region switch. End users who chose a callback instead of waiting on hold get their callback, regardless of which region serves your traffic. For example, an end user requests a callback in US East (N. Virginia). If you switch traffic to the linked US West (Oregon) Region before the callback is dialed, the callback moves to US West (Oregon), and is dialed from there. To adopt this capability, onboard to global routing.&lt;/p&gt; \n&lt;p&gt;This feature is available in all AWS Regions where &lt;a href=\"https://docs.aws.amazon.com/connect/latest/adminguide/setup-connect-global-resiliency.html\"&gt;Amazon Connect Customer Global Resiliency&lt;/a&gt; is supported. To learn more, visit the &lt;a href=\"https://docs.aws.amazon.com/connect/latest/adminguide/global-resiliency-for-queued-callbacks.html\"&gt;Amazon Connect Customer Admin Guide&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-customer-global-resiliency-customer-first-callback",
+      "publishedAt": "2026-12-18T16:00:00.000Z",
+      "updatedAt": "2026-12-18T16:00:00.000Z",
+      "categories": [
+        "Contact Center",
+        "Amazon Connect"
+      ],
+      "services": [
+        "Connect"
+      ],
+      "tags": [
+        "contact center",
+        "amazon connect",
+        "connect"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "476897d863c14b83",
+      "title": "Amazon RDS for Db2 now supports major version upgrades to Db2 12.1",
+      "description": "Amazon Relational Database Service (Amazon RDS) for Db2 now supports in-place major version upgrades from Db2 11.5 to Db2 12.1.5 and later.​ ​​​You can upgrade by modifying the DB instance using the AWS Management Console, the AWS Command Line Interface (AWS CLI), or the Amazon RDS API. A major version upgrade can change how your applications behave, so we recommend that you test the upgrade before you apply it to your production DB instances. ​ ​Major version upgrades to Db2 12.1 are supported in all AWS Regions where Amazon RDS for Db2 is offered. To learn more, see the Amazon RDS User Guide",
+      "descriptionHtml": "&lt;p&gt;Amazon Relational Database Service (Amazon RDS) for Db2&amp;nbsp;now supports in-place major version upgrades from Db2 11.5 to Db2 12.1.5 and&amp;nbsp;later.​&lt;/p&gt; \n&lt;p&gt;​​​You can upgrade by modifying the DB instance using the AWS Management Console, the AWS Command Line Interface (AWS CLI), or the Amazon RDS API.&amp;nbsp;A major version upgrade can change how your applications behave, so we recommend that you test the upgrade before you apply it to your production DB instances. ​&lt;/p&gt; \n&lt;p&gt;​Major version upgrades to Db2 12.1 are supported in all AWS Regions where Amazon RDS for Db2 is offered. To learn more, see the &lt;a href=\"https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Db2.Concepts.VersionMgmt.MajorUpgrade.html\" target=\"_blank\"&gt;Amazon RDS User Guide&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-db2-major-version-upgrade",
+      "publishedAt": "2026-12-18T08:08:00.000Z",
+      "updatedAt": "2026-12-18T08:08:00.000Z",
+      "categories": [
+        "AWS Govcloud Us",
+        "Databases",
+        "Amazon Rds"
+      ],
+      "services": [
+        "RDS"
+      ],
+      "tags": [
+        "aws govcloud us",
+        "databases",
+        "amazon rds",
+        "rds"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "a2015f776716a0ec",
+      "title": "Amazon SES now supports automatic domain verification with Domain Connect",
+      "description": "Amazon Simple Email Service (SES) now supports domain verification using Domain Connect, an open protocol being adopted by the top DNS providers that enables providers to apply DNS records on a customer’s behalf. Previously, verifying a sending domain required customers to manually create DKIM, custom MAIL FROM, DMARC, and other DNS records at their DNS provider and wait for them to propagate. With Domain Connect, you choose to verify your domain in the SES console, sign in to your DNS provider, and approve the records SES needs. The records are then added to your domain automatically. This ca",
+      "descriptionHtml": "&lt;p&gt;&lt;a href=\"https://aws.amazon.com/ses/\"&gt;Amazon Simple Email Service (SES)&lt;/a&gt; now supports domain verification using Domain Connect, an open protocol being adopted by the top DNS providers that enables providers to apply DNS records on a customer’s behalf.&lt;/p&gt; \n&lt;p&gt;Previously, verifying a sending domain required customers to manually create DKIM, custom MAIL FROM, DMARC, and other DNS records at their DNS provider and wait for them to propagate. With Domain Connect, you choose to verify your domain in the SES console, sign in to your DNS provider, and approve the records SES needs. The records are then added to your domain automatically. This can help reduce the manual steps and the chance of typos or misplaced records that may cause a domain verification to fail.&lt;/p&gt; \n&lt;p&gt;To get started, open the Amazon SES console, create a new domain identity, and select the option to verify with your DNS provider. This capability is available in all AWS commercial and AWS GovCloud Regions where Amazon SES is available.&lt;/p&gt; \n&lt;p&gt;To learn more, refer to the documentation in the &lt;a href=\"https://docs.aws.amazon.com/ses/latest/dg/creating-identities.html#just-verify-domain-proc\"&gt;Amazon SES Developer Guide&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-supports-domain-connect/",
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "updatedAt": "2026-12-18T08:00:00.000Z",
+      "categories": [
+        "Applications",
+        "Amazon Simple Email Service"
+      ],
+      "services": [
+        "Connect",
+        "SES"
+      ],
+      "tags": [
+        "applications",
+        "amazon simple email service",
+        "connect",
+        "ses"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "b4eec82a584d2ecf",
+      "title": "Amazon VPC IPAM policies now support Network Load Balancers",
+      "description": "Amazon Virtual Private Cloud (VPC) IP Address Manager (IPAM) policies now let you control which public IPv4 addresses your internet-facing Network Load Balancers (NLBs) use. You can now centrally configure and enforce IP allocation strategies for NLBs across AWS accounts and AWS Regions, improving operational posture and simplifying network and security management. Using IPAM policies, network administrators can centrally define public IP allocation rules for AWS resources that use public IPv4 addresses, such as load balancers, databases, NAT gateways, and Elastic IP addresses. Before this fea",
+      "descriptionHtml": "&lt;p&gt;Amazon Virtual Private Cloud (VPC) IP Address Manager (IPAM) policies now let you control which public IPv4 addresses your internet-facing Network Load Balancers (NLBs) use. You can now centrally configure and enforce IP allocation strategies for NLBs across AWS accounts and AWS Regions, improving operational posture and simplifying network and security management.&lt;/p&gt;\n&lt;p&gt;Using IPAM policies, network administrators can centrally define public IP allocation rules for AWS resources that use public IPv4 addresses, such as load balancers, databases, NAT gateways, and Elastic IP addresses. Before this feature, keeping internet-facing NLBs on approved addresses meant each application team had to allocate and map an Elastic IP address for every subnet. Now, you can add IP-based filters for NLB traffic in your networking and security constructs like access control lists, route tables, security groups, and firewalls, with confidence that NLB public IPv4 addresses come from specific IPAM pools, such as Bring Your Own IP (BYOIP) addresses or Amazon-provided contiguous IPv4 blocks. If a pool runs out of addresses, NLBs fall back to Amazon-provided addresses.&lt;/p&gt;\n&lt;p&gt;The feature is available within Amazon VPC IPAM in all commercial AWS Regions and the AWS GovCloud (US) Regions, in both the Free Tier and the Advanced Tier. To get started, see the &lt;a href=\"https://docs.aws.amazon.com/vpc/latest/ipam/define-public-ipv4-allocation-strategy-with-ipam-policies.html\" target=\"_blank\"&gt;IPAM policies documentation page&lt;/a&gt;. To learn more about IPAM, see the &lt;a href=\"https://docs.aws.amazon.com/vpc/latest/ipam/what-it-is-ipam.html\" target=\"_blank\"&gt;IPAM documentation&lt;/a&gt;. For pricing details, see the IPAM tab on the &lt;a href=\"https://aws.amazon.com/vpc/pricing/\" target=\"_blank\"&gt;Amazon VPC Pricing page&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/vpc-ipam-policies-support-nlb/",
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "updatedAt": "2026-12-18T08:00:00.000Z",
+      "categories": [
+        "Amazon Vpc",
+        "Networking And Content Delivery",
+        "Amazon Elastic Load Balancing"
+      ],
+      "services": [
+        "VPC"
+      ],
+      "tags": [
+        "amazon vpc",
+        "networking and content delivery",
+        "amazon elastic load balancing",
+        "vpc"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "b2e954c4c7f4a62c",
+      "title": "AWS Interconnect - last mile launches partner discovery service",
+      "description": "Today, AWS announced a discovery service for AWS Interconnect - last mile. You can now see which last mile providers can connect your location to AWS, without contacting them one by one. You can also compare their installation times, SLAs, and supported bandwidth, then start your order. At launch, the discovery service returns results for Megaport. In a few easy steps, you can enter your street address, the bandwidth you need, and the AWS Region where you want your connection to land. Results show whether each provider is already on-net at your address or can build a new last mile circuit to i",
+      "descriptionHtml": "&lt;p&gt;Today, AWS announced a discovery service for AWS Interconnect - last mile. You can now see which last mile providers can connect your location to AWS, without contacting them one by one. You can also compare their installation times, SLAs, and supported bandwidth, then start your order. At launch, the discovery service returns results for Megaport.&lt;/p&gt; \n&lt;p&gt;In a few easy steps, you can enter your street address, the bandwidth you need, and the AWS Region where you want your connection to land. Results show whether each provider is already on-net at your address or can build a new last mile circuit to it. When you find a provider that fits, choose Start order to go to the partner's portal and order your circuit. When the circuit is ready, return to the console to create your Interconnect - last mile connection.&lt;/p&gt; \n&lt;p&gt;Megaport results are available for connections that land in the US East (N. Virginia) and US West (N. California) Regions. If a partner doesn't appear in your results, it may still be able to serve your location, so check with that partner directly.&lt;/p&gt; \n&lt;p&gt;To start, open Direct Connect in the AWS Management Console, choose AWS Interconnect - last mile in the navigation pane, and then choose \"Find a last mile provider\". To learn more, see the &lt;a href=\"https://docs.aws.amazon.com/interconnect/latest/userguide/what-is-interconnect.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;AWS Interconnect - last mile documentation&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/interconnect-last-mile-discovery/",
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "updatedAt": "2026-12-18T08:00:00.000Z",
+      "categories": [
+        "AWS Direct Connect"
+      ],
+      "services": [
+        "Connect"
+      ],
+      "tags": [
+        "aws direct connect",
+        "connect"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "42a0e857cb313029",
+      "title": "Amazon Bedrock adds Claude Opus 5.5 in-region support in South Korea (Seoul)",
+      "description": "Amazon Bedrock now adds in-region inference support for Claude Opus 5.5 in the Asia Pacific (Seoul) Region. Customers in regulated industries, including financial services, healthcare, and the public sector, can now use Anthropic's most capable Opus model while keeping inference and data within South Korea. Claude Opus 5.5 is better at coding, knowledge work, and long-running tasks, and is more cost efficient than earlier Opus models. To learn more, see the Opus 5.5 model card and Regional availability by models . To get started with Claude models on Amazon Bedrock, visit the Amazon Bedrock co",
+      "descriptionHtml": "&lt;p&gt;Amazon Bedrock now adds in-region inference support for Claude Opus 5.5 in the Asia Pacific (Seoul) Region. Customers in regulated industries, including financial services, healthcare, and the public sector, can now use Anthropic's most capable Opus model while keeping inference and data within South Korea.&lt;/p&gt;\n&lt;p&gt;Claude Opus 5.5 is better at coding, knowledge work, and long-running tasks, and is more cost efficient than earlier Opus models.&lt;/p&gt;\n&lt;p&gt;To learn more, see the &lt;a href=\"https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-opus-5-5.html\" target=\"_blank\"&gt;Opus 5.5 model card&lt;/a&gt; and &lt;a href=\"https://docs.aws.amazon.com/bedrock/latest/userguide/models-region-compatibility.html\" target=\"_blank\"&gt;Regional availability by models&lt;/a&gt;. To get started with Claude models on Amazon Bedrock, visit the &lt;a href=\"https://console.aws.amazon.com/bedrock/\" target=\"_blank\"&gt;Amazon Bedrock console&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-claude-opus-5-5-seoul/",
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "updatedAt": "2026-12-18T08:00:00.000Z",
+      "categories": [
+        "Artificial Intelligence",
+        "Amazon Bedrock"
+      ],
+      "services": [
+        "Bedrock",
+        "Claude"
+      ],
+      "tags": [
+        "artificial intelligence",
+        "amazon bedrock",
+        "bedrock",
+        "claude"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "cab4a2fe80a1177e",
+      "title": "SageMaker AI Inference Recommendations adds numeric performance targets",
+      "description": "Amazon SageMaker AI Generative AI Inference Recommendations now lets customers set numeric performance targets. Customers enter targets such as p90 end-to-end latency of 8,500 milliseconds or less, at least 20 requests per second, or at most $1.00 per million output tokens. SageMaker AI shows which benchmarked configurations meet the target and their costs. Teams deploying models to production have performance requirements, such as 90% of responses within 8.5 seconds. Previously, jobs optimized for cost, latency, or throughput without specific targets, so customers checked results manually Wit",
+      "descriptionHtml": "&lt;p&gt;Amazon SageMaker AI Generative AI Inference Recommendations now lets customers set numeric performance targets. Customers enter targets such as p90 end-to-end latency of 8,500 milliseconds or less, at least 20 requests per second, or at most $1.00 per million output tokens. SageMaker AI shows which benchmarked configurations meet the target and their costs.&lt;/p&gt; \n&lt;p&gt;Teams deploying models to production have performance requirements, such as 90% of responses within 8.5 seconds. Previously, jobs optimized for cost, latency, or throughput without specific targets, so customers checked results manually&lt;/p&gt; \n&lt;p&gt;With this launch, customers add one of these target to a recommendation job: time to first token, end-to-end latency, requests per second, or cost per million output tokens. For latency targets, customers choose p50 (median response) or p90 (90% of responses). SageMaker AI benchmarks the model on up to three instance types, selecting the instance count that runs customer concurrency within GPU budget. Each recommendation reports the measured value, a MET or NOT_MET result, and estimated cost. Recommendations meeting the target come first, ordered by increasing cost. If no configuration meets the target, the job lists options that miss by the least.&lt;/p&gt; \n&lt;p&gt;Customers set PerformanceTarget in CreateAIRecommendationJob and describe the load as concurrency in the AI workload configuration. Each recommendation includes the serving image, instance type and count, and routing configuration needed to deploy to a SageMaker AI real-time endpoint. This capability is available in US East (N. Virginia), US West (Oregon), US East (Ohio), Europe (Ireland), Europe (Frankfurt), Asia Pacific (Singapore), and Asia Pacific (Tokyo). There is no additional charge for numeric targets. Standard compute costs apply for benchmark instances.&amp;nbsp;To learn more, visit the &lt;a href=\"https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/\"&gt;blog post&lt;/a&gt; or the &lt;a href=\"https://docs.aws.amazon.com/sagemaker/latest/dg/generative-ai-inference-recommendations-numeric-targets.html\"&gt;documentation&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-ai-performance-targets/",
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "updatedAt": "2026-12-18T08:00:00.000Z",
+      "categories": [
+        "Amazon Sagemaker",
+        "Artificial Intelligence"
+      ],
+      "services": [
+        "SageMaker"
+      ],
+      "tags": [
+        "amazon sagemaker",
+        "artificial intelligence",
+        "sagemaker"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "fcd9e6f1a98c145d",
+      "title": "AWS WAF introduces granular IP category labels for anonymization sources",
+      "description": "AWS WAF now automatically labels requests from anonymizing sources with granular IP categories, such as residential proxies, open proxies, VPNs, and Tor network nodes. When the provider of the anonymizing source can be identified, AWS WAF also labels the request with the provider name. Compared with the Anonymous IP list managed rule group, IP category labels are more granular and cover a broader set of IP addresses. You don't need to use the managed rule group to get them. You can use these labels in custom rules to tailor protections to your application. For example, you can rate limit resid",
+      "descriptionHtml": "&lt;p&gt;AWS WAF now automatically labels requests from anonymizing sources with granular IP categories, such as residential proxies, open proxies, VPNs, and Tor network nodes. When the provider of the anonymizing source can be identified, AWS WAF also labels the request with the provider name. Compared with the Anonymous IP list managed rule group, IP category labels are more granular and cover a broader set of IP addresses. You don't need to use the managed rule group to get them.&lt;/p&gt; \n&lt;p&gt;You can use these labels in custom rules to tailor protections to your application. For example, you can rate limit residential proxy traffic on sign-in or checkout paths, challenge VPN traffic, or block anonymization network traffic from sensitive endpoints. The labels are available independently of the Anonymous IP managed rule group, and they don't change how requests are handled.&lt;/p&gt; \n&lt;p&gt;IP category labels are available in all AWS Regions where AWS WAF is available, except the Middle East (Bahrain) Region. There is no additional charge for label generation. To get started, see &lt;a href=\"https://docs.aws.amazon.com/waf/latest/developerguide/waf-ip-category-labels.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;IP category labels in AWS WAF&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-waf-ip-category-labels/",
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "updatedAt": "2026-12-18T08:00:00.000Z",
+      "categories": [
+        "AWS Waf",
+        "Security Identity And Compliance"
+      ],
+      "services": [
+        "WAF"
+      ],
+      "tags": [
+        "aws waf",
+        "security identity and compliance",
+        "waf"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "610fe7655f5e7a4a",
+      "title": "Amazon RDS for Oracle now supports the December 2026 Monthly Recommended Patch",
+      "description": "Amazon Relational Database Service (Amazon RDS) for Oracle now supports the December 2026 Monthly Recommended Patch (MRP) for Oracle Database version 19c and 26ai. The December 2026 MRP is applied on top of the October 2026 Release Update (RU) and includes the Oracle December Critical Security Patch Update (CSPU) . The December 2026 MRP addresses CVE-2026-127506, CVE-2026-127507, and CVE-2026-127508, and is available as engine versions 19.0.0.0.ru-2026-10.mrp-2026-12.r1 for 19c and 26.0.0.0.ru-2026-10.mrp-2026-12.r1 for 26ai. For Oracle Database 21c, the fixes for CVE-2026-127506 and CVE-2026-",
+      "descriptionHtml": "&lt;p&gt;&lt;a href=\"https://aws.amazon.com/rds/oracle/\"&gt;Amazon Relational Database Service (Amazon RDS) for Oracle&lt;/a&gt; now supports the December 2026 Monthly Recommended Patch (MRP) for Oracle Database version 19c and 26ai. The December 2026 MRP is applied on top of the October 2026 Release Update (RU) and includes the &lt;a href=\"https://www.oracle.com/security-alerts/cspudec2026.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;Oracle December Critical Security Patch Update (CSPU)&lt;/a&gt;.&lt;/p&gt; \n&lt;p&gt;The December 2026 MRP addresses CVE-2026-127506, CVE-2026-127507, and CVE-2026-127508, and is available as engine versions 19.0.0.0.ru-2026-10.mrp-2026-12.r1 for 19c and 26.0.0.0.ru-2026-10.mrp-2026-12.r1 for 26ai. For Oracle Database 21c, the fixes for CVE-2026-127506 and CVE-2026-127507 are available in engine version 21.0.0.0.ru-2026-10.rur-2026-10.r2. For details on these CVEs, see &lt;a href=\"https://aws.amazon.com/security/security-bulletins/2026-225-aws/\"&gt;AWS security bulletin 2026-225-AWS&lt;/a&gt;.&lt;/p&gt; \n&lt;p&gt;Automatic minor version upgrade does not apply MRP engine versions. We recommend upgrading to the new engine versions, as they include the latest security updates for Oracle Database. You can apply these updates for new database instances, or upgrade existing instances from the Amazon RDS Management Console, or by using the AWS SDK or CLI. To learn more about Oracle MRPs supported on Amazon RDS for each engine version, see the &lt;a href=\"https://docs.aws.amazon.com/AmazonRDS/latest/OracleReleaseNotes/Welcome.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;Amazon RDS for Oracle Release notes&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/rds-oracle-december-2026-mrp/",
+      "publishedAt": "2026-12-18T04:15:00.000Z",
+      "updatedAt": "2026-12-18T04:15:00.000Z",
+      "categories": [
+        "Amazon Rds For Oracle",
+        "Databases"
+      ],
+      "services": [
+        "RDS"
+      ],
+      "tags": [
+        "amazon rds for oracle",
+        "databases",
+        "rds"
+      ],
+      "isNew": true
+    },
     {
       "id": "94e75e4dc3971ae8",
       "title": "Apache Iceberg materialized views now build entire data lake pipelines in SQL and run queries up to 9x faster",
@@ -1821,7 +2173,7 @@
         "artificial intelligence",
         "bedrock"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "6422829fecfc574a",
@@ -1843,7 +2195,7 @@
         "aurora",
         "cloudformation"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "3e47f191cb7d0ee4",
@@ -1865,7 +2217,7 @@
         "amazon rds",
         "rds"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "7b22c9709350255a",
@@ -10568,338 +10920,6 @@
         "networking and content delivery",
         "vpc",
         "cloudwatch"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "28bf19b073a97038",
-      "title": "AWS DevOps Agent now supports Slack code channels and Microsoft Teams two-way conversations",
-      "description": "AWS DevOps Agent now supports dedicated Slack code channels and two-way conversations in Microsoft Teams, so on-call engineers and DevOps teams can investigate and resolve incidents where they already work together. AWS DevOps Agent investigates incidents across AWS, multicloud, and on-premises environments. Slack code channels give each investigation its own channel. Choose Open in code channel on an investigation card, and your team and the agent work on the investigation together in that channel. You can ask follow-up questions without @mentioning the agent. If you registered your Slack wor",
-      "descriptionHtml": "&lt;p&gt;AWS DevOps Agent now supports dedicated Slack code channels and two-way conversations in Microsoft Teams, so on-call engineers and DevOps teams can investigate and resolve incidents where they already work together. AWS DevOps Agent investigates incidents across AWS, multicloud, and on-premises environments.&lt;/p&gt; \n&lt;p&gt;Slack code channels give each investigation its own channel. Choose &lt;b&gt;Open in code channel&lt;/b&gt; on an investigation card, and your team and the agent work on the investigation together in that channel. You can ask follow-up questions without @mentioning the agent. If you registered your Slack workspace before this launch, update your Slack permissions to use code channels.&lt;/p&gt; \n&lt;p&gt;For Microsoft Teams, before this launch, users received only one-way notifications from AWS DevOps Agent. Now you can mention AWS DevOps Agent in a connected private or shared channel to ask questions, explore your AWS resources, and steer investigations. The agent replies in a thread under your message. To get started, turn on Bidirectional mode when you associate the channel with your Agent Space. A channel member then authorizes the association before the agent posts.&lt;/p&gt; \n&lt;p&gt;These capabilities are available in all commercial AWS Regions where AWS DevOps Agent is currently supported.&lt;/p&gt; \n&lt;p&gt;To get started, see the following resources:&lt;/p&gt; \n&lt;ul&gt; \n &lt;li&gt;&lt;p&gt;&lt;a href=\"https://docs.aws.amazon.com/devopsagent/latest/userguide/connecting-to-ticketing-and-chat-using-slack-code-channels.html\"&gt;Using Slack code channels&lt;/a&gt;&lt;/p&gt; &lt;/li&gt; \n &lt;li&gt;&lt;p&gt;&lt;a href=\"https://docs.aws.amazon.com/devopsagent/latest/userguide/connecting-to-ticketing-and-chat-connecting-microsoft-teams.html\"&gt;Connecting Microsoft Teams&lt;/a&gt;&lt;/p&gt; &lt;/li&gt; \n &lt;li&gt;&lt;p&gt;&lt;a href=\"https://aws.amazon.com/devops-agent/\"&gt;AWS DevOps Agent product page&lt;/a&gt;&lt;/p&gt; &lt;/li&gt; \n&lt;/ul&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-devops-agent-slack-code-channels-Teams-two-way/",
-      "publishedAt": "2026-11-18T08:00:00.000Z",
-      "updatedAt": "2026-11-18T08:00:00.000Z",
-      "categories": [
-        "Development And Test",
-        "Developer Tools"
-      ],
-      "services": [],
-      "tags": [
-        "development and test",
-        "developer tools"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "7c4dc19276121b67",
-      "title": "AWS IAM account access manager is now even easier to deploy and use",
-      "description": "Deploying and using AWS Identity and Access Management (IAM) account access manager is now even easier: you can use AWS managed policies to enable and administer it; you can include it in your infrastructure-as-code (IaC) configurations; and its role assignments are integrated in a growing number of third-party identity and entitlement management solutions. Administering workforce access with account access manager requires permissions across several services, including AWS IAM Identity Center, AWS Organizations, AWS KMS, and AWS IAM. Previously, defining administrative access required hand-as",
-      "descriptionHtml": "&lt;p&gt;Deploying and using AWS Identity and Access Management (IAM) account access manager is now even easier: you can use AWS managed policies to enable and administer it; you can include it in your infrastructure-as-code (IaC) configurations; and its role assignments are integrated in a growing number of third-party identity and entitlement management solutions.&lt;/p&gt; \n&lt;p&gt;Administering workforce access with account access manager requires permissions across several services, including AWS IAM Identity Center, AWS Organizations, AWS KMS, and AWS IAM. Previously, defining administrative access required hand-assembling multi-service IAM policies. The new AWS managed policies enable faster ramp up with broadly scoped job-aligned permissions for: 1/ Full administrator (AWSAccountAccessManagerAdministrator) - used to enable and manage account access manager in the AWS organization management account and to map users/groups to IAM roles; 2/ Entitlement Manager (AWSAccountAccessManagerEntitlementManager) - used to assign and remove user access without the ability to change service configuration; and 3/ ReadOnly (AWSAccountAccessManagerReadOnlyAccess) - used by auditors and compliance reviewers for visibility into user access.&lt;/p&gt; \n&lt;p&gt;Account access manager streamlines assignment of IAM roles to workforce users and groups in IAM Identity Center, bringing together access management flexibility, user awareness, and a single point of federation. You can include account access manager in your IaC configurations managed through Terraform, Pulumi, or AWS CloudFormation. The entitlements that you assign with account access manager are reflected in your identity provider (IdP) and entitlements management system, including those offered by AWS partners Okta, PingIdentity, Cisco Duo, Apono, BeyondTrust, Britive, Sonrai Security, C1.ai, Lumos, and SailPoint.&lt;/p&gt; \n&lt;p&gt;IAM account access manager is provided at no additional cost and available in all AWS Commercial Regions enabled by default. To learn more and get started, visit the &lt;a href=\"https://docs.aws.amazon.com/IAM/latest/UserGuide/account-access-manager.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;AWS Identity and Access Management User Guide&lt;/a&gt;.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/iam-account-access-manager-easier/",
-      "publishedAt": "2026-11-18T08:00:00.000Z",
-      "updatedAt": "2026-11-18T08:00:00.000Z",
-      "categories": [],
-      "services": [
-        "IAM"
-      ],
-      "tags": [
-        "iam"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "7fb8ae20741d2dc7",
-      "title": "AWS Deadline Cloud now supports Amazon EC2 G7 instances in service-managed fleets",
-      "description": "AWS Deadline Cloud now supports Amazon EC2 G7 instances in service-managed fleets. Deadline Cloud is a fully managed service that helps teams run compute-intensive workloads for visual effects, animation, product design, simulation, and gaming. G7 instances give customers more options to scale GPU capacity quickly. You can add G7 instances to your service-managed fleets in sizes from g7.2xlarge to g7.48xlarge, with On-Demand or Spot pricing on Linux or Windows workers. This lets you scale GPU rendering capacity to match your production schedule without managing your own render farm infrastruct",
-      "descriptionHtml": "&lt;p&gt;AWS Deadline Cloud now supports Amazon EC2 G7 instances in service-managed fleets. Deadline Cloud is a fully managed service that helps teams run compute-intensive workloads for visual effects, animation, product design, simulation, and gaming.&lt;/p&gt;\n&lt;p&gt;G7 instances give customers more options to scale GPU capacity quickly. You can add G7 instances to your service-managed fleets in sizes from g7.2xlarge to g7.48xlarge, with On-Demand or Spot pricing on Linux or Windows workers. This lets you scale GPU rendering capacity to match your production schedule without managing your own render farm infrastructure.&lt;/p&gt;\n&lt;p&gt;To get started, create or update a service-managed fleet in the Deadline Cloud console, AWS CLI, or AWS SDKs, and select the RTX PRO 4500 GPU accelerator. G7 instances are available in the US East (N. Virginia), US East (Ohio), US West (Oregon), Europe (Frankfurt), Europe (London), and Asia Pacific (Sydney) Regions. To learn more, see &lt;a href=\"https://docs.aws.amazon.com/deadline-cloud/latest/userguide/smf-gpu.html\" target=\"_blank\"&gt;Use a GPU accelerator in the AWS Deadline Cloud User Guide&lt;/a&gt;.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/deadline-cloud-supports-ec2-g7/",
-      "publishedAt": "2026-11-18T08:00:00.000Z",
-      "updatedAt": "2026-11-18T08:00:00.000Z",
-      "categories": [
-        "Amazon Ec2",
-        "AWS Deadline Cloud"
-      ],
-      "services": [
-        "EC2"
-      ],
-      "tags": [
-        "amazon ec2",
-        "aws deadline cloud",
-        "ec2"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "b4733c935f003425",
-      "title": "AWS HealthOmics now supports Nextflow version 26.10",
-      "description": "AWS HealthOmics now supports Nextflow version 26.10, which adds enhancements such as static typing, pipeline composition, and configurable report directories. AWS HealthOmics is a HIPAA-eligible service that helps healthcare and life sciences customers accelerate scientific breakthroughs at scale with fully managed bioinformatics workflows. In Nextflow 26.10, static typing lets workflow developers declare types for parameters, inputs, and outputs, and the nextflow lint command reports type errors before any task is submitted. Pipeline composition lets developers include a statically typed pipe",
-      "descriptionHtml": "&lt;p&gt;AWS HealthOmics now supports Nextflow version 26.10, which adds enhancements such as static typing, pipeline composition, and configurable report directories. &lt;a href=\"https://aws.amazon.com/healthomics/\"&gt;AWS HealthOmics&lt;/a&gt; is a HIPAA-eligible service that helps healthcare and life sciences customers accelerate scientific breakthroughs at scale with fully managed bioinformatics workflows.&lt;/p&gt; \n&lt;p&gt;In Nextflow 26.10, static typing lets workflow developers declare types for parameters, inputs, and outputs, and the nextflow lint command reports type errors before any task is submitted.&amp;nbsp;Pipeline composition lets developers include a statically typed pipeline from their workflow package and call it like a sub-workflow, so validated pipelines can be reused as building blocks. For example, you can include an alignment pipeline and a variant-calling pipeline in one workflow, and each sample moves to variant calling as soon as alignment finishes. Collection parameters can now be loaded directly from CSV, JSON, or YAML sample sheets into record types. Execution reports, timelines, and traces can be written to a directory inside the workflow output, and HealthOmics exports them with the run outputs.&lt;/p&gt; \n&lt;p&gt;You can use Nextflow 26.10 in the following AWS Regions: US East (N. Virginia, Ohio), US West (Oregon), Europe (Frankfurt, Ireland, London), Israel (Tel Aviv), and Asia Pacific (Singapore, Seoul, Tokyo). To learn more, visit the &lt;a href=\"https://docs.aws.amazon.com/omics/latest/dev/nextflow-version-release-notes.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;Nextflow version release notes&lt;/a&gt; documentation.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-healthomics-nextflow-version-26-10/",
-      "publishedAt": "2026-11-18T08:00:00.000Z",
-      "updatedAt": "2026-11-18T08:00:00.000Z",
-      "categories": [
-        "Amazon Omics",
-        "Analytics",
-        "Life Sciences"
-      ],
-      "services": [],
-      "tags": [
-        "amazon omics",
-        "analytics",
-        "life sciences"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "a432337fab864271",
-      "title": "Amazon Braket adds PAUSED device status",
-      "description": "Amazon Braket now offers a new device status, PAUSED, to give customers clear and actionable information on when they can submit quantum tasks and hybrid jobs and when those tasks and jobs will run. Device status now tells you: ONLINE: The device is accepting quantum tasks and hybrid jobs and is actively processing them during its availability window. (New) PAUSED: The device is accepting quantum tasks and hybrid jobs but isn't processing them right now, because it is outside its availability window, in short-term maintenance, or in a reservation. Tasks and jobs you submit stay QUEUED and run ",
-      "descriptionHtml": "&lt;p&gt;Amazon Braket now offers a new device status, PAUSED, to give customers clear and actionable information on when they can submit quantum tasks and hybrid jobs and when those tasks and jobs will run. Device status now tells you:&lt;/p&gt; \n&lt;ul&gt; \n &lt;li&gt;ONLINE: The device is accepting quantum tasks and hybrid jobs and is actively processing them during its availability window.&lt;/li&gt; \n &lt;li&gt;(New) PAUSED: The device is accepting quantum tasks and hybrid jobs but isn't processing them right now, because it is outside its availability window, in short-term maintenance, or in a reservation. Tasks and jobs you submit stay QUEUED and run once the device is ONLINE.&lt;/li&gt; \n &lt;li&gt;OFFLINE: The device is unavailable and isn't accepting new quantum tasks or hybrid jobs, for example due to scheduled maintenance, upgrades, or operational issues.&lt;/li&gt; \n &lt;li&gt;RETIRED: The device has been permanently decommissioned and is no longer available on Amazon Braket.&lt;/li&gt; \n&lt;/ul&gt; \n&lt;p&gt;When a device is PAUSED, a Status Reason is provided with additional information on why it's paused, when the status began, and an estimated end time if one is available. You can view device status on the &lt;a href=\"https://us-east-1.console.aws.amazon.com/braket/home?region=us-east-1#/devices\" target=\"_blank\"&gt;Devices page&lt;/a&gt; in the Amazon Braket console, or programmatically with the GetDevice and SearchDevices APIs or the Amazon Braket SDK. For example, the GetDevice API will return one of the following status reasons for PAUSED state: OUTSIDE_AVAILABILITY_WINDOW, MAINTENANCE, or RESERVATION.&lt;/p&gt; \n&lt;p&gt;Amazon Braket is available in the US East (N. Virginia), US West (N. California), US West (Oregon), Europe (London), and Europe (Stockholm) AWS Regions. To learn more, see the &lt;a href=\"https://docs.aws.amazon.com/braket/latest/developerguide/braket-task-when.html\" target=\"_blank\"&gt;Amazon Braket Developer Guide&lt;/a&gt;.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/braket-new-device-state/",
-      "publishedAt": "2026-11-18T08:00:00.000Z",
-      "updatedAt": "2026-11-18T08:00:00.000Z",
-      "categories": [
-        "Quantum Technologies",
-        "Amazon Braket"
-      ],
-      "services": [
-        "Braket"
-      ],
-      "tags": [
-        "quantum technologies",
-        "amazon braket",
-        "braket"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "2f1fcdbad2595d28",
-      "title": "Amazon S3 Replication adds exclusions and Multi-Region key resolution",
-      "description": "You can now replicate data in Amazon S3 buckets with fewer replication rules using two new S3 Replication capabilities, exclusions and Multi-Region key resolution. Buckets that many tenants or applications share often need many rules to skip certain data or to match encryption keys in each AWS Region. With these capabilities, customers who manage multi-tenant and shared buckets can replace many replication rules with a single rule. With exclusions, you can replicate an entire bucket while skipping specific prefixes or tagged objects, such as logs or experimental data. With Multi-Region key res",
-      "descriptionHtml": "&lt;p&gt;You can now replicate data in Amazon S3 buckets with fewer replication rules using two new S3 Replication capabilities, exclusions and Multi-Region key resolution. Buckets that many tenants or applications share often need many rules to skip certain data or to match encryption keys in each AWS Region. With these capabilities, customers who manage multi-tenant and shared buckets can replace many replication rules with a single rule.&lt;/p&gt; \n&lt;p&gt;With exclusions, you can replicate an entire bucket while skipping specific prefixes or tagged objects, such as logs or experimental data. With Multi-Region key resolution, S3 Replication encrypts each replica with the matching AWS Key Management Service (AWS KMS) Multi-Region key in the destination Region, so replicas meet the same encryption requirements as their source objects. For example, a bucket that stores data for hundreds of tenants, each with its own Multi-Region key, can replicate with a single rule, including tenants you add later.&lt;/p&gt; \n&lt;p&gt;Exclusions and Multi-Region key resolution are optional and available at no additional charge in all AWS Regions. To get started, use the AWS SDKs, AWS CLI, S3 API, or S3 console. To learn more, visit the &lt;a href=\"https://aws.amazon.com/s3/features/replication/\" target=\"_blank\"&gt;S3 Replication product page&lt;/a&gt; and &lt;a href=\"https://docs.aws.amazon.com/AmazonS3/latest/userguide/replication.html\" target=\"_blank\"&gt;Replicating objects within and across Regions&lt;/a&gt; in the S3 User Guide.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-replication-exclusions-multi-region-key-resolution/",
-      "publishedAt": "2026-11-18T07:00:00.000Z",
-      "updatedAt": "2026-11-18T07:00:00.000Z",
-      "categories": [
-        "Amazon S3",
-        "Storage"
-      ],
-      "services": [
-        "S3"
-      ],
-      "tags": [
-        "amazon s3",
-        "storage",
-        "s3"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "a383f5a90d65088c",
-      "title": "AgentCore runtime instances now support privileged mode",
-      "description": "Amazon Bedrock AgentCore runtime instances now support privileged mode, which lets your agents install system-level software and run nested containers. Runtime instances run your agents on Amazon EC2 instances while AgentCore handles provisioning, patching, scaling, and lifecycle management. You turn on privileged mode when you create or update an agent runtime that runs on runtime instances. For example, a coding agent can start its service dependencies, such as Postgres and Redis, as containers and run its integration tests against them. A code-modernization agent can install the compilers a",
-      "descriptionHtml": "&lt;p&gt;Amazon Bedrock AgentCore &lt;a href=\"https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/runtime-instances.html\"&gt;runtime instances&lt;/a&gt; now support privileged mode, which lets your agents install system-level software and run nested containers. Runtime instances run your agents on Amazon EC2 instances while AgentCore handles provisioning, patching, scaling, and lifecycle management.&lt;/p&gt; \n&lt;p&gt;You turn on privileged mode when you create or update an agent runtime that runs on runtime instances. For example, a coding agent can start its service dependencies, such as Postgres and Redis, as containers and run its integration tests against them. A code-modernization agent can install the compilers and libraries that a migration needs. A session that runs a privileged agent runs only that agent, so elevated privileges stay with one agent on its instance. Agents that don't use privileged mode keep the default standard mode, so existing agents don't change. Standard mode suits most agents. Use privileged mode only if your agent needs to install system-level software or run containers.&lt;/p&gt; \n&lt;p&gt;Privileged mode is available in all &lt;a href=\"https://aws.amazon.com/about-aws/global-infrastructure/regional-product-services/\"&gt;AWS Regions&lt;/a&gt; where AgentCore runtime instances are available.&lt;/p&gt; \n&lt;p&gt;To get started, see the following resources:&lt;/p&gt; \n&lt;ul&gt; \n &lt;li&gt;&lt;a href=\"https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/runtime-instances-privilege-mode.html\"&gt;Configure the privilege mode for runtime instances&lt;/a&gt; in the Amazon Bedrock AgentCore Developer Guide&lt;/li&gt; \n &lt;li&gt;&lt;a href=\"https://aws.amazon.com/bedrock/agentcore/pricing/\"&gt;AgentCore pricing&lt;/a&gt;&lt;/li&gt; \n&lt;/ul&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/agentcore-elevated-privileges/",
-      "publishedAt": "2026-11-18T07:00:00.000Z",
-      "updatedAt": "2026-11-18T07:00:00.000Z",
-      "categories": [
-        "Amazon Bedrock"
-      ],
-      "services": [
-        "Bedrock"
-      ],
-      "tags": [
-        "amazon bedrock",
-        "bedrock"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "d68912b0efac87be",
-      "title": "Amazon SageMaker HyperPod now supports higher pod density on EKS-orchestrated clusters",
-      "description": "Amazon SageMaker HyperPod now supports higher pod density per node on EKS-orchestrated clusters, allowing you to get more out of every instance. This leaves more room for your applications alongside system DaemonSets for monitoring, logging, and security, and helps increase GPU, CPU and memory utilization on nodes, allowing you to run the same work using fewer instances. As you schedule more pods, the Amazon VPC CNI automatically adds network capacity to the node. Autoscaling with Karpenter also supports the higher pod capacity, so new nodes take on more pods as your cluster scales out. Here a",
-      "descriptionHtml": "&lt;p&gt;Amazon SageMaker HyperPod now supports higher pod density per node on EKS-orchestrated clusters, allowing you to get more out of every instance. This leaves more room for your applications alongside system DaemonSets for monitoring, logging, and security, and helps increase GPU, CPU and memory utilization on nodes, allowing you to run the same work using fewer instances.&lt;/p&gt; \n&lt;p&gt;As you schedule more pods, the Amazon VPC CNI automatically adds network capacity to the node. Autoscaling with Karpenter also supports the higher pod capacity, so new nodes take on more pods as your cluster scales out.&lt;/p&gt; \n&lt;p&gt;Here are a few examples of workloads that benefit from higher pod density:&lt;/p&gt; \n&lt;ul&gt; \n &lt;li&gt;&lt;p&gt;Model inference - Serve more model replicas or more models from each GPU instance, including on smaller types such as ml.g5 and ml.g6.&lt;/p&gt; &lt;/li&gt; \n &lt;li&gt;&lt;p&gt;Interactive development - Host more notebooks, IDEs, and data science environments on each node.&lt;/p&gt; &lt;/li&gt; \n &lt;li&gt;&lt;p&gt;GPU partitioning - Use all the Multi-Instance GPU (MIG) slices on instances such as ml.p5en.48xlarge, where each slice runs its own pod.&lt;/p&gt; &lt;/li&gt; \n &lt;li&gt;&lt;p&gt;Operators and Controllers - Run operators, controllers, and observability agents on CPU nodes alongside your workloads, without crowding them out.&lt;/p&gt; &lt;/li&gt; \n&lt;/ul&gt; \n&lt;p&gt;This feature is available for HyperPod EKS-orchestrated clusters in all AWS Regions where SageMaker HyperPod is available. To get started, update your cluster's IAM permissions, cluster software, and Amazon VPC CNI add-on. To learn more, please check the &lt;a href=\"https://docs.aws.amazon.com/sagemaker/latest/dg/sagemaker-hyperpod-eks-dynamic-eni-attachment.html\"&gt;documentation&lt;/a&gt;.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/sagemaker-hyperpod-higher-pod-density/",
-      "publishedAt": "2026-11-18T01:45:00.000Z",
-      "updatedAt": "2026-11-18T01:45:00.000Z",
-      "categories": [],
-      "services": [
-        "EKS",
-        "SageMaker"
-      ],
-      "tags": [
-        "eks",
-        "sagemaker"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "134ae67fc9e4e62e",
-      "title": "Amazon WorkSpaces Applications adds support for smart card redirection",
-      "description": "Amazon WorkSpaces Applications now supports smart card redirection on single-session and multi-session fleets, so users can access the smart card connected to their local device from applications inside their streaming session. It also extends smart card sign-in, previously limited to single-session fleets, to multi-session fleets. This launch helps public sector, healthcare, and other regulated organizations that use Common Access Card (CAC) or Personal Identity Verification (PIV) cards run those workflows on multi-session fleets. Administrators can turn smart card sign-in for Active Director",
-      "descriptionHtml": "&lt;p&gt;Amazon WorkSpaces Applications now supports smart card redirection on single-session and multi-session fleets, so users can access the smart card connected to their local device from applications inside their streaming session. It also extends smart card sign-in, previously limited to single-session fleets, to multi-session fleets. This launch helps public sector, healthcare, and other regulated organizations that use Common Access Card (CAC) or Personal Identity Verification (PIV) cards run those workflows on multi-session fleets.&lt;/p&gt; \n&lt;p&gt;Administrators can turn smart card sign-in for Active Directory and smart card redirection on or off independently for each stack. Smart card sign-in lets users sign in to domain-joined streaming instances with their smart card instead of a password, while redirected smart cards support in-session authentication, digital signing, and email encryption. For example, a government agency can move CAC users from single-session to multi-session fleets and keep CAC sign-in.&lt;/p&gt; \n&lt;p&gt;These capabilities are available today in all AWS commercial and AWS GovCloud (US) regions that offer WorkSpaces Applications.&lt;/p&gt; \n&lt;p&gt;To get started, turn on either setting under User settings for your stack, use a Windows image with the latest WorkSpaces Applications agent, and connect with the WorkSpaces Applications client for Windows. New stacks have both settings turned off by default, and existing stacks that use smart card redirection keep it turned on. To learn more, see &lt;a href=\"https://docs.aws.amazon.com/appstream2/latest/developerguide/set-up-stacks-fleets-install.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;Create a stack&lt;/a&gt; in the Amazon WorkSpaces Applications Administration Guide, or visit the &lt;a href=\"https://aws.amazon.com/workspaces/applications/\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;Amazon WorkSpaces Applications&lt;/a&gt; product page.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-workspaces-applications-smart-card-redirection/",
-      "publishedAt": "2026-11-17T23:46:00.000Z",
-      "updatedAt": "2026-11-17T23:46:00.000Z",
-      "categories": [],
-      "services": [
-        "WorkSpaces"
-      ],
-      "tags": [
-        "workspaces"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "1df2a79e5a2e7ae3",
-      "title": "Amazon EMR Serverless introduces Flex execution",
-      "description": "Amazon EMR Serverless now supports Flex execution, a new option that reduces the cost of non-urgent Spark batch jobs by up to 60% by running them on spare compute capacity. With Flex, you enable a single configuration when submitting a job, with no changes to Spark scripts or job definitions. Flex execution is designed for workloads that have flexible completion requirements, such as nightly batch ETL, backfill jobs, and development or testing pipelines. Start and execution times of Flex jobs vary because spare compute resources may not always be available immediately and may be reclaimed duri",
-      "descriptionHtml": "&lt;p&gt;Amazon EMR Serverless now supports Flex execution, a new option that reduces the cost of non-urgent Spark batch jobs by up to 60% by running them on spare compute capacity. With Flex, you enable a single configuration when submitting a job, with no changes to Spark scripts or job definitions.&lt;/p&gt; \n&lt;p&gt;Flex execution is designed for workloads that have flexible completion requirements, such as nightly batch ETL, backfill jobs, and development or testing pipelines. Start and execution times of Flex jobs vary because spare compute resources may not always be available immediately and may be reclaimed during execution. To reduce the likelihood and impact of interruptions, EMR Serverless spans availability zones, diversifies across instance types, places the Spark driver on dedicated capacity to protect job state, and retries interrupted tasks through Spark's built-in fault tolerance. You can also use Flex execution with Serverless Storage to offload shuffle data, adding another layer of resilience where retried tasks can resume from stored intermediate results instead of recomputing previous stages. Regardless of the execution option, Spark jobs on EMR Serverless have the same capabilities, including AWS Lake Formation fine-grained access control, AWS Graviton-based workers, and AWS Glue Data Catalog integration. Flex workers are billed at Flex rates for vCPU-hours and memory GB-hours, while the Spark driver and storage are billed at Standard rates.&lt;/p&gt; \n&lt;p&gt;Amazon EMR Serverless Flex execution is available on all EMR releases and in all AWS Regions where Amazon EMR Serverless is available, including the AWS GovCloud (US) Regions, except the China Regions. To learn more, see &lt;a href=\"https://docs.aws.amazon.com/emr/latest/EMR-Serverless-UserGuide/jobs-flex-execution.html\"&gt;Flex execution&lt;/a&gt; in the Amazon EMR Serverless User Guide and the blog post - &lt;a href=\"https://aws.amazon.com/blogs/big-data/introducing-amazon-emr-serverless-flex-run-non-urgent-spark-jobs-at-a-discount/\"&gt;Introducing Amazon EMR Serverless Flex&lt;/a&gt;. For pricing details, visit the &lt;a href=\"https://aws.amazon.com/emr/pricing/\"&gt;Amazon EMR pricing page&lt;/a&gt;.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-emr-serverless/",
-      "publishedAt": "2026-11-17T22:48:00.000Z",
-      "updatedAt": "2026-11-17T22:48:00.000Z",
-      "categories": [
-        "Amazon Emr",
-        "Analytics"
-      ],
-      "services": [
-        "EMR"
-      ],
-      "tags": [
-        "amazon emr",
-        "analytics",
-        "emr"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "b58518e35472492e",
-      "title": "Amazon EMR 8.2 is now available",
-      "description": "Amazon EMR 8.2 is now available with new features across Amazon EMR on EC2, Amazon EMR on EKS, and Amazon EMR Serverless. This release upgrades Apache Spark to 4.1.3, Apache Iceberg to 1.11.0, and Delta Lake to 4.2.0, and it is designated a Long Term Support (LTS) release. This release makes it easier to run secure, governed analytics at scale — you can now write to the same Delta Lake table on Amazon S3 from multiple clusters concurrently, refresh Iceberg materialized views incrementally, and propagate end-user identity from Spark jobs and interactive sessions all the way to AWS Lake Formatio",
-      "descriptionHtml": "&lt;p&gt;Amazon EMR 8.2 is now available with new features across Amazon EMR on EC2, Amazon EMR on EKS, and Amazon EMR Serverless. This release upgrades Apache Spark to 4.1.3, Apache Iceberg to 1.11.0, and Delta Lake to 4.2.0, and it is designated a Long Term Support (LTS) release. This release makes it easier to run secure, governed analytics at scale — you can now write to the same Delta Lake table on Amazon S3 from multiple clusters concurrently, refresh Iceberg materialized views incrementally, and propagate end-user identity from Spark jobs and interactive sessions all the way to AWS Lake Formation and Amazon S3 so access is authorized and audited as the original user.&lt;/p&gt; \n&lt;p&gt;Amazon EMR 8.2 expands governance and performance across all three deployment options. New features include concurrent Delta Lake writes using Amazon S3 conditional writes (no DynamoDB log store required), and Lake Formation fine-grained access control (FGAC) now covers materialized views, governed user-defined functions, more Iceberg operations, and a broader set of Spark SQL features. The release also adds OpenLineage-based lineage capture to the AWS Glue Data Catalog and trusted identity propagation for steps and sessions. With EMR 8.2, data engineers can now precompute each pipeline stage as an Iceberg materialized view in SQL. Each materialized view refreshes only the changes instead of recomputing the entire source table across projections, inner joins, filters and SUM, COUNT aggregations. Specific to EMR on EC2, this release adds Spark Connect support on multi-primary clusters, along with Secret Agent improvements that cut user-provisioning latency by up to 97% under high concurrency. On EMR Serverless, new scaling profiles for Spark (performance-optimized, balanced, or cost-optimized) let you tune how quickly executors scale, and applications can now run Lake Formation-governed Glue UDFs. On EMR on EKS, the Spark Operator is upgraded to version 2 (based on open-source Spark Operator 2.5.0).&lt;/p&gt; \n&lt;p&gt;Amazon EMR 8.2 is available in all AWS Regions where Amazon EMR is available. To learn more, see the &lt;a href=\"https://docs.aws.amazon.com/emr/latest/EMR-Serverless-UserGuide/release-version-emr-spark-8.2.0.html\"&gt;&lt;u&gt;Amazon EMR 8.2 Release Guide&lt;/u&gt;&lt;/a&gt; for EMR on EC2, the &lt;a href=\"https://docs.aws.amazon.com/emr/latest/EMR-Serverless-UserGuide/release-version-emr-spark-8.2.0.html\"&gt;&lt;u&gt;EMR Serverless release notes&lt;/u&gt;&lt;/a&gt;, and the &lt;a href=\"https://docs.aws.amazon.com/emr/latest/EMR-on-EKS-DevelopmentGuide/emr-eks-spark-8.2.0.html\"&gt;&lt;u&gt;EMR on EKS release notes&lt;/u&gt;&lt;/a&gt;, or get started by creating a cluster from the &lt;a href=\"https://console.aws.amazon.com/emr\"&gt;&lt;u&gt;Amazon EMR console&lt;/u&gt;&lt;/a&gt;.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-emr-8.2/",
-      "publishedAt": "2026-11-17T22:25:00.000Z",
-      "updatedAt": "2026-11-17T22:25:00.000Z",
-      "categories": [
-        "Amazon Emr",
-        "Analytics"
-      ],
-      "services": [
-        "EMR"
-      ],
-      "tags": [
-        "amazon emr",
-        "analytics",
-        "emr"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "7556f3f0025e1149",
-      "title": "Introducing the Apache Spark Optimization Agent for Amazon EMR Serverless",
-      "description": "Amazon EMR Serverless now offers the Apache Spark optimization agent, which analyzes completed Spark job runs and delivers cost and performance optimization recommendations in seconds. You can select a cost or performance goal, and the agent returns specific configuration changes with the telemetry evidence and plain-language reasoning behind each suggestion. The agent can analyze a single run or compare it against a known-good baseline to pinpoint what changed. You access it from the EMR Serverless console or through the SageMaker Unified Studio MCP Server. The agent takes the job's configura",
-      "descriptionHtml": "&lt;p&gt;Amazon EMR Serverless now offers the Apache Spark optimization agent, which analyzes completed Spark job runs and delivers cost and performance optimization recommendations in seconds. You can select a cost or performance goal, and the agent returns specific configuration changes with the telemetry evidence and plain-language reasoning behind each suggestion. The agent can analyze a single run or compare it against a known-good baseline to pinpoint what changed. You access it from the EMR Serverless console or through the SageMaker Unified Studio MCP Server.&lt;/p&gt; \n&lt;p&gt;The agent takes the job's configuration, logs, and Spark telemetry together with your chosen intent and returns recommendations computed by a deterministic recommendation engine. The engine reads all job artifacts together to identify what is driving runtime and cost: too little parallelism, a skewed join key, memory pressure forcing spill, idle executors, or capacity provisioned beyond what the job uses. The configurations the engine targets are the settings most commonly tuned across millions of Spark jobs running on AWS. When cost and performance trade off, the recommendation improves the metric you asked for while keeping degradation of the other within defined limits. The engine also evaluates a best practices checklist covering platform-level improvements such as upgrading to a newer Spark version or using Graviton processors. Each recommendation is labeled by the surface it modifies: infrastructure, Spark configuration, code, or data layout. Data engineers can also use the agent during development to tune configurations before promoting to production. All access is authenticated with AWS IAM and logged in AWS CloudTrail.&lt;/p&gt; \n&lt;p&gt;The Apache Spark Optimization Agent is available at no additional charge in all Regions where EMR Serverless is available, except GovCloud (US) and China Regions, for EMR release versions 7.6 and later. To get started, see &lt;a href=\"https://docs.aws.amazon.com/emr/latest/ReleaseGuide/spark-optimization-agent.html\"&gt;Apache Spark Optimization Agent for Amazon EMR Serverless&lt;/a&gt;.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/apache-spark-optimization-agent/",
-      "publishedAt": "2026-11-17T22:25:00.000Z",
-      "updatedAt": "2026-11-17T22:25:00.000Z",
-      "categories": [
-        "Analytics",
-        "Amazon Emr"
-      ],
-      "services": [
-        "EMR"
-      ],
-      "tags": [
-        "analytics",
-        "amazon emr",
-        "emr"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "1871856fc0f56e9a",
-      "title": "AWS Transform now accelerates migration deals for Migration Acceleration Program (MAP) benefits",
-      "description": "AWS Partners can now expedite Migration Acceleration Program (MAP) deals, from qualification to incentive payout, with an end-to-end agentic workflow in AWS Transform. Partners can manage the full MAP lifecycle without leaving AWS Transform, including deal qualification, funding approvals, agreement execution, migration planning and execution, resource tagging, and incentive disbursement. Previously, Partners had to switch between separate systems for opportunity discovery, assessments, deal qualification, funding approvals, agreement execution, resource tagging, and incentive disbursement. Th",
-      "descriptionHtml": "&lt;p&gt;AWS Partners can now expedite Migration Acceleration Program (MAP) deals, from qualification to incentive payout, with an end-to-end agentic workflow in AWS Transform. Partners can manage the full MAP lifecycle without leaving AWS Transform, including deal qualification, funding approvals, agreement execution, migration planning and execution, resource tagging, and incentive disbursement.&lt;/p&gt;\n&lt;p&gt;Previously, Partners had to switch between separate systems for opportunity discovery, assessments, deal qualification, funding approvals, agreement execution, resource tagging, and incentive disbursement. This fragmentation, along with manual handoffs between steps, led to longer qualification cycles.&lt;/p&gt;\n&lt;p&gt;Now, with the agentic MAP experience in AWS Transform, Partners connect their AWS Partner Central account and invite customers into the same engagement. Partners start by scoping customer environments with the built-in agentic discovery tool, or by importing data from RVTools or AWS-validated ISV tools listed in AWS Marketplace. AWS Transform then combines this discovery data with opportunity details from APN Customer Engagements (ACE) to automatically qualify Partner-initiated opportunities in a guided flow, so Partners get eligibility decisions sooner and close deals faster. As the migration progresses, MAP resource tags are applied automatically, and Partner cash and customer credits are disbursed based on actual usage data. Throughout, customers get shared, real-time visibility into migration projects alongside their Partner.&lt;/p&gt;\n&lt;p&gt;AWS Transform with integrated MAP is now available in all &lt;a href=\"https://docs.aws.amazon.com/transform/latest/userguide/regions.html\" target=\"_blank\"&gt;AWS Regions where AWS Transform is supported&lt;/a&gt;. To learn more, visit the &lt;a href=\"https://aws.amazon.com/migration-acceleration-program/\"&gt;AWS Migration Acceleration Program (MAP)&lt;/a&gt; page. Partners can get started with the &lt;a href=\"https://us-east-1.console.aws.amazon.com/partnercentral/content/guidedetails/6955b492-4e51-4de6-9da9-c92f2e2920f8?region=us-east-1\" target=\"_blank\"&gt;AWS Partner Central user guide&lt;/a&gt; (login required) or by contacting their Partner Development Manager. Customers can contact their AWS account team or AWS Partner.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/map-integration-with-aws-transform/",
-      "publishedAt": "2026-11-17T22:00:00.000Z",
-      "updatedAt": "2026-11-17T22:00:00.000Z",
-      "categories": [
-        "AWS Marketplace",
-        "Migration",
-        "Partner"
-      ],
-      "services": [],
-      "tags": [
-        "aws marketplace",
-        "migration",
-        "partner"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "40b41b954a094ace",
-      "title": "Amazon EC2 C8gn instances are now available in AWS Israel (Tel Aviv) region",
-      "description": "Starting today, Amazon Elastic Compute Cloud (Amazon EC2) C8gn instances, powered by the latest-generation AWS Graviton4 processors, are available in the AWS Israel (Tel Aviv) region. The C8gn instances provide up to 30% better compute performance than Graviton3-based Amazon EC2 C7gn instances. Amazon EC2 C8gn instances feature the latest 6th generation AWS Nitro Cards, and offer up to 600 Gbps network bandwidth, the highest network bandwidth among network optimized EC2 instances. Take advantage of the enhanced networking capabilities of C8gn to scale performance and throughput, while optimizi",
-      "descriptionHtml": "&lt;p&gt;Starting today, Amazon Elastic Compute Cloud (Amazon EC2) C8gn instances, powered by the latest-generation AWS Graviton4 processors, are available in the AWS Israel (Tel Aviv) region. The C8gn instances provide up to 30% better compute performance than Graviton3-based Amazon EC2 C7gn instances. Amazon EC2 C8gn instances feature the latest 6th generation AWS Nitro Cards, and offer up to 600 Gbps network bandwidth, the highest network bandwidth among network optimized EC2 instances.&amp;nbsp;&lt;/p&gt; \n&lt;p&gt;Take advantage of the enhanced networking capabilities of C8gn to scale performance and throughput, while optimizing the cost of running network-intensive workloads such as network virtual appliances, data analytics, CPU-based artificial intelligence and machine learning (AI/ML) inference.&amp;nbsp;&lt;/p&gt; \n&lt;p&gt;For increased scalability, C8gn instances offer instance sizes up to 48xlarge, up to 384 GiB of memory, and up to 120 Gbps of bandwidth to Amazon Elastic Block Store (EBS). C8gn instances support Elastic Fabric Adapter (EFA) networking on the 16xlarge, 24xlarge, 48xlarge, metal-24xl, and metal-48xl sizes, which enables lower latency and improved cluster performance for workloads deployed on tightly coupled clusters.&amp;nbsp;&lt;/p&gt; \n&lt;p&gt;C8gn instances are available in the following AWS Regions: US East (N. Virginia, Ohio), US West (Oregon, N.California), Europe (Frankfurt, Stockholm, Ireland, London, Spain, Zurich, Milan, Paris), Asia Pacific (Singapore, Malaysia, Sydney, Thailand, Mumbai, Seoul, Melbourne, Jakarta, Hyderabad, Tokyo, Hong Kong), Middle East (UAE), Israel (Tel Aviv), Africa (Cape Town), Canada West (Calgary, Central), South America (Sao Paulo), AWS GovCloud (US-East, US-West).&lt;br&gt; &amp;nbsp;&lt;br&gt; To learn more, see &lt;a href=\"https://aws.amazon.com/ec2/instance-types/c8g/\"&gt;Amazon C8gn Instances&lt;/a&gt;. To begin your Graviton journey, visit the &lt;a href=\"https://aws.amazon.com/ec2/graviton/level-up-with-graviton/\"&gt;Level up your compute with AWS Graviton page&lt;/a&gt;. To get started, see &lt;a href=\"https://console.aws.amazon.com/\"&gt;AWS Management Console&lt;/a&gt;, &lt;a href=\"https://aws.amazon.com/cli/\"&gt;AWS Command Line Interface (AWS CLI)&lt;/a&gt;, and &lt;a href=\"https://docs.aws.amazon.com/AWSJavaScriptSDK/latest/AWS/EC2.html\"&gt;AWS SDKs&lt;/a&gt;.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ec2-c8gn/",
-      "publishedAt": "2026-11-17T22:00:00.000Z",
-      "updatedAt": "2026-11-17T22:00:00.000Z",
-      "categories": [
-        "Compute",
-        "Networking"
-      ],
-      "services": [
-        "EC2"
-      ],
-      "tags": [
-        "compute",
-        "networking",
-        "ec2"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "e8b7363bc1201ee6",
-      "title": "Amazon EC2 C8ine instances are now available in AWS Europe (Ireland) region",
-      "description": "Starting today, Amazon Elastic Compute Cloud (Amazon EC2) C8ine instances are available in the AWS Europe (Ireland) region. C8ine instances are powered by custom sixth generation Intel Xeon Scalable processors, available only on AWS. These instances feature the latest sixth generation AWS Nitro cards, delivering up to 43% higher performance compared to previous generation C6in instances. C8ine instances offer up to 2.5 times higher packet performance per vCPU versus prior generation network optimized instances, providing up to 2x higher network throughput for traffic going through Internet gat",
-      "descriptionHtml": "&lt;p&gt;Starting today, Amazon Elastic Compute Cloud (Amazon EC2) C8ine instances are available in the AWS Europe (Ireland) region. C8ine instances are powered by custom sixth generation Intel Xeon Scalable processors, available only on AWS. These instances feature the latest sixth generation AWS Nitro cards, delivering up to 43% higher performance compared to previous generation C6in instances.&lt;/p&gt; \n&lt;p&gt;C8ine instances offer up to 2.5 times higher packet performance per vCPU versus prior generation network optimized instances, providing up to 2x higher network throughput for traffic going through Internet gateways compared to existing C6in network optimized instances. C8ine instances are designed for security and network virtual appliances, including virtual firewalls, load balancers, and Telco 5G UPF workloads.&lt;/p&gt; \n&lt;p&gt;Amazon EC2 C8ine instances are available in US East (N. Virginia), US West (Oregon), Asia Pacific (Tokyo), and Europe (Ireland, Frankfurt) regions. C8ine instances are available via Savings Plans, On-Demand, and Spot instances. For more information, visit the &lt;a href=\"https://aws.amazon.com/ec2/instance-types/c8i/\"&gt;Amazon EC2 C8i instance&lt;/a&gt; pages.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ec2-c8ine",
-      "publishedAt": "2026-11-17T22:00:00.000Z",
-      "updatedAt": "2026-11-17T22:00:00.000Z",
-      "categories": [
-        "Networking",
-        "Compute"
-      ],
-      "services": [
-        "EC2"
-      ],
-      "tags": [
-        "networking",
-        "compute",
-        "ec2"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "3a5cf3ae11d19f1c",
-      "title": "Amazon ECR now supports global authentication tokens for private registries",
-      "description": "Amazon Elastic Container Registry (Amazon ECR) now supports global authentication tokens for private registries. Previously, you needed to request a separate authentication token in each AWS Region where you push or pull container images. Now, you can request a single token from the AWS Sign-In CreateBearerToken API and use it across all ECR private registries in the same AWS partition. Teams that run proxy services to route container pulls across Regions, a common pattern for optimizing latency or availability, previously had to request, refresh, and coordinate a separate token for every Regi",
-      "descriptionHtml": "&lt;p&gt;Amazon Elastic Container Registry (Amazon ECR) now supports global authentication tokens for private registries. Previously, you needed to request a separate authentication token in each AWS Region where you push or pull container images. Now, you can request a single token from the AWS Sign-In CreateBearerToken API and use it across all ECR private registries in the same AWS partition.&lt;/p&gt; \n&lt;p&gt;Teams that run proxy services to route container pulls across Regions, a common pattern for optimizing latency or availability, previously had to request, refresh, and coordinate a separate token for every Region behind the proxy. With global tokens, the proxy manages one token for all Regions in the AWS partition. Global tokens are valid for 12 hours by default, but can be configured to be as low as 5 minutes. These tokens work with the Docker CLI, and the Amazon ECR Docker Credential Helper. Existing regional authentication tokens continue to work as before.&lt;/p&gt; \n&lt;p&gt;Global authentication tokens are available in all commercial AWS Regions where Amazon ECR is supported. To learn more, see Private registry authentication in the &lt;a href=\"https://docs.aws.amazon.com/AmazonECR/latest/userguide/registry_auth.html\"&gt;Amazon ECR User Guide&lt;/a&gt;.&amp;nbsp;&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/global-authentication-amazon-ecr",
-      "publishedAt": "2026-11-17T21:37:00.000Z",
-      "updatedAt": "2026-11-17T21:37:00.000Z",
-      "categories": [
-        "Containers",
-        "Amazon Ecr"
-      ],
-      "services": [
-        "ECR"
-      ],
-      "tags": [
-        "containers",
-        "amazon ecr",
-        "ecr"
       ],
       "isNew": true
     }
