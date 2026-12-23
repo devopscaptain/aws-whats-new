@@ -1,7 +1,155 @@
 {
-  "lastUpdated": "2026-12-22T15:36:29.505Z",
+  "lastUpdated": "2026-12-23T15:33:40.794Z",
   "itemCount": 500,
   "items": [
+    {
+      "id": "bdcad7ef360c846e",
+      "title": "AWS Account Management now supports self-service account reopening",
+      "description": "Today, AWS Account Management announces self-service account reopening for AWS accounts. You can now reopen a standalone, management, or member account that you closed yourself, during the post-closure period. Previously, you needed to contact AWS Support to reopen a closed account. To reopen an account, sign in as the root user and choose Reopen account on the Account page of the AWS Management Console. If the account has a linked AWS GovCloud (US) account, the AWS GovCloud (US) account also reopens. Users with the required permissions in the management account can attach a service control po",
+      "descriptionHtml": "&lt;p&gt;Today, AWS Account Management announces self-service account reopening for AWS accounts. You can now reopen a standalone, management, or member account that you closed yourself, during the post-closure period. Previously, you needed to &lt;a&gt;&lt;/a&gt;&lt;a&gt;contact&amp;nbsp;&lt;/a&gt;AWS Support to reopen a closed account.&lt;/p&gt; \n&lt;p&gt;To reopen an account, sign in as the root user and choose Reopen account on the Account page of the AWS Management Console. If the account has a linked AWS GovCloud (US) account, the AWS GovCloud (US) account also reopens.&lt;/p&gt; \n&lt;p&gt;Users with the required permissions in the management account can attach a service control policy (SCP) to prevent member accounts from reopening themselves. If a member account was closed from the management account, contact AWS Support from the management account to reopen it.&lt;br&gt; To learn more, see &lt;a href=\"https://docs.aws.amazon.com/accounts/latest/reference/manage-acct-reopening.html\"&gt;Reopen an AWS account&lt;/a&gt; in the AWS Account Management Reference Guide.&lt;/p&gt; \n&lt;p&gt;Self-service account reopening is available in all AWS Regions except the AWS GovCloud (US) Regions and the China Regions.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-account-management-self-service-reopening/",
+      "publishedAt": "2026-12-23T00:49:00.000Z",
+      "updatedAt": "2026-12-23T00:49:00.000Z",
+      "categories": [
+        "AWS Account Billing"
+      ],
+      "services": [],
+      "tags": [
+        "aws account billing"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "aec60bddfdd2fbd3",
+      "title": "Amazon S3 Tables now support writing rows directly into Apache Iceberg tables in 9 additional AWS Regions",
+      "description": "You can now stream rows directly into Apache Iceberg tables in Amazon S3 Tables in 9 additional AWS Regions: US West (N. California), Canada (Central), Asia Pacific (Hong Kong, Hyderabad, Malaysia, Osaka, Thailand), and Europe (Milan, Spain). With direct streaming ingestion, your applications, devices, and services can write rows to Iceberg tables with a single API call, without running ingestion infrastructure. For workloads that require near real-time data freshness, the PutRows API can lower costs by up to 80% compared to building and managing your own streaming ingestion. You can send rows",
+      "descriptionHtml": "&lt;p&gt;You can now stream rows directly into Apache Iceberg tables in Amazon S3 Tables in 9 additional AWS Regions: US West (N. California), Canada (Central), Asia Pacific (Hong Kong, Hyderabad, Malaysia, Osaka, Thailand), and Europe (Milan, Spain).&lt;/p&gt; \n&lt;p&gt;With direct streaming ingestion, your applications, devices, and services can write rows to Iceberg tables with a single API call, without running ingestion infrastructure. For workloads that require near real-time data freshness, the PutRows API can lower costs by up to 80% compared to building and managing your own streaming ingestion. You can send rows in JSON or Avro OCF format, and any number of producers can write to the same table at once. S3 Tables validate every row against your table schema, write your rows into Parquet format, and compact files automatically. Rows become queryable in about a minute by any Iceberg-compatible engine, including Amazon Athena, Amazon Redshift, Apache Spark, and DuckDB.&lt;/p&gt; \n&lt;p&gt;To see where direct streaming ingestion is available, visit the S3 Tables &lt;a href=\"https://docs.aws.amazon.com/AmazonS3/latest/userguide/s3-tables-putrows-setting-up.html#s3-tables-putrows-considerations\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;documentation&lt;/a&gt;. You can get started using the AWS CLI, AWS SDKs, or the S3 Tables API. For pricing details, visit the &lt;a href=\"https://aws.amazon.com/s3/pricing/\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;S3 pricing page&lt;/a&gt;. To learn more, visit the S3 Tables &lt;a href=\"https://aws.amazon.com/s3/features/tables/\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;overview page&lt;/a&gt; and &lt;a href=\"https://docs.aws.amazon.com/AmazonS3/latest/userguide/s3-tables.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;documentation&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-tables-direct-streaming-ingestion-additional-regions/",
+      "publishedAt": "2026-12-22T20:00:00.000Z",
+      "updatedAt": "2026-12-22T20:00:00.000Z",
+      "categories": [
+        "Amazon S3",
+        "Storage"
+      ],
+      "services": [
+        "S3"
+      ],
+      "tags": [
+        "amazon s3",
+        "storage",
+        "s3"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "0d9cc95f814a0ea1",
+      "title": "Amazon Cognito now supports shared managed login branding",
+      "description": "Amazon Cognito now supports assigning one managed login branding style and one set of terms documents to multiple application clients (app clients) in a user pool. Amazon Cognito helps you add sign-up, sign-in, and access control to your web applications, mobile applications, and AI agents. Managed login gives you ready-to-use authentication pages that Cognito hosts and secures, and you can customize them to match your application without building your own UI. Previously, each style and each set of terms documents belonged to a single app client, which meant copying the same settings for every",
+      "descriptionHtml": "&lt;p&gt;&lt;a href=\"https://aws.amazon.com/cognito/\"&gt;Amazon Cognito&lt;/a&gt; now supports assigning one managed login branding style and one set of terms documents to multiple application clients (app clients) in a user pool. Amazon Cognito helps you add sign-up, sign-in, and access control to your web applications, mobile applications, and AI agents. Managed login gives you ready-to-use authentication pages that Cognito hosts and secures, and you can customize them to match your application without building your own UI. Previously, each style and each set of terms documents belonged to a single app client, which meant copying the same settings for every app client and deleting a style to change an app client's branding.&lt;/p&gt; \n&lt;p&gt;Now you can create a style once, assign it to up to 100 app clients, and update it once for all of them. For example, a company with separate web, mobile, and partner app clients can keep one brand across all three. Terms of use and privacy policy documents work the same way, and you can switch an app client to a different style or set of terms documents without deleting the existing branding style.&lt;/p&gt; \n&lt;p&gt;Shared branding styles and terms documents are available in all &lt;a href=\"https://aws.amazon.com/about-aws/global-infrastructure/regional-product-services/\"&gt;AWS Regions&lt;/a&gt; where Amazon Cognito managed login is available. You can assign them with the &lt;a href=\"https://console.aws.amazon.com/cognito/home\"&gt;Amazon Cognito console&lt;/a&gt;, &lt;a href=\"https://docs.aws.amazon.com/cognito-user-identity-pools/latest/APIReference/API_AssociateManagedLoginBranding.html\"&gt;API&lt;/a&gt;, AWS CLI, AWS SDKs, and AWS CloudFormation. To learn more, see &lt;a href=\"https://docs.aws.amazon.com/cognito/latest/developerguide/managed-login-branding.html\"&gt;Apply branding to managed login pages&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/cognito-shared-branding/",
+      "publishedAt": "2026-12-22T19:00:00.000Z",
+      "updatedAt": "2026-12-22T19:00:00.000Z",
+      "categories": [
+        "Security Identity And Compliance",
+        "Amazon Cognito"
+      ],
+      "services": [
+        "Cognito"
+      ],
+      "tags": [
+        "security identity and compliance",
+        "amazon cognito",
+        "cognito"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "8dcfb70fa3aa2e02",
+      "title": "Amazon S3 Files is now available in the AWS European Sovereign Cloud",
+      "description": "Amazon S3 Files is now available in the AWS European Sovereign Cloud. S3 Files delivers a shared file system that connects any AWS compute resource directly with your data in Amazon S3. That means file-based applications, agents, and teams can now access and work with your S3 data as a file system using the tools they already depend on. Built using Amazon EFS, S3 Files gives you the performance and simplicity of a file system with the scalability, durability, and cost-effectiveness of S3. For a full list of AWS Regions where Amazon S3 Files is available, visit the AWS Capabilities tool . To le",
+      "descriptionHtml": "&lt;p&gt;Amazon S3 Files is now available in the AWS European Sovereign Cloud. S3 Files delivers a shared file system that connects any AWS compute resource directly with your data in Amazon S3. That means file-based applications, agents, and teams can now access and work with your S3 data as a file system using the tools they already depend on. Built using Amazon EFS, S3 Files gives you the performance and simplicity of a file system with the scalability, durability, and cost-effectiveness of S3.&lt;/p&gt; \n&lt;p&gt;For a full list of AWS Regions where Amazon S3 Files is available, visit the &lt;a href=\"https://builder.aws.com/build/capabilities\"&gt;AWS Capabilities tool&lt;/a&gt;. To learn more, visit the &lt;a href=\"https://aws.amazon.com/s3/features/files/\"&gt;product&lt;/a&gt; and &lt;a href=\"https://docs.aws.amazon.com/AmazonS3/latest/userguide/s3-files.html\"&gt;documentation&lt;/a&gt; pages.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-files-european-sovereign-cloud/",
+      "publishedAt": "2026-12-22T18:24:00.000Z",
+      "updatedAt": "2026-12-22T18:24:00.000Z",
+      "categories": [],
+      "services": [
+        "S3"
+      ],
+      "tags": [
+        "s3"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "e086d262277ffbc0",
+      "title": "Amazon RDS for PostgreSQL announces Extended Support minor versions 13.23-rds.20261112 ,12.22-rds.20261113, and 11.22-rds.20261202",
+      "description": "Amazon Relational Database Service (RDS) for PostgreSQL announces Amazon RDS Extended Support minor versions 13.23-rds.20261112 ,12.22-rds.20261113, and 11.22-rds.20261202. Amazon RDS Extended Support provides up to three additional years of fixes for critical Common Vulnerabilities and Exposures (CVE) and bugs beyond a major version's end of standard support date, giving you more time to upgrade to a new major version. You can upgrade your database using Amazon RDS Blue/Green Deployments , in-place upgrade, or restore from a snapshot. Learn more about performing version upgrades in the Amazon",
+      "descriptionHtml": "&lt;p&gt;&lt;a href=\"https://aws.amazon.com/rds/postgresql/\" target=\"_blank\"&gt;Amazon Relational Database Service (RDS) for PostgreSQL&lt;/a&gt; announces Amazon RDS Extended Support minor versions 13.23-rds.20261112 ,12.22-rds.20261113, and 11.22-rds.20261202.&lt;/p&gt; \n&lt;p&gt;&lt;a href=\"https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/extended-support.html\" target=\"_blank\"&gt;Amazon RDS Extended Support&lt;/a&gt; provides up to three additional years of fixes for critical Common Vulnerabilities and Exposures (CVE) and bugs beyond a major version's end of standard support date, giving you more time to upgrade to a new major version.&lt;/p&gt; \n&lt;p&gt;You can upgrade your database using &lt;a href=\"https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/blue-green-deployments.html\" target=\"_blank\"&gt;Amazon RDS Blue/Green Deployments&lt;/a&gt;, in-place upgrade, or restore from a snapshot. Learn more about performing version upgrades in the &lt;a href=\"https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_UpgradeDBInstance.PostgreSQL.html\" target=\"_blank\"&gt;Amazon RDS for PostgreSQL User Guide&lt;/a&gt;.&lt;/p&gt; \n&lt;p&gt;Amazon RDS for PostgreSQL makes it simple to set up, operate, and scale PostgreSQL deployments in the cloud. Create or update a fully managed Amazon RDS database in the &lt;a href=\"https://console.aws.amazon.com/rds/\" target=\"_blank\"&gt;Amazon RDS Management Console&lt;/a&gt; or by using the AWS Command Line Interface (AWS CLI).&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-postgresql-extended-support/",
+      "publishedAt": "2026-12-22T17:00:00.000Z",
+      "updatedAt": "2026-12-22T17:00:00.000Z",
+      "categories": [
+        "Amazon Rds",
+        "Databases"
+      ],
+      "services": [
+        "RDS"
+      ],
+      "tags": [
+        "amazon rds",
+        "databases",
+        "rds"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "798d91dbe0d0a998",
+      "title": "Amazon RDS Custom now supports the latest Cumulative Update and GDR updates for Microsoft SQL Server",
+      "description": "Amazon Relational Database Service (Amazon RDS) Custom for SQL Server now supports the latest Cumulative Updates (CU) and General Distribution Release (GDR) updates for Microsoft SQL Server. This release includes support for SQL Server 2019 CU32+GDR KB5132745 (RDS version 15.00.4510.2.v1) and SQL Server 2022 CU27+GDR KB5129300 (RDS version 16.00.4315.2.v1). For additional information on the improvements and fixes included in these updates, see Microsoft documentation for KB5132745 and KB5129300. You can upgrade your Amazon RDS Custom for SQL Server instances to apply these recommended updates ",
+      "descriptionHtml": "&lt;p&gt;&lt;a href=\"https://aws.amazon.com/rds/custom/\" target=\"_blank\"&gt;Amazon Relational Database Service (Amazon RDS) Custom for SQL Server&lt;/a&gt; now supports the latest Cumulative Updates (CU) and General Distribution Release (GDR) updates for Microsoft SQL Server. This release includes support for SQL Server 2019 CU32+GDR &lt;a href=\"https://support.microsoft.com/en-us/help/5132745\" target=\"_blank\"&gt;KB5132745&lt;/a&gt; (RDS version 15.00.4510.2.v1) and SQL Server 2022 CU27+GDR &lt;a href=\"https://support.microsoft.com/en-us/help/5129300\" target=\"_blank\"&gt;KB5129300&lt;/a&gt; (RDS version 16.00.4315.2.v1). &lt;/p&gt; \n&lt;p&gt;For additional information on the improvements and fixes included in these updates, see Microsoft documentation for KB5132745 and KB5129300. You can upgrade your Amazon RDS Custom for SQL Server instances to apply these recommended updates using Amazon RDS Management Console, or by using the AWS SDK or CLI. To learn more about upgrading your database instances, see &lt;a href=\"https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/custom-upgrading-sqlserver.html\" target=\"_blank\"&gt;Amazon RDS Custom User Guide&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-custom-supports-latest-cumulative-update-gdr-microsoft-sql-server/",
+      "publishedAt": "2026-12-22T08:30:00.000Z",
+      "updatedAt": "2026-12-22T08:30:00.000Z",
+      "categories": [
+        "Amazon Rds For Sql Server",
+        "Databases"
+      ],
+      "services": [
+        "RDS"
+      ],
+      "tags": [
+        "amazon rds for sql server",
+        "databases",
+        "rds"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "f857c06e2f4898c3",
+      "title": "AWS Organizations now protects primary email with multi-party approval",
+      "description": "AWS Organizations now supports Multi-party approval for changes to the primary email address of your organizations’s management account. Until now, only the root user could change this email address, so whoever held the root user credentials could change it alone. With this launch, customers can initiate the change of the primary email address from the root user or IAM role with the appropriate permissions, configure an approval team of AWS IAM Identity Center users, and require multiple approvals before the primary email address is updated. By enabling multi-party approval for primary email p",
+      "descriptionHtml": "&lt;p&gt;AWS Organizations now supports Multi-party approval for changes to the primary email address of your organizations’s management account. Until now, only the root user could change this email address, so whoever held the root user credentials could change it alone. With this launch, customers can initiate the change of the primary email address from the root user or IAM role with the appropriate permissions, configure an approval team of AWS IAM Identity Center users, and require multiple approvals before the primary email address is updated.&lt;/p&gt; \n&lt;p&gt;By enabling multi-party approval for primary email protection, the requester initiating the change will verify the email and the Multi-party approval will automatically start an approval session, notifying the approval team. If the approval team approves the request, the change takes effect automatically; if the team doesn't approve within 24 hours, the primary email address stays the same. This native AWS solution provides audit trails of all approval requests and actions, reducing reliance on external security tools while following AWS best practices of least privilege.&lt;/p&gt; \n&lt;p&gt;This feature is available in all AWS commercial regions at no additional cost.&amp;nbsp;&lt;/p&gt; \n&lt;p&gt;To learn more, visit the &lt;a href=\"https://docs.aws.amazon.com/mpa/latest/userguide/what-is.html\"&gt;AWS Multi-party approval documentation&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/multi-party-approval-primary-email/",
+      "publishedAt": "2026-12-22T08:00:00.000Z",
+      "updatedAt": "2026-12-22T08:00:00.000Z",
+      "categories": [
+        "Security Identity And Compliance",
+        "AWS Organizations",
+        "AWS Iam Identity Center"
+      ],
+      "services": [
+        "IAM",
+        "Organizations"
+      ],
+      "tags": [
+        "security identity and compliance",
+        "aws organizations",
+        "aws iam identity center",
+        "iam",
+        "organizations"
+      ],
+      "isNew": true
+    },
     {
       "id": "f509c0d7f516f4a7",
       "title": "Amazon VPC now supports custom rule limits for individual security groups",
@@ -35,6 +183,25 @@
       "tags": [
         "media services",
         "aws deadline cloud"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "3da18ca81be2171b",
+      "title": "AWS Network Security Manager is now available in AWS GovCloud (US) Regions",
+      "description": "Today, AWS announces the general availability of AWS Network Security Manager in AWS GovCloud (US). Network Security Manager features always-on security deployment automation that applies AWS WAF, and AWS Shield security protection to Internet facing assets like AWS Application Load Balancer. This automated approach helps security teams deploy and manage WAF rules and AWS Shield Advanced protections efficiently, ensuring consistent security posture across targeted accounts and resources. Teams can centrally manage security policies, automatically detect configuration drift, and apply remediati",
+      "descriptionHtml": "&lt;p&gt;Today, AWS announces the general availability of AWS Network Security Manager in AWS GovCloud (US).&lt;br&gt; &lt;br&gt; Network Security Manager features always-on security deployment automation that applies AWS WAF, and AWS Shield security protection to Internet facing assets like AWS Application Load Balancer. This automated approach helps security teams deploy and manage WAF rules and AWS Shield Advanced protections efficiently, ensuring consistent security posture across targeted accounts and resources. Teams can centrally manage security policies, automatically detect configuration drift, and apply remediation by reducing the operational overhead of manual security management while maintaining comprehensive protection.&lt;br&gt; &lt;br&gt; To see which regions AWS Network Security Manager is available in, visit the &lt;a href=\"https://aws.amazon.com/about-aws/global-infrastructure/regional-product-services/\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;AWS Region Table&lt;/a&gt;. For pricing information, visit the &lt;a href=\"https://aws.amazon.com/network-security-manager/pricing/\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;AWS Network Security Manager Pricing page&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/network-security-mgr-govcloud",
+      "publishedAt": "2026-12-21T23:00:00.000Z",
+      "updatedAt": "2026-12-21T23:00:00.000Z",
+      "categories": [
+        "Security Identity And Compliance",
+        "AWS Govcloud Us"
+      ],
+      "services": [],
+      "tags": [
+        "security identity and compliance",
+        "aws govcloud us"
       ],
       "isNew": true
     },
@@ -1560,7 +1727,7 @@
         "ecs",
         "ebs"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "733d7594aaf08c1d",
@@ -1592,7 +1759,7 @@
         "macie",
         "security hub"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "53063e295bc67573",
@@ -1614,7 +1781,7 @@
         "iam",
         "iam identity center"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "fcbef28c044732d0",
@@ -1636,7 +1803,7 @@
         "management and governance",
         "cloudwatch"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "3f7eeaf8399f5b75",
@@ -1690,7 +1857,7 @@
         "dynamodb",
         "elasticache"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "5c98ca0221c1bb3d",
@@ -1712,7 +1879,7 @@
         "artificial intelligence",
         "s3"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "6491331f1b4466f2",
@@ -1731,7 +1898,7 @@
         "security identity and compliance",
         "aws private certificate authority"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "94a2cf5b91bcc081",
@@ -1757,7 +1924,7 @@
         "contact center",
         "connect"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "fc8d78442ffc0922",
@@ -1783,7 +1950,7 @@
         "business productivity",
         "connect"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "b065c51ad66beba2",
@@ -1805,7 +1972,7 @@
         "artificial intelligence",
         "iam"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "2cebfa2c4edd429a",
@@ -1827,7 +1994,7 @@
         "amazon connect",
         "connect"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "c165c957327503a7",
@@ -1851,7 +2018,7 @@
         "direct connect",
         "connect"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "d8348d802a8ad156",
@@ -1872,7 +2039,7 @@
         "aws deadline cloud",
         "compute"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "112a99919d62ee8a",
@@ -10748,163 +10915,6 @@
         "aws network firewall",
         "networking and content delivery"
       ],
-      "isNew": true
-    },
-    {
-      "id": "d59de1d9942c3df6",
-      "title": "AWS Partner Central Agents now generate Value Realization Plans",
-      "description": "Today, AWS announces that AWS Partner Central Agents can now generate Value Realization Plans (VRPs) for the Business Value Realization (BVR) motion in AWS Partner Central . The VRP is the plan of record for a BVR engagement. The agentic experience generates a VRP that includes the customer's business goals; plan for adoption, change management, and governance; and baseline key performance indicators (KPIs) for Partners to review and finalize. AWS Partner Central launched the BVR motion on June 16, 2026, to help Partners drive business outcomes for their customers by structuring AWS service ad",
-      "descriptionHtml": "&lt;p&gt;Today, AWS announces that AWS Partner Central Agents can now generate Value Realization Plans (VRPs) for the Business Value Realization (BVR) motion in &lt;a href=\"https://aws.amazon.com/partners/partner-central/\"&gt;AWS Partner Central&lt;/a&gt;. The VRP is the plan of record for a BVR engagement. The agentic experience generates a VRP that includes the customer's business goals; plan for adoption, change management, and governance; and baseline key performance indicators (KPIs) for Partners to review and finalize.&lt;/p&gt; \n&lt;p&gt;AWS Partner Central launched the &lt;a href=\"https://aws.amazon.com/about-aws/whats-new/2026/06/aws-partner-business-value-realization/\"&gt;BVR motion&lt;/a&gt; on June 16, 2026, to help Partners drive business outcomes for their customers by structuring AWS service adoption into defined stages, with funding tied to demonstrated value. With this launch, Partners in the BVR motion no longer start a VRP from a blank page. The agents recommend KPIs, ramp targets, and baseline measurements based on nomination data, opportunity context, and service benchmarks. They also flag gaps before submission, such as a lack of customer sponsorship, and identify next steps. Partners start from a complete draft and refine it with their customer.&lt;/p&gt; \n&lt;p&gt;BVR is available in AWS Partner Central for consulting, system integrator, and managed services partners with Advanced or Premier tier status and a qualifying domain competency. This capability is available in the US East (N. Virginia) Region.&lt;/p&gt; \n&lt;p&gt;To get started, partners sign in to AWS Partner Central and choose Funding benefits, Business Value Realization. After AWS approves a nomination, partners ask AWS Partner Central Agents, \"Help me draft a Value Realization Plan for my BVR engagement.\" To learn more, see &lt;a href=\"https://docs.aws.amazon.com/partner-central/latest/getting-started/bvr-overview.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;Business Value Realization&lt;/a&gt;.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/partner-central-agents-bvr-vrp",
-      "publishedAt": "2026-11-19T08:00:00.000Z",
-      "updatedAt": "2026-11-19T08:00:00.000Z",
-      "categories": [
-        "AWS Marketplace And Partners",
-        "Partner Network"
-      ],
-      "services": [],
-      "tags": [
-        "aws marketplace and partners",
-        "partner network"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "24c4cce720b48aa3",
-      "title": "Amazon S3 Tables now support promoting replicas to writable tables",
-      "description": "Amazon S3 Tables replication now lets you make a read-only replica of your Apache Iceberg table a standalone, writable table with a single API call. S3 Tables replication keeps read-only replica tables in sync with your source tables across table buckets, AWS Regions, and accounts. Instead of copying a replica into a new table, you can promote it in place to move writes to another Region. When you disassociate a replica from replication, the standalone table keeps its namespace and table name, so your queries and pipeline code carry over when you point your applications at it. The promoted tab",
-      "descriptionHtml": "&lt;p&gt;Amazon S3 Tables replication now lets you make a read-only replica of your Apache Iceberg table a standalone, writable table with a single API call. S3 Tables replication keeps read-only replica tables in sync with your source tables across table buckets, AWS Regions, and accounts. Instead of copying a replica into a new table, you can promote it in place to move writes to another Region.&lt;/p&gt; \n&lt;p&gt;When you disassociate a replica from replication, the standalone table keeps its namespace and table name, so your queries and pipeline code carry over when you point your applications at it. The promoted table then works like an S3 table you created, and you can use it as a source for new replicas.&lt;/p&gt; \n&lt;p&gt;This capability is available in all AWS Regions where S3 Tables replication is supported. You can use the AWS Management Console, AWS CLI, AWS SDKs, or S3 Tables API. For pricing details, visit the &lt;a href=\"https://aws.amazon.com/s3/pricing/\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;Amazon S3 pricing page&lt;/a&gt;. To learn more, see the &lt;a href=\"https://aws.amazon.com/s3/features/tables/\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;S3 Tables overview page&lt;/a&gt; and &lt;a href=\"https://docs.aws.amazon.com/AmazonS3/latest/userguide/s3-tables-replication-tables.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;documentation&lt;/a&gt;.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-tables-replication-writable-tables/",
-      "publishedAt": "2026-11-19T06:00:00.000Z",
-      "updatedAt": "2026-11-19T06:00:00.000Z",
-      "categories": [
-        "Amazon S3",
-        "Storage"
-      ],
-      "services": [
-        "S3"
-      ],
-      "tags": [
-        "amazon s3",
-        "storage",
-        "s3"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "dba4e363a4b5f74e",
-      "title": "AWS AppConfig launches support for managing native AI model and AI prompt configuration",
-      "description": "Today, AWS AppConfig introduces two new configuration profile types to help you manage the settings for your generative AI applications: AI model invocation configurations, and AI prompt configurations. You can now change model settings and prompts while your application is running, without redeploying code. These updates use AWS AppConfig's safe deployment practices, including gradual rollouts and automatic rollback. This can allow you to move faster and safer, and avoid unexpected behaviors and tokenomics results with rapidly evolving AI solutions. AI model invocation configurations store th",
-      "descriptionHtml": "&lt;p&gt;Today, AWS AppConfig introduces two new configuration profile types to help you manage the settings for your generative AI applications: AI model invocation configurations, and AI prompt configurations. You can now change model settings and prompts while your application is running, without redeploying code. These updates use AWS AppConfig's safe deployment practices, including gradual rollouts and automatic rollback. This can allow you to move faster and safer, and avoid unexpected behaviors and tokenomics results with rapidly evolving AI solutions.&lt;/p&gt; \n&lt;p&gt;AI model invocation configurations store the settings your application uses to call an AI model. These include the model identifier, inference parameters such as temperature and maximum tokens, and messages such as system prompts and example conversation turns. Provider-specific options are managed in custom parameters, so the same schema works across AI providers. Similarly, AI prompt configurations store prompts as separately versioned artifacts. You can update&amp;nbsp; and optimize a prompt on its own,without changing the model configuration, and reuse it across multiple applications. This allows for powerful prompt engineering.&lt;/p&gt; \n&lt;p&gt;You can roll out a change to these gradually, for example to 10%, then 20%, then 30% of your traffic. Along the way, you can measure the change's effect on operational metrics, customer experience, and token usage. If an alarm in Amazon CloudWatch, Datadog, New Relic, or another observability solution goes off during the rollout, AWS AppConfig can automatically roll the change back to the previous state.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-appconfig-native-ai-model-invocation-prompt-configurations/",
-      "publishedAt": "2026-11-19T05:00:00.000Z",
-      "updatedAt": "2026-11-19T05:00:00.000Z",
-      "categories": [
-        "AWS Appconfig"
-      ],
-      "services": [],
-      "tags": [
-        "aws appconfig"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "37f8f50b73061369",
-      "title": "AWS CloudFormation StackSets adds progress visibility to simplify tracking deployments at scale",
-      "description": "AWS CloudFormation StackSets now shows stage-by-stage progress for deployments across accounts and AWS Regions, whether you target tens of accounts or thousands. You can follow each deployment as it progresses and take action when needed, without waiting for it to finish. StackSets lets you consistently apply the same infrastructure or application components, such as networking and security settings, across many accounts and Regions in one operation. With this launch, you can see how many stack instances are deployed, how many remain, and which ones need attention. This gives you confidence th",
-      "descriptionHtml": "&lt;p&gt;&lt;a href=\"https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/stacksets-concepts.html\"&gt;AWS CloudFormation StackSets&lt;/a&gt; now shows stage-by-stage progress for deployments across accounts and AWS Regions, whether you target tens of accounts or thousands. You can follow each deployment as it progresses and take action when needed, without waiting for it to finish. StackSets lets you consistently apply the same infrastructure or application components, such as networking and security settings, across many accounts and Regions in one operation. With this launch, you can see how many stack instances are deployed, how many remain, and which ones need attention. This gives you confidence that a rollout is on track at every stage.&lt;/p&gt; \n&lt;p&gt;Stage-level progress gives you a clear, detailed view of where each deployment stands. Previously, a StackSets deployment showed an overall status while it ran. Now, StackSets also reports progress for two stages. The first is role provisioning, which prepares access in each target account of a service-managed stack set. The second is stack deployment, which deploys your template as a stack instance in each account and Region. For example, in a deployment to 2,000 accounts in 3 Regions, you can see that role provisioning is complete and stack deployment has reached 40 percent, with 2,400 stack instances completed and 3,600 pending. Progress for each Region and the result of each stage remain available after the deployment completes.&lt;/p&gt; \n&lt;p&gt;To get started, open the Progress view for a stack set operation in the CloudFormation console, or use the AWS CLI or AWS SDKs. Existing integrations continue to work without changes. Visit the &lt;a href=\"https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/stacksets-concepts.html#stackset-operation-progress\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;StackSets documentation&lt;/a&gt; to learn more.&lt;/p&gt; \n&lt;p&gt;Deployment progress is available at no additional charge in all AWS Regions where CloudFormation StackSets is supported. Refer to the &lt;a href=\"https://aws.amazon.com/about-aws/global-infrastructure/regional-product-services/\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;AWS Region table&lt;/a&gt; for service availability details.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/cloudformation-stacksets-progress/",
-      "publishedAt": "2026-11-19T00:45:00.000Z",
-      "updatedAt": "2026-11-19T00:45:00.000Z",
-      "categories": [
-        "AWS Cloudformation Stacksets"
-      ],
-      "services": [
-        "CloudFormation"
-      ],
-      "tags": [
-        "aws cloudformation stacksets",
-        "cloudformation"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "5fb1dddba19d0b51",
-      "title": "Amazon OpenSearch Memory is now generally available",
-      "description": "Today, AWS announced the general availability of Amazon OpenSearch Memory, a new serverless capability in Amazon OpenSearch Service for adding persistent memory to AI agents. OpenSearch Memory stores agent interactions as searchable events, derives useful memories, and retrieves relevant context across sessions, so agents can recall prior decisions, earlier interactions, and user preferences without replaying the full conversation history to the model. Customers can give agents long-term memory without provisioning infrastructure or building separate extraction, indexing, consolidation, and re",
-      "descriptionHtml": "&lt;p&gt;Today, AWS announced the general availability of Amazon OpenSearch Memory, a new serverless capability in Amazon OpenSearch Service for adding persistent memory to AI agents. OpenSearch Memory stores agent interactions as searchable events, derives useful memories, and retrieves relevant context across sessions, so agents can recall prior decisions, earlier interactions, and user preferences without replaying the full conversation history to the model. Customers can give agents long-term memory without provisioning infrastructure or building separate extraction, indexing, consolidation, and retrieval systems.&lt;/p&gt; \n&lt;p&gt;OpenSearch Memory stores the original events verbatim, makes them searchable within seconds, and asynchronously derives structured memories. It manages the full memory lifecycle, including extraction, embedding, indexing, consolidation (adding, updating, or skipping memories as new information arrives), and retrieval using keyword, semantic, and hybrid search. Customers control access with AWS Identity and Access Management (IAM) for each memory store, with actor and session scoping, and can set expiration periods for events and memories. Because it is serverless, there are no clusters to provision, instance types to choose, or indexes to create, and capacity for extraction and search scales automatically.&lt;/p&gt; \n&lt;p&gt;Amazon OpenSearch Memory is available today in US East (N. Virginia, Ohio), US West (Oregon), Europe (Frankfurt), and Asia Pacific (Tokyo) Regions. For pricing details about Amazon OpenSearch Memory, visit the &lt;a href=\"https://aws.amazon.com/opensearch-service/pricing/\"&gt;pricing page&lt;/a&gt;.&lt;/p&gt; \n&lt;p&gt;To learn more about Amazon OpenSearch Memory, see the &lt;a href=\"https://docs.aws.amazon.com/opensearch-service/latest/developerguide/memory.html\"&gt;technical documentation&lt;/a&gt; and &lt;a href=\"https://aws.amazon.com/blogs/big-data/introducing-amazon-opensearch-memory-persistent-memory-for-ai-agents/\"&gt;launch blog&lt;/a&gt;. You can get started by visiting the technical launch blog that details how to add persistent memory to your agents with Amazon OpenSearch Memory.&amp;nbsp;&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-opensearch-memory-generally-available/",
-      "publishedAt": "2026-11-18T21:09:00.000Z",
-      "updatedAt": "2026-11-18T21:09:00.000Z",
-      "categories": [
-        "Analytics",
-        "Amazon Opensearch Service",
-        "Artificial Intelligence"
-      ],
-      "services": [
-        "OpenSearch"
-      ],
-      "tags": [
-        "analytics",
-        "amazon opensearch service",
-        "artificial intelligence",
-        "opensearch"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "1de95ca0b37599bb",
-      "title": "Introducing the Apache Spark Optimization Agent for AWS Glue ETL",
-      "description": "AWS Glue ETL now offers the Apache Spark Optimization Agent, which analyzes completed Spark job runs and delivers cost and performance optimization recommendations within minutes. You can select a cost or performance goal, and the agent returns specific configuration changes with the telemetry evidence and reasoning behind each suggestion. You can use the agent on any completed job run from the AWS Glue console, or from your own tools through the Amazon SageMaker Unified Studio MCP Server. The agent takes the job's configuration, logs, and Spark telemetry together with your chosen goal and ret",
-      "descriptionHtml": "&lt;p&gt;AWS Glue ETL now offers the Apache Spark Optimization Agent, which analyzes completed Spark job runs and delivers cost and performance optimization recommendations within minutes. You can select a cost or performance goal, and the agent returns specific configuration changes with the telemetry evidence and reasoning behind each suggestion. You can use the agent on any completed job run from the AWS Glue console, or from your own tools through the Amazon SageMaker Unified Studio MCP Server.&lt;/p&gt; \n&lt;p&gt;The agent takes the job's configuration, logs, and Spark telemetry together with your chosen goal and returns recommendations computed by a deterministic recommendation engine. The engine reads all job artifacts together to identify what is driving runtime and cost: too little parallelism, a skewed join key, memory pressure forcing spill, idle executors, or capacity provisioned beyond what the job uses. When cost and performance trade off, the agent improves the metric you chose while keeping any regression of the other within defined limits. The engine also checks best practices such as platform-level improvements like upgrading to a newer AWS Glue version or using AWS Graviton processors. Each recommendation is labeled by the area it modifies: infrastructure, Spark configuration, code, or data layout. All access is authenticated with AWS Identity and Access Management (IAM) and logged in AWS CloudTrail.&lt;/p&gt; \n&lt;p&gt;The Apache Spark Optimization Agent is available at no additional charge for AWS Glue versions 4.0 and later in all Regions where AWS Glue is available, except the AWS GovCloud (US) and China Regions. To get started, see &lt;a href=\"https://docs.aws.amazon.com/emr/latest/ReleaseGuide/spark-optimization-agent.html\"&gt;Apache Spark Optimization Agent for Amazon EMR and AWS Glue&lt;/a&gt; and the blog post - &lt;a href=\"https://aws.amazon.com/blogs/big-data/introducing-the-apache-spark-optimization-agent-for-amazon-emr-serverless-and-aws-glue-etl/\"&gt;Introducing the Apache Spark optimization agent for Amazon EMR Serverless and AWS Glue ETL&lt;/a&gt;.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/apache-spark-aws-glue-etl/",
-      "publishedAt": "2026-11-18T20:00:00.000Z",
-      "updatedAt": "2026-11-18T20:00:00.000Z",
-      "categories": [
-        "Analytics",
-        "AWS Glue"
-      ],
-      "services": [
-        "Glue"
-      ],
-      "tags": [
-        "analytics",
-        "aws glue",
-        "glue"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "05602872c97c9601",
-      "title": "Amazon SageMaker AI now supports cross-Region inference routing",
-      "description": "Today, Amazon SageMaker AI announces cross-Region inference routing, which helps keep inference applications available when a region runs short of capacity by sending requests to endpoints deployed in other AWS Regions and AWS accounts. Models served on accelerated instances can reach capacity limits in a single Region, and an unhealthy endpoint can lead to throttling and errors for end users. Previously, teams had to build and maintain their own routing, health checks, and retry logic across Regions. With cross-Region inference routing in SageMaker AI, developers create an inference router, r",
-      "descriptionHtml": "&lt;p&gt;Today, Amazon SageMaker AI announces cross-Region inference routing, which helps keep inference applications available when a region runs short of capacity by sending requests to endpoints deployed in other AWS Regions and AWS accounts. Models served on accelerated instances can reach capacity limits in a single Region, and an unhealthy endpoint can lead to throttling and errors for end users. Previously, teams had to build and maintain their own routing, health checks, and retry logic across Regions.&lt;br&gt; &lt;br&gt; With cross-Region inference routing in SageMaker AI, developers create an inference router, register the real-time endpoints, asynchronous endpoints, and inference components they already run, and point their applications at the router. The router prefers endpoints in its own Region, shifts new requests to healthy destinations in other Regions as errors rise, and returns traffic gradually after the local endpoint recovers. Existing endpoints, models, and containers do not change. Endpoint owners stay in control: an endpoint policy determines which routers in other accounts can use an endpoint, and an optional cross-Region traffic cap reserves capacity for the endpoint’s local callers. Each real-time response identifies the endpoint that served the request and the reason, and router metrics in Amazon CloudWatch show where traffic went.&lt;br&gt; &lt;br&gt; Cross-Region inference routing is available for real-time inference in 32 commercial AWS Regions, and for asynchronous inference in 25 Regions. There is no additional charge for cross-Region inference routing. Customers pay standard SageMaker AI pricing for the endpoints that serve requests and standard Amazon CloudWatch rates for router metrics. To learn more, see the &lt;a href=\"https://docs.aws.amazon.com/sagemaker/latest/dg/inference-router.html\"&gt;Amazon SageMaker AI Developer Guide&lt;/a&gt; and &lt;a href=\"https://aws.amazon.com/sagemaker/ai/deploy/\"&gt;SageMaker AI Deployment page&lt;/a&gt;.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/sagemaker-cross-region-routing/",
-      "publishedAt": "2026-11-18T20:00:00.000Z",
-      "updatedAt": "2026-11-18T20:00:00.000Z",
-      "categories": [
-        "Amazon Sagemaker"
-      ],
-      "services": [
-        "SageMaker"
-      ],
-      "tags": [
-        "amazon sagemaker",
-        "sagemaker"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "49604761c83affce",
-      "title": "AWS announces ExtendDB 1.0",
-      "description": "Today, Amazon Web Services (AWS) announced version 1.0 of ExtendDB, the first release of the open source Amazon DynamoDB-compatible adapter for production use. ExtendDB is fully compatible with the DynamoDB API and runs on a database backend that you choose, so developers and infrastructure teams can run DynamoDB workloads in on-premises data centers, in private or public clouds, and at the edge without rewriting application code. ExtendDB 1.0 supports four storage backends, PostgreSQL, SQLite, Cassandra, and MongoDB. For local development and continuous integration (CI), the extenddb-dev cont",
-      "descriptionHtml": "&lt;p&gt;Today, Amazon Web Services (AWS) announced version 1.0 of ExtendDB, the first release of the open source Amazon DynamoDB-compatible adapter for production use. ExtendDB is fully compatible with the DynamoDB API and runs on a database backend that you choose, so developers and infrastructure teams can run DynamoDB workloads in on-premises data centers, in private or public clouds, and at the edge without rewriting application code.&lt;/p&gt; \n&lt;p&gt;ExtendDB 1.0 supports four storage backends, PostgreSQL, SQLite, Cassandra, and MongoDB. For local development and continuous integration (CI), the &lt;a href=\"https://hub.docker.com/r/extenddb/extenddb-dev\"&gt;extenddb-dev container image&lt;/a&gt; and the &lt;a href=\"https://www.npmjs.com/package/@extenddb/dev\"&gt;@extenddb/dev npm&lt;/a&gt; package run a DynamoDB-compatible endpoint over SQLite, so you don’t have to set up an external database.&lt;/p&gt; \n&lt;p&gt;ExtendDB is maintained by AWS, released under the Apache 2.0 license, and developed in the open on GitHub. To learn more, see the &lt;a href=\"https://extenddb.org\"&gt;ExtendDB project page&lt;/a&gt;. To get started or contribute, visit the &lt;a href=\"https://github.com/ExtendDB/extenddb\"&gt;GitHub repository&lt;/a&gt;.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-extenddb-1-0/",
-      "publishedAt": "2026-11-18T20:00:00.000Z",
-      "updatedAt": "2026-11-18T20:00:00.000Z",
-      "categories": [],
-      "services": [],
-      "tags": [],
       "isNew": true
     }
   ]
