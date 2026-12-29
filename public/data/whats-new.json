@@ -1,7 +1,29 @@
 {
-  "lastUpdated": "2026-12-28T18:40:21.237Z",
+  "lastUpdated": "2026-12-29T16:15:25.577Z",
   "itemCount": 500,
   "items": [
+    {
+      "id": "d779f74739792e52",
+      "title": "AWS IoT Core now supports P-384 server certificates for custom domains",
+      "description": "AWS IoT Core now supports server certificates that use the Elliptic Curve Digital Signature Algorithm (ECDSA) P-384 keys for custom domains . With custom domains, your devices connect to AWS IoT Core through a domain name you own, using a server certificate you provide. P-384 certificates improve the security posture of your custom domains, helping you better protect device connections and meet security and compliance requirements that call for P-384. When your devices or other clients connect to an AWS IoT Core endpoint over TLS, AWS IoT Core presents a certificate chain that the devices use ",
+      "descriptionHtml": "&lt;p&gt;&lt;a href=\"https://aws.amazon.com/iot-core/\"&gt;AWS IoT Core&lt;/a&gt; now supports server certificates that use the Elliptic Curve Digital Signature Algorithm (ECDSA) P-384 keys for &lt;a href=\"https://docs.aws.amazon.com/iot/latest/developerguide/iot-custom-endpoints-configurable-custom.html\"&gt;custom domains&lt;/a&gt;. With custom domains, your devices connect to AWS IoT Core through a domain name you own, using a server certificate you provide. P-384 certificates improve the security posture of your custom domains, helping you better protect device connections and meet security and compliance requirements that call for P-384.&lt;/p&gt; \n&lt;p&gt;When your devices or other clients connect to an AWS IoT Core endpoint over TLS, AWS IoT Core presents a certificate chain that the devices use to verify that they're communicating with AWS IoT Core and not a server impersonating it. Until now, custom domains have accepted server certificates with RSA 2048 and ECDSA P-256 keys, which provide 112-bit and 128-bit security strength respectively. The newly added P-384 certificates offer 192-bit security strength for stronger protection of your device connections.&lt;/p&gt; \n&lt;p&gt;You can get started by creating a domain configuration with an ECDSA P-384 certificate from &lt;a href=\"https://aws.amazon.com/certificate-manager/\"&gt;AWS Certificate Manager&lt;/a&gt; (ACM). Before you switch, confirm that the TLS libraries on your devices support P-384. Support for P-384 server certificates for custom domains is available in all AWS Regions where AWS IoT Core is available, at no additional cost. To learn more, see &lt;a href=\"https://docs.aws.amazon.com/iot/latest/developerguide/iot-custom-endpoints-configurable-custom.html#iot-custom-endpoints-configurable-custom-register-certificate\"&gt;Creating and configuring customer managed domains&lt;/a&gt; in the AWS IoT Core Developer Guide.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iot-core-p384-custom-domain/",
+      "publishedAt": "2026-12-28T18:31:00.000Z",
+      "updatedAt": "2026-12-28T18:31:00.000Z",
+      "categories": [
+        "Internet Of Things",
+        "Security Identity And Compliance"
+      ],
+      "services": [
+        "IoT Core"
+      ],
+      "tags": [
+        "internet of things",
+        "security identity and compliance",
+        "iot core"
+      ],
+      "isNew": true
+    },
     {
       "id": "041dfa4ee26b6f1f",
       "title": "AWS Quick brings Flows automation, research, upgraded agents, and a new web experience to AWS GovCloud (US-West)",
@@ -363,7 +385,7 @@
         "aws graviton",
         "ec2"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "d3839ba57ff35583",
@@ -387,7 +409,7 @@
         "amazon ec2",
         "ec2"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "763eb419ad596c9a",
@@ -411,7 +433,7 @@
         "compute",
         "ec2"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "b5ba02e36a24c841",
@@ -433,7 +455,7 @@
         "compute",
         "ec2"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "c811145fc4256740",
@@ -457,7 +479,7 @@
         "aws graviton",
         "ec2"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "798d91dbe0d0a998",
@@ -479,7 +501,7 @@
         "databases",
         "rds"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "f857c06e2f4898c3",
@@ -505,7 +527,7 @@
         "iam",
         "organizations"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "1f40147773cc8ea9",
@@ -529,7 +551,7 @@
         "aws govcloud us",
         "ses"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "f509c0d7f516f4a7",
@@ -546,7 +568,7 @@
       "tags": [
         "vpc"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "2994e65661c99dac",
@@ -565,7 +587,7 @@
         "media services",
         "aws deadline cloud"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "3da18ca81be2171b",
@@ -584,7 +606,7 @@
         "aws govcloud us",
         "security identity and compliance"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "9dd6f24c06806fa3",
@@ -608,7 +630,7 @@
         "bedrock",
         "claude"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "7aa3339623b2611d",
@@ -628,7 +650,7 @@
         "amazon connect",
         "connect"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "70e2abf562108e02",
@@ -648,7 +670,7 @@
         "amazon connect",
         "connect"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "6bf0f779cf9dd455",
@@ -10904,26 +10926,6 @@
       "tags": [
         "databases",
         "aurora"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "5adb798a0c83c1b6",
-      "title": "AWS expands Amazon Connect Customer Competency to Software Partners",
-      "description": "AWS announces the expansion of the Amazon Connect Customer Competency to Software Partners. The AWS Specialization now recognizes both Services and Software Partners with technical depth and proven success on Amazon Connect Customer—from migrating legacy contact centers and operationalizing AI at scale, to building new solutions on top of Amazon Connect Customer. Modern customers want smooth, tailored interactions wherever they engage, but legacy customer experience systems weren't designed to provide them. They rely on queues, manual routing, and handle-time metrics as control mechanisms, wit",
-      "descriptionHtml": "&lt;p&gt;AWS announces the expansion of the Amazon Connect Customer Competency to Software Partners. The AWS Specialization now recognizes both Services and Software Partners with technical depth and proven success on Amazon Connect Customer—from migrating legacy contact centers and operationalizing AI at scale, to building new solutions on top of Amazon Connect Customer.&lt;/p&gt;\n&lt;p&gt;Modern customers want smooth, tailored interactions wherever they engage, but legacy customer experience systems weren't designed to provide them. They rely on queues, manual routing, and handle-time metrics as control mechanisms, with AI added as a separate layer rather than built in from the start.&lt;/p&gt;\n&lt;p&gt;The Competency adds three new categories for Software Partners: &lt;strong&gt;Customer Experience – Solution Extensions&lt;/strong&gt;, for solutions that integrate with Amazon Connect Customer across the customer experience lifecycle; &lt;strong&gt;Connect A2A Collaboration – Agent Certification&lt;/strong&gt;, for third-party AI agents certified to work alongside Amazon Connect Customer native AI agents during live customer contacts; and &lt;strong&gt;Connect Customer – Powered Partner Platform&lt;/strong&gt;, for Partner-owned solutions that include Amazon Connect Customer as a core component. These join the two existing categories for Services Partners: Contact Center Transformation and AI-Powered Customer Experience.&lt;/p&gt;\n&lt;p&gt;As the first AWS Competency directly aligned to an AWS service, it gives customers confidence they're working with Partners validated by AWS experts to deliver AI-native customer experiences.&lt;/p&gt;\n&lt;p&gt;AWS Partners looking to get their solutions validated through the &lt;a href=\"https://aws.amazon.com/partners/programs/specializations/\"&gt;AWS Specialization Program&lt;/a&gt; must be at Advanced or Premier tier (Services Partners) or have an approved Foundational Technical Review (Software Partners) prior to applying. To learn more and discover validated Partners, visit the &lt;a href=\"https://aws.amazon.com/products/connect/customer/partners/\"&gt;Amazon Connect Customer Competency page&lt;/a&gt; or the &lt;a href=\"https://aws.amazon.com/blogs/apn/from-legacy-to-ai-powered-transform-your-customer-experience-with-amazon-connect-customer-competency-partners/\"&gt;APN blog&lt;/a&gt;.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/connect-competency-software-partners/",
-      "publishedAt": "2026-11-19T08:00:00.000Z",
-      "updatedAt": "2026-11-19T08:00:00.000Z",
-      "categories": [
-        "Amazon Connect"
-      ],
-      "services": [
-        "Connect"
-      ],
-      "tags": [
-        "amazon connect",
-        "connect"
       ],
       "isNew": true
     }
