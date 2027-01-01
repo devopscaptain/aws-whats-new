@@ -10,6 +10,11 @@ on:
 permissions:
   contents: write
 
+# One run at a time, so two runs never race on `git push` or the Pages deploy
+concurrency:
+  group: fetch-and-deploy
+  cancel-in-progress: false
+
 jobs:
   fetch-data:
     name: Fetch RSS Data
@@ -18,25 +23,25 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
 
       - name: Setup Node
         uses: actions/setup-node@v4
         with:
           node-version: 20
-          cache: npm
 
-      - name: Install dependencies
-        run: npm ci
-
-      - name: Pull latest before fetch
-        run: git pull --rebase origin main
-
+      # The fetch script only uses Node built-ins, so no npm install here.
+      # If the AWS feed is down, warn and keep going: the site still deploys with the data it has.
       - name: Fetch AWS What's New RSS
+        id: fetch
+        continue-on-error: true
         run: node scripts/fetch-rss.js
 
+      - name: Warn if fetch failed
+        if: steps.fetch.outcome == 'failure'
+        run: echo "::warning::Could not fetch the AWS What's New feed. Deploying the existing data."
+
       - name: Commit updated data
+        if: steps.fetch.outcome == 'success'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
@@ -45,6 +50,7 @@ jobs:
             echo "No new data"
           else
             git commit -m "chore(data): sync AWS What's New $(date -u +%Y-%m-%d)"
+            git pull --rebase origin main
             git push
           fi
 

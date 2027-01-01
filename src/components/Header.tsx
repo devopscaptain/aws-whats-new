@@ -1,96 +1,79 @@
-import { Github, RefreshCw, Rss, Anchor } from 'lucide-react'
+import { useState } from 'react'
+import { Github, Moon, Rss, ShipWheel, Sun } from 'lucide-react'
 import { SearchBar } from './SearchBar'
-import { lastSynced } from '../utils/dateUtils'
 
 interface HeaderProps {
   query: string
   onSearch: (q: string) => void
-  resultCount: number
-  lastUpdated: string | null
-  totalCount: number
-  newCount: number
 }
 
-export function Header({ query, onSearch, resultCount, lastUpdated, totalCount, newCount }: HeaderProps) {
+// Ship's wheel in brass, as on devopscaptain.com
+function Logo() {
   return (
-    <header className="sticky top-0 z-50 border-b border-white/5 bg-base/85 backdrop-blur-xl">
-      {/* Rainbow top border */}
-      <div className="h-[2px] w-full bg-gradient-to-r from-violet-500 via-cyan-400 via-emerald-400 to-fuchsia-500" />
+    <span aria-hidden className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl border border-brass/40 bg-brass/10 shadow-[0_0_18px_rgb(var(--g1)/0.25)]">
+      <ShipWheel className="h-5 w-5 text-brass" strokeWidth={2} />
+    </span>
+  )
+}
 
-      <div className="max-w-7xl mx-auto px-4 sm:px-6">
-        {/* Main nav row */}
-        <div className="flex items-center gap-4 py-4">
+const iconButton = 'rounded-xl p-2 text-soft transition-colors hover:bg-ink/10 hover:text-ink'
 
-          {/* Logo */}
-          <div className="flex items-center gap-3 shrink-0">
-            <div className="relative">
-              <div className="w-10 h-10 rounded-xl flex items-center justify-center bg-gradient-to-br from-violet-600 to-cyan-500 shadow-lg shadow-violet-500/25">
-                <Anchor className="w-5 h-5 text-white" strokeWidth={2.5} />
-              </div>
-              <span className="absolute -top-1 -right-1 w-3 h-3 bg-emerald-400 rounded-full border-2 border-base animate-pulse-slow shadow-sm shadow-emerald-400/50" />
-            </div>
-            <div>
-              <div className="flex items-baseline gap-1.5">
-                <span className="text-base font-black tracking-tight bg-gradient-to-r from-violet-400 via-cyan-300 to-emerald-400 bg-clip-text text-transparent">
-                  DevOps
-                </span>
-                <span className="text-base font-black tracking-tight text-white">
-                  Captain
-                </span>
-              </div>
-              <p className="text-[10px] text-muted font-medium tracking-widest uppercase">
-                AWS What's New
-              </p>
-            </div>
-          </div>
+function ThemeToggle() {
+  const [dark, setDark] = useState(() => document.documentElement.classList.contains('dark'))
+  const flip = () => {
+    const next = !dark
+    document.documentElement.classList.toggle('dark', next)
+    try {
+      localStorage.setItem('theme', next ? 'dark' : 'light')
+    } catch {
+      // Private mode: the choice just won't be remembered
+    }
+    setDark(next)
+  }
+  return (
+    <button type="button" onClick={flip} aria-label={dark ? 'Switch to light theme' : 'Switch to dark theme'} className={iconButton}>
+      {dark ? <Sun className="h-[18px] w-[18px]" /> : <Moon className="h-[18px] w-[18px]" />}
+    </button>
+  )
+}
 
-          {/* Search */}
-          <div className="flex-1 flex justify-center px-4">
-            <SearchBar query={query} onChange={onSearch} resultCount={resultCount} />
-          </div>
+export function Header({ query, onSearch }: HeaderProps) {
+  return (
+    <header className="sticky top-0 z-30 px-3 pt-3 sm:px-6">
+      <div className="glass mx-auto flex max-w-shell flex-wrap items-center gap-x-5 gap-y-2.5 rounded-[22px] px-3 py-2.5 shadow-xl shadow-black/5 sm:px-4">
+        <a href="./" className="flex items-center gap-2.5 rounded-xl">
+          <Logo />
+          <span className="leading-none">
+            <span className="block font-display text-[17px] font-bold tracking-tight">AWS What's New</span>
+            <span className="mt-1 block font-mono text-[10px] uppercase tracking-[0.2em] text-brass">by DevOps Captain</span>
+          </span>
+        </a>
 
-          {/* Actions */}
-          <div className="flex items-center gap-2 shrink-0">
-            <a
-              href="https://aws.amazon.com/about-aws/whats-new/recent/feed/"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="p-2 rounded-lg text-muted hover:text-orange-400 hover:bg-orange-500/10 border border-transparent hover:border-orange-500/20 transition-all duration-200"
-              title="RSS Feed"
-            >
-              <Rss className="w-4 h-4" />
-            </a>
-            <a
-              href="https://github.com/devopscaptain"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="p-2 rounded-lg text-muted hover:text-white hover:bg-white/5 border border-transparent hover:border-white/10 transition-all duration-200"
-              title="GitHub"
-            >
-              <Github className="w-4 h-4" />
-            </a>
-          </div>
+        <div className="order-last w-full md:order-none md:ml-auto md:w-[24rem]">
+          <SearchBar query={query} onChange={onSearch} />
         </div>
 
-        {/* Stats bar */}
-        <div className="flex items-center gap-6 pb-3 text-xs">
-          <span className="flex items-center gap-2">
-            <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/25 text-emerald-400 font-semibold">
-              <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse-slow" />
-              {newCount} NEW
-            </span>
-            <span className="text-muted">this week</span>
-          </span>
-          <span className="text-muted">
-            <span className="text-body font-medium">{totalCount.toLocaleString()}</span> announcements
-          </span>
-          {lastUpdated && (
-            <span className="flex items-center gap-1.5 text-muted ml-auto">
-              <RefreshCw className="w-3 h-3" />
-              {lastSynced(lastUpdated)}
-            </span>
-          )}
-        </div>
+        <nav aria-label="Site" className="ml-auto flex items-center gap-0.5 md:ml-0">
+          <ThemeToggle />
+          <a
+            href="https://aws.amazon.com/about-aws/whats-new/recent/feed/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="AWS What's New RSS feed (opens in new tab)"
+            className={iconButton}
+          >
+            <Rss className="h-[18px] w-[18px]" />
+          </a>
+          <a
+            href="https://github.com/devopscaptain/aws-whats-new"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Source code on GitHub (opens in new tab)"
+            className={iconButton}
+          >
+            <Github className="h-[18px] w-[18px]" />
+          </a>
+        </nav>
       </div>
     </header>
   )

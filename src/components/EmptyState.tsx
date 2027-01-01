@@ -1,39 +1,25 @@
-import { motion } from 'framer-motion'
-import { SearchX, FilterX } from 'lucide-react'
+import { SearchX } from 'lucide-react'
 
 interface EmptyStateProps {
-  hasFilters: boolean
+  query: string
   onClear: () => void
 }
 
-export function EmptyState({ hasFilters, onClear }: EmptyStateProps) {
+export function EmptyState({ query, onClear }: EmptyStateProps) {
   return (
-    <motion.div
-      initial={{ opacity: 0, y: 10 }}
-      animate={{ opacity: 1, y: 0 }}
-      className="flex flex-col items-center justify-center py-24 text-center"
-    >
-      <div className="w-16 h-16 rounded-2xl bg-surface-2 border border-border flex items-center justify-center mb-4">
-        {hasFilters ? (
-          <FilterX className="w-7 h-7 text-muted" />
-        ) : (
-          <SearchX className="w-7 h-7 text-muted" />
-        )}
-      </div>
-      <h3 className="text-sm font-semibold text-heading mb-1">No announcements found</h3>
-      <p className="text-xs text-muted max-w-xs mb-4">
-        {hasFilters
-          ? 'Try removing some filters to see more results.'
-          : 'Try a different search term.'}
-      </p>
-      {hasFilters && (
-        <button
-          onClick={onClear}
-          className="text-xs text-accent hover:text-accent-bright transition-colors underline underline-offset-2"
-        >
-          Clear all filters
-        </button>
-      )}
-    </motion.div>
+    <div className="glass flex flex-col items-center rounded-3xl px-6 py-20 text-center">
+      <span className="bg-gradient-brand mb-5 flex h-14 w-14 items-center justify-center rounded-2xl shadow-lg shadow-brass/30"><SearchX aria-hidden className="h-7 w-7 text-on-accent" /></span>
+      <h2 className="font-display text-xl font-bold tracking-tight">
+        {query ? `No announcements match "${query}" with these filters` : 'No announcements match these filters'}
+      </h2>
+      <p className="mt-1 max-w-sm text-sm text-soft">Remove a filter, pick a wider date range, or start again.</p>
+      <button
+        type="button"
+        onClick={onClear}
+        className="bg-gradient-brand mt-6 h-11 rounded-full px-6 text-sm font-bold text-on-accent shadow-lg shadow-brass/25"
+      >
+        Clear all filters
+      </button>
+    </div>
   )
 }

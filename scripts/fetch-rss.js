@@ -3,13 +3,30 @@ import https from 'https'
 import fs from 'fs'
 import path from 'path'
 import { fileURLToPath } from 'url'
-import { parseRSS } from './parse-rss.js'
+import { parseRSS, toPlainText } from './parse-rss.js'
+import { parseLegacyLabels } from './labels.js'
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
 const OUTPUT_PATH = path.join(__dirname, '..', 'public', 'data', 'whats-new.json')
 const RSS_URL = 'https://aws.amazon.com/about-aws/whats-new/recent/feed/'
 const MAX_ITEMS = 500
 const MAX_RETRIES = 3
+
+// Brings items saved by older versions of this script up to the current shape:
+// decodes leftover entities, splits topics from services, drops unused fields.
+function normalize(item) {
+  if (Array.isArray(item.topics)) return item
+  const { topics, services } = parseLegacyLabels(item.categories ?? [])
+  return {
+    id: item.id,
+    title: toPlainText(item.title),
+    description: toPlainText(item.description ?? ''),
+    url: item.url,
+    publishedAt: item.publishedAt,
+    topics,
+    services,
+  }
+}
 
 function fetchURL(url, retries = MAX_RETRIES) {
   return new Promise((resolve, reject) => {
@@ -44,7 +61,8 @@ function fetchURL(url, retries = MAX_RETRIES) {
 async function main() {
   console.log('→ Fetching AWS What\'s New RSS feed...')
 
-  const xml = await fetchURL(RSS_URL)
+  // RSS_FILE lets you parse a saved copy of the feed without network access
+  const xml = process.env.RSS_FILE ? fs.readFileSync(process.env.RSS_FILE, 'utf-8') : await fetchURL(RSS_URL)
   const newItems = parseRSS(xml)
   console.log(`  Parsed ${newItems.length} items from feed`)
 
@@ -53,7 +71,7 @@ async function main() {
   if (fs.existsSync(OUTPUT_PATH)) {
     try {
       const existing = JSON.parse(fs.readFileSync(OUTPUT_PATH, 'utf-8'))
-      existingItems = existing.items ?? []
+      existingItems = (existing.items ?? []).map(normalize)
     } catch {
       console.warn('  Could not read existing data, starting fresh')
     }
@@ -82,7 +100,6 @@ async function main() {
   fs.renameSync(tmp, OUTPUT_PATH)
 
   console.log(`✓ Wrote ${items.length} items to public/data/whats-new.json`)
-  console.log(`  New this week: ${items.filter((i) => i.isNew).length}`)
 }
 
 main().catch((err) => {
